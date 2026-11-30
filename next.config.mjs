@@ -177,6 +177,11 @@ const nextConfig = {
         permanent: true,
       },
 
+      // ── Duplicate tool consolidated (same search intent) ───────────────────
+      { source: '/premium-pdf-tools/pdf-compressor', destination: '/pdf-text-tools/compress-pdf', permanent: true },
+      { source: '/:lang(hi|pt|es|de|id)/premium-pdf-tools/pdf-compressor', destination: '/:lang/pdf-text-tools/compress-pdf', permanent: true },
+      { source: '/embed/:lang/premium-pdf-tools/pdf-compressor', destination: '/embed/:lang/pdf-text-tools/compress-pdf', permanent: true },
+
       // ── Retired duplicate blog posts → original guides ────────────────────
       { source: '/blog/regex-tester-online-guide-2', destination: '/blog/regex-tester-online-guide', permanent: true },
       { source: '/blog/jwt-decoder-online-guide-2', destination: '/blog/jwt-decoder-online-guide', permanent: true },

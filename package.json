@@ -6,7 +6,7 @@
     "dev": "next dev -p 4000",
     "prebuild": "node seo-audit.js && npm run build:india-trip",
     "build:india-trip": "node scripts/build-india-trip.mjs",
-    "build": "next build",
+    "build": "opennextjs-cloudflare build",
     "start": "next start",
     "postinstall": "node scripts/copy-pdf-worker.js",
     "lint": "eslint",
@@ -23,7 +23,11 @@
     "test:pdf-page-numbers": "node --test tests/pdf-page-numbers.test.mjs",
     "test:flipbook": "node --test tests/flipbook-utils.test.mjs",
     "seo-check": "node seo-audit.js",
-    "ping-search": "node ping-google.js"
+    "ping-search": "node ping-google.js",
+    "test:exam-photo": "node --test tests/exam-photo.test.mjs",
+    "build:next": "next build",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",
@@ -47,7 +51,7 @@
     "lucide": "^0.468.0",
     "mammoth": "^1.12.2",
     "marked": "^18.0.11",
-    "next": "16.3.1",
+    "next": "16.4.6",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.8",
@@ -61,9 +65,11 @@
     "xml-js": "^1.6.11"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "^1.20.19",
     "eslint": "^9",
-    "eslint-config-next": "16.3.1",
-    "playwright": "^1.62.1"
+    "eslint-config-next": "16.4.6",
+    "playwright": "^1.62.1",
+    "wrangler": "^4.169.1"
   },
   "overrides": {
     "google-tts-api": {

@@ -173,7 +173,8 @@ const REGISTRY = {
   'sign-pdf': ({ t, lang, toolSlug }) => <PdfTextEditor t={t} lang={lang} initialMode="sign" />,
   'redact-pdf': ({ t, lang, toolSlug }) => <PdfTextEditor t={t} lang={lang} initialMode="redact" />,
   'watermark-pdf': ({ t, lang, toolSlug }) => <PdfTextEditor t={t} lang={lang} initialMode="watermark" />,
-  'compress-pdf': ({ t, lang, toolSlug }) => <PdfTextEditor t={t} lang={lang} initialMode="compress" />,
+  // "compress" is not a PdfTextEditor mode; the dedicated compressor serves this URL.
+  'compress-pdf': ({ t, lang, toolSlug }) => <PdfCompressor t={t} lang={lang} />,
   'protect-pdf': ({ t, lang, toolSlug }) => <PdfTextEditor t={t} lang={lang} initialMode="protect" />,
   'image-text-editor': ({ t, lang, toolSlug }) => <ImageTextEditor t={t} lang={lang} />,
   'word-document-editor': ({ t, lang, toolSlug }) => <WordDocumentEditor t={t} lang={lang} />,
@@ -265,7 +266,6 @@ const REGISTRY = {
   'pdf-redactor': ({ t, lang, toolSlug }) => <PdfRedactor t={t} lang={lang} />,
   'pdf-watermark-remover': ({ t, lang, toolSlug }) => <PdfWatermarkRemover t={t} lang={lang} />,
   'pdf-summarizer': ({ t, lang, toolSlug }) => <PdfSummarizer t={t} lang={lang} />,
-  'pdf-compressor': ({ t, lang, toolSlug }) => <PdfCompressor t={t} lang={lang} />,
 };
 
 export default function ToolRenderer({ toolSlug, categoryId, t, lang }) {

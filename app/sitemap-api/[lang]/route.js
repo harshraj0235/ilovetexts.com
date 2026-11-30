@@ -2,6 +2,7 @@ import { getAllTools, CATEGORIES, isLocalizedToolReady, isLocalizedCategoryReady
 import { LANG_CODES, buildCanonical } from '@/lib/i18n';
 import { INDEXABLE_TOOL_LOCALES, isPublishedDate } from '@/lib/search-indexing';
 import { BLOG_POSTS } from '@/app/[lang]/blog/page';
+import { EXAM_SLUGS, CHECKED_ON as EXAM_SPECS_CHECKED_ON } from '@/lib/exam-photo.mjs';
 
 // Blog URLs come straight from the published, de-duplicated post list so the
 // sitemap can never drift from what the site actually serves.
@@ -71,6 +72,8 @@ export async function GET(request, { params }) {
       addUrl(`/${path}`, '0.7', 'monthly', '2026-09-12', ['en'])
     );
     addUrl('/workflows/application-ready', '0.7', 'monthly', '2026-09-13', ['en']);
+    addUrl('/exam-photo-resizer', '0.9', 'weekly', EXAM_SPECS_CHECKED_ON, ['en']);
+    EXAM_SLUGS.forEach((slug) => addUrl(`/exam-photo-resizer/${slug}`, '0.9', 'weekly', EXAM_SPECS_CHECKED_ON, ['en']));
     [
       'bulk-id-card-generator',
       'bulk-report-card-generator',

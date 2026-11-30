@@ -121,6 +121,17 @@ export default async function Home({ params }) {
         t={t}
       />
 
+      <section className="container home-callout" aria-label="Exam photo resizer">
+        <Link href="/exam-photo-resizer" prefetch={false} className="home-callout-card">
+          <span className="home-popular-icon" aria-hidden="true">🎓</span>
+          <span className="home-popular-text">
+            <strong>Exam Photo &amp; Signature Resizer</strong>
+            <span>Exact KB and pixel sizes for UPSC, SSC, NEET, JEE, CUET and IBPS forms — free, on your phone.</span>
+          </span>
+          <span className="home-callout-cta" aria-hidden="true">Resize →</span>
+        </Link>
+      </section>
+
       <section className="container home-popular" aria-labelledby="popular-tools-heading">
         <h2 id="popular-tools-heading" className="home-section-title">Most popular free tools</h2>
         <ul className="home-popular-grid">

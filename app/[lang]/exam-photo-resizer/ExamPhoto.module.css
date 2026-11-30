@@ -1,0 +1,59 @@
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 8px 16px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+.page h2 { font-size: clamp(1.25rem, 3vw, 1.5rem); margin: 0 0 14px; letter-spacing: -0.01em; }
+
+.crumbs { font-size: 0.85rem; color: var(--text-tertiary); margin-bottom: -20px; }
+.crumbs a { color: var(--text-secondary); }
+
+.hero h1 {
+  font-size: clamp(1.9rem, 5vw, 2.6rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+  text-wrap: balance;
+}
+.lead { font-size: 1.05rem; color: var(--text-secondary); line-height: 1.6; margin: 0; max-width: 720px; }
+
+.tableWrap { overflow-x: auto; border: 1px solid var(--border-light); border-radius: var(--radius-md); }
+.table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+.table th, .table td { padding: 11px 14px; text-align: left; border-bottom: 1px solid var(--border-light); }
+.table thead th { background: var(--bg-secondary); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-secondary); }
+.table tbody tr:last-child th, .table tbody tr:last-child td { border-bottom: none; }
+.table tbody th { font-weight: 600; }
+
+.source { font-size: 0.85rem; color: var(--text-tertiary); line-height: 1.55; margin: 12px 0 0; }
+.source a { color: var(--highlight); }
+
+.toolSection { scroll-margin-top: calc(var(--nav-height) + 16px); }
+
+.steps, .list, .docNotes { margin: 0; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 10px; line-height: 1.6; color: var(--text-secondary); }
+.steps strong, .docNotes strong { color: var(--text-primary); }
+.docNotes { margin-top: 16px; font-size: 0.92rem; }
+
+.faq { border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 0 16px; margin-bottom: 10px; background: var(--bg-main); }
+.faq summary { cursor: pointer; padding: 14px 0; font-weight: 600; }
+.faq p { margin: 0 0 14px; color: var(--text-secondary); line-height: 1.6; }
+
+.examGrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.examCard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  color: inherit;
+  text-decoration: none;
+  background: var(--bg-main);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.examCard:hover, .examCard:focus-visible { border-color: var(--highlight); box-shadow: var(--shadow-md); }
+.examCard strong { font-size: 1rem; color: var(--text-primary); }
+.examCard span { font-size: 0.8rem; color: var(--text-secondary); line-height: 1.45; }
