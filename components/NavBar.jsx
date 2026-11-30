@@ -9,6 +9,7 @@ import { usePathname } from 'next/navigation';
 const PRIMARY_LINKS = [
   { href: '/premium-pdf-tools', label: 'PDF' },
   { href: '/image-tools', label: 'Images' },
+  { href: '/exam-photo-resizer', label: 'Exam Photo', englishOnly: true },
   { href: '/writing-grammar-tools', label: 'Writing' },
   { href: '/tools', label: 'All tools', englishOnly: true },
   { href: '/blog', label: 'Guides', englishOnly: true },
@@ -124,6 +125,7 @@ export default function NavBar({ lang, categories = [], toolCount = 0 }) {
               <Link href={lp('/')} onClick={() => setMobileMenuOpen(false)}>Free Tools</Link>
               <Link href="/workflows" onClick={() => setMobileMenuOpen(false)}>Workflows →</Link>
               <Link href="/blog" onClick={() => setMobileMenuOpen(false)}>Guides</Link>
+              <Link href="/exam-photo-resizer" onClick={() => setMobileMenuOpen(false)}>Exam Photo &amp; Signature Resizer</Link>
             </div>
             <div style={{ fontWeight: 600, fontSize: '0.8rem', color: 'var(--text-secondary)', textTransform: 'uppercase', marginBottom: '8px' }}>
               Categories

@@ -1,5 +1,6 @@
 import { ImageResponse } from 'next/og';
 import { CATEGORIES, getTool, getCategory, SITE } from '@/lib/tools-config';
+import { EXAMS } from '@/lib/exam-photo.mjs';
 
 // Social / Google Discover preview images.
 // URL shapes (all end in .png so the locale proxy leaves them alone):
@@ -38,6 +39,14 @@ function resolve(parts) {
   if (kind === 'category' && a) {
     const cat = getCategory(a, 'en');
     if (cat) return { eyebrow: `${cat.tools.length} free tools`, title: cat.name, subtitle: cat.description, seed: cat.id };
+  }
+  if (kind === 'exam' && a) {
+    const exam = EXAMS[a];
+    if (exam) {
+      const docs = Object.values(exam.docs).filter((d) => d.upload !== false);
+      return { eyebrow: 'Exam photo resizer', title: `${exam.name} Photo & Signature`, subtitle: docs.map((d) => `${d.label.split(' (')[0]} ${d.minKB}–${d.maxKB} KB`).join(' · '), seed: a };
+    }
+    return { eyebrow: 'Free for students', title: 'Exam Photo & Signature Resizer', subtitle: 'UPSC · SSC · NEET · JEE · CUET · IBPS — exact KB and pixel sizes', seed: 'exam' };
   }
   if (kind === 'workflow' && a) {
     return { eyebrow: 'Free workflow', title: titleFromSlug(a), subtitle: 'Generate hundreds of print-ready documents from one spreadsheet', seed: a };
