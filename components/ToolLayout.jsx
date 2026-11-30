@@ -158,6 +158,11 @@ const EXTERNAL_PROCESSING_NOTICES = {
   'online-typing-tool': 'Sends typed words to Google Input Tools for suggestions',
   'text-to-audio': 'Sends text to Google Translate text-to-speech',
   'gov-doc-translator': 'Sends extracted text to Google Translate',
+  // Browser speech recognition: in Chrome the audio is recognised by Google's speech service.
+  'video-transcript': 'Speech is recognised by your browser\'s speech service (Google in Chrome)',
+  'video-to-srt': 'Speech is recognised by your browser\'s speech service (Google in Chrome)',
+  'video-to-vtt': 'Speech is recognised by your browser\'s speech service (Google in Chrome)',
+  'speech-to-text': 'Speech is recognised by your browser\'s speech service (Google in Chrome)',
 };
 
 

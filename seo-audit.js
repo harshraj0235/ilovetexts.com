@@ -412,7 +412,7 @@ try {
 // ── 26. Removed tools must have redirects to prevent persistent 404s ──────────
 try {
   const config = fs.readFileSync('next.config.mjs', 'utf8');
-  const removedTools = ['gov-doc-translator'];
+  const removedTools = ['gov-doc-translator', 'pdf-compressor'];
   const missing = removedTools.filter(tool => !config.includes(tool));
   if (missing.length > 0) {
     error(`next.config.mjs: removed tools without redirects: [${missing.join(', ')}] — these cause persistent 404 errors in GSC`);

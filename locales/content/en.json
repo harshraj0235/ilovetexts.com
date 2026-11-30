@@ -1298,7 +1298,16 @@
       "whatIs": "The Sentence Case Converter transforms your text so that only the first letter of each sentence is capitalized — just like normal writing. This is the perfect tool for fixing text that was accidentally typed in ALL CAPS, converting titles back to regular sentence format, or normalizing text from various sources. It intelligently detects sentence boundaries (periods, exclamation marks, question marks) and applies correct capitalization.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "What is sentence case?",
+          "answer": "Only the first word of each sentence (and proper nouns) starts with a capital letter, like this sentence."
+        },
+        {
+          "question": "Will names stay capitalised?",
+          "answer": "No automatic tool can recognise every proper noun, so re-capitalise names, brands and places after converting."
+        }
+      ],
       "relatedSearches": []
     },
     "camel-case": {
@@ -1488,11 +1497,33 @@
       "metaTitle": "Character Counter — Count Characters With/Without Spaces Online Free",
       "metaDescription": "Count characters in your text with and without spaces instantly. Perfect for Twitter, Instagram, Google Ads character limits. Free online tool.",
       "keywords": "character counter online free, count characters in text online, character counter for instagram bio, twitter character count checker, character counter with spaces without spaces, letter counter online free, text character limit checker online, character count for google ads, meta description character counter, sms character counter online free",
-      "whatIs": "The Character Counter instantly counts the total number of characters in your text, showing both with-spaces and without-spaces counts. This is essential for staying within character limits on platforms like Twitter/X (280 characters), Instagram bios (150 characters), Google Ads headlines (30 characters), meta descriptions (155 characters), SMS messages (160 characters), and many other platforms with strict character restrictions.",
+      "whatIs": "The character counter shows how many characters your text contains, both with and without spaces. Use it to stay within the limits of social media posts, SMS messages, meta descriptions, form fields and application questions that are measured in characters rather than words.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
-      "relatedSearches": []
+      "faqs": [
+        {
+          "question": "Do spaces count as characters?",
+          "answer": "Usually yes. Most platforms and forms count spaces, which is why both totals are shown."
+        },
+        {
+          "question": "Do emoji count as one character?",
+          "answer": "This counter counts each visible emoji as one character. Some platforms store emoji as two or more characters and count them that way, so leave a little headroom near a limit."
+        },
+        {
+          "question": "Is my text stored?",
+          "answer": "No. Counting happens in your browser."
+        }
+      ],
+      "relatedSearches": [],
+      "seoSections": [
+        {
+          "title": "Character limits you will run into",
+          "paragraphs": [
+            "X (Twitter) posts allow 280 characters, Instagram captions 2,200 and Instagram bios 150. A standard SMS holds 160 characters, but emoji or non-Latin scripts reduce a single message to 70. Google typically shows about 150–160 characters of a meta description and around 60 characters of a title.",
+            "Some emoji and accented letters are made of more than one code point, so different platforms may count them differently. If you are right at a limit, leave a few characters of headroom."
+          ]
+        }
+      ]
     },
     "sentence-counter": {
       "name": "Sentence Counter",
@@ -1611,7 +1642,28 @@
       "whatIs": "The Line Break Remover strips all line breaks (newlines, carriage returns, and line feeds) from your text, joining everything into a single continuous paragraph. This is essential when copying text from PDFs that adds unwanted line breaks, cleaning up formatted emails, preparing text for spreadsheet cells, or converting multi-line text to single-line format.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "How do I fix capitalization after removing line breaks from a PDF?",
+          "answer": "Select the \"Fix Capitalization\" checkbox. When we remove a line break that split a sentence, the tool automatically detects if the next word should be capitalized and fixes it for you."
+        },
+        {
+          "question": "Can I replace line breaks with HTML <br> tags?",
+          "answer": "Yes! Under \"HTML & Advanced Formatting\", choose \"Replace with <br> tags\". You can also choose to wrap paragraphs in <p> tags."
+        },
+        {
+          "question": "How do I remove line breaks from text copied from a PDF?",
+          "answer": "Paste the text and use the option that keeps paragraph breaks. Broken lines inside paragraphs are joined while blank lines between paragraphs stay."
+        },
+        {
+          "question": "Can I replace line breaks with commas?",
+          "answer": "Yes. Choose a replacement character such as a space, comma or nothing."
+        },
+        {
+          "question": "Is my text stored?",
+          "answer": "No. It is processed in your browser."
+        }
+      ],
       "relatedSearches": []
     },
     "remove-extra-spaces": {
@@ -1792,7 +1844,20 @@
       "whatIs": "The Base64 Encoder/Decoder is a free online tool that converts text to Base64 encoding and decodes Base64 strings back to readable text. Base64 is a binary-to-text encoding scheme used extensively in web development — for embedding images in HTML/CSS, encoding data in API requests, storing binary data in JSON, and encoding email attachments (MIME). Our tool processes everything in your browser for complete privacy.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "Is Base64 encryption?",
+          "answer": "No. Base64 is an encoding that anyone can reverse. Never use it to protect passwords or secrets."
+        },
+        {
+          "question": "Why is Base64 output longer than the input?",
+          "answer": "Base64 represents every 3 bytes as 4 characters, so encoded data is about 33% larger."
+        },
+        {
+          "question": "Does it support emoji and non-English text?",
+          "answer": "Yes. Text is encoded as UTF-8 before Base64 encoding."
+        }
+      ],
       "relatedSearches": []
     },
     "url-encode-decode": {
@@ -2254,7 +2319,24 @@
       "whatIs": "The JSON Formatter & Beautifier takes minified or poorly formatted JSON data and transforms it into a beautifully indented, easy-to-read format with proper spacing and line breaks. This is the most-used developer tool for debugging API responses, reading configuration files, and preparing JSON data for documentation. Our formatter handles nested objects, arrays, and all valid JSON data types.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "How do I format minified JSON?",
+          "answer": "Paste your minified JSON string into our formatter. It automatically detects the structure and adds proper indentation (2 spaces), line breaks, and formatting to make it readable. Click \"Copy\" to get the formatted result."
+        },
+        {
+          "question": "What is JSON and why does it need formatting?",
+          "answer": "JSON (JavaScript Object Notation) is a lightweight data format used for APIs, config files, and data exchange. Minified JSON removes all whitespace to save bandwidth, but makes it unreadable. Formatting adds indentation back for human readability."
+        },
+        {
+          "question": "How do I find an error in my JSON?",
+          "answer": "Paste it in. Invalid JSON shows an error describing the problem, such as a trailing comma or missing quote."
+        },
+        {
+          "question": "Is my JSON sent to a server?",
+          "answer": "No. Formatting and validation run in your browser, so API responses and configs stay on your device."
+        }
+      ],
       "relatedSearches": []
     },
     "json-validator": {
@@ -2997,7 +3079,25 @@
         "howToName": "How to generate UUIDs in bulk with {toolName}",
         "howToDesc": "Learn how to generate thousands of UUID v4 strings instantly using {toolName} on {domain}.",
         "howToTool": "Web Browser"
-      }
+      },
+      "faqs": [
+        {
+          "question": "What is a UUID v4?",
+          "answer": "UUID v4 is a 128-bit identifier generated using random numbers, formatted as 8-4-4-4-12 hexadecimal characters (e.g., 550e8400-e29b-41d4-a716-446655440000). The \"4\" in version 4 means it is randomly generated rather than based on time or MAC address."
+        },
+        {
+          "question": "Is it possible to get a duplicate UUID?",
+          "answer": "Theoretically possible but virtually impossible in practice. There are 2^122 possible UUID v4 values. You would need to generate 1 billion UUIDs per second for 85 years to have a 50% chance of a single collision."
+        },
+        {
+          "question": "Should I use UUID v4 or v7?",
+          "answer": "Use v7 for database primary keys because time ordering keeps indexes efficient. Use v4 when you want no timing information in the ID."
+        },
+        {
+          "question": "Can two UUIDs be the same?",
+          "answer": "In practice no. The chance of a v4 collision is so small it can be ignored for real-world systems."
+        }
+      ]
     },
     "password-generator": {
       "name": "Password Generator",
@@ -3005,11 +3105,33 @@
       "metaTitle": "Strong Password Generator — Create Secure Random Passwords Online Free",
       "metaDescription": "Generate strong, secure random passwords with letters, numbers, and symbols. Free online password generator with customizable length.",
       "keywords": "password generator online free, strong password generator free, secure password generator online, random password creator online free, generate strong password free, password generator with special characters, secure password maker online free, create strong password online free",
-      "whatIs": "The Password Generator creates cryptographically strong random passwords using a mix of uppercase letters, lowercase letters, numbers, and special characters. Each generated password is unique and unpredictable. This tool is essential for creating secure passwords for accounts, databases, APIs, and any system requiring strong authentication.",
+      "whatIs": "The password generator creates random passwords using your browser's cryptographically secure random number generator (crypto.getRandomValues). Choose the length and whether to include uppercase letters, lowercase letters, numbers and symbols, and optionally exclude look-alike characters such as l, I, 1, O and 0. Passwords are generated on your device and are never sent anywhere.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
-      "relatedSearches": []
+      "faqs": [
+        {
+          "question": "Is this password generator safe?",
+          "answer": "Yes. Passwords are created in your browser with a cryptographically secure random generator and are not transmitted or stored."
+        },
+        {
+          "question": "Should I exclude similar characters?",
+          "answer": "Exclude look-alike characters if you will type the password by hand or read it aloud. It slightly reduces randomness, so add a character or two of length to compensate."
+        },
+        {
+          "question": "What makes a strong password?",
+          "answer": "Length, randomness and uniqueness. A 16-character random password used on only one site is strong."
+        }
+      ],
+      "relatedSearches": [],
+      "seoSections": [
+        {
+          "title": "How long should a password be?",
+          "paragraphs": [
+            "Length matters more than complexity. A random 16-character password that mixes letters, numbers and symbols is far beyond the reach of brute-force guessing. Use at least 12 characters for everyday accounts and 16 or more for email, banking and password-manager master passwords.",
+            "Never reuse a password across sites. If one site is breached, attackers try the same email and password everywhere else. A password manager lets you use a unique random password for every account without memorising them."
+          ]
+        }
+      ]
     },
     "lorem-ipsum": {
       "name": "Lorem Ipsum Generator",
@@ -3020,7 +3142,20 @@
       "whatIs": "The Lorem Ipsum Generator creates the classic placeholder text used by designers, developers, and publishers worldwide. Lorem Ipsum has been the industry standard dummy text since the 1500s, used to fill layouts when the actual content is not yet available — for website mockups, print designs, presentations, and wireframes.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "What is Lorem Ipsum?",
+          "answer": "Lorem Ipsum is placeholder text derived from a 1st-century BC Latin text by Cicero. It has been used as dummy text in printing and design since the 1500s. It looks like readable text but is intentionally nonsensical so it doesn't distract from the design."
+        },
+        {
+          "question": "What does lorem ipsum mean?",
+          "answer": "It is scrambled Latin derived from a text by Cicero, used since the 1500s as placeholder text so readers focus on layout instead of content."
+        },
+        {
+          "question": "Should I ship lorem ipsum on a live page?",
+          "answer": "No. Replace it with real content before publishing; placeholder text on live pages hurts users and search visibility."
+        }
+      ],
       "relatedSearches": []
     },
     "random-number": {
@@ -3140,8 +3275,33 @@
       "whatIs": "The MD5 Hash Generator creates a 128-bit (32-character hexadecimal) MD5 hash digest of your input text. MD5 (Message Digest Algorithm 5) is widely used for file integrity verification, checksum generation, and data fingerprinting. Note: MD5 is not recommended for security-critical applications due to known collision vulnerabilities — use SHA-256 instead for security purposes.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
-      "relatedSearches": []
+      "faqs": [
+        {
+          "question": "Is MD5 secure for passwords?",
+          "answer": "No. MD5 has known collision vulnerabilities and is too fast for password hashing (enabling brute-force attacks). For password security, use bcrypt, scrypt, or Argon2. Use SHA-256 for general-purpose secure hashing."
+        },
+        {
+          "question": "What is an MD5 hash used for?",
+          "answer": "MD5 is still widely used for file integrity checking (verifying downloads), generating non-security-critical fingerprints, database indexing, and deduplication. It produces a 32-character hexadecimal string."
+        },
+        {
+          "question": "Can an MD5 hash be decrypted?",
+          "answer": "Hashes cannot be decrypted, but short or common inputs can be found by looking them up in precomputed tables."
+        },
+        {
+          "question": "Why does my hash differ from another tool?",
+          "answer": "Check for trailing spaces or line breaks and the text encoding. This tool hashes the UTF-8 bytes of the exact text you enter."
+        }
+      ],
+      "relatedSearches": [],
+      "seoSections": [
+        {
+          "title": "Do not use MD5 for passwords or security",
+          "paragraphs": [
+            "MD5 is cryptographically broken: collisions can be produced deliberately and MD5 hashes of common passwords are easy to reverse with lookup tables. Use it only for non-security checksums. For data integrity against tampering use SHA-256, and for storing passwords use bcrypt, scrypt or Argon2."
+          ]
+        }
+      ]
     },
     "sha1-hash": {
       "name": "SHA-1 Hash",
@@ -3164,7 +3324,24 @@
       "whatIs": "The SHA-256 Hash Generator creates a 256-bit (64-character hexadecimal) hash digest of your input text using the SHA-256 algorithm — the current industry standard for secure hashing. SHA-256 is part of the SHA-2 family and is used in Bitcoin mining, SSL/TLS certificates, digital signatures, password verification, and blockchain technology.",
       "whyChoose": [],
       "useCases": [],
-      "faqs": [],
+      "faqs": [
+        {
+          "question": "What is SHA-256 used for?",
+          "answer": "SHA-256 is used for: Bitcoin and cryptocurrency mining, SSL/TLS certificate verification, digital signatures, password hashing (with salt), file integrity verification, blockchain technology, and any application requiring a secure, collision-resistant hash."
+        },
+        {
+          "question": "Can you reverse a SHA-256 hash?",
+          "answer": "No. SHA-256 is a one-way function — it is computationally infeasible to reverse the hash back to the original input. This is what makes it secure for password storage and digital signatures."
+        },
+        {
+          "question": "Is SHA-256 secure?",
+          "answer": "Yes, SHA-256 has no practical collision attacks. For storing passwords, use a slow password hash such as bcrypt or Argon2 instead of a plain hash."
+        },
+        {
+          "question": "Can I verify a file checksum here?",
+          "answer": "This tool hashes text. To verify a downloaded file, use a file checksum tool or your operating system's command, such as sha256sum or certutil."
+        }
+      ],
       "relatedSearches": []
     },
     "sha512-hash": {
@@ -3560,8 +3737,8 @@
     "ai-prompt-sanitizer": {
       "name": "AI Prompt Sanitizer",
       "description": "Clean text and remove markdown for ChatGPT to save tokens",
-      "metaTitle": "AI Prompt Sanitizer — Clean Text for ChatGPT & Save Tokens",
-      "metaDescription": "Clean messy text, strip markdown, remove HTML, and compress whitespace before pasting to ChatGPT or Claude. Save AI tokens and improve response quality.",
+      "metaTitle": "Clean ChatGPT Text — Remove Markdown & Hidden Characters",
+      "metaDescription": "Remove asterisks, hashtags, HTML tags, smart quotes and invisible zero-width characters from ChatGPT or AI text before pasting. Free, runs in your browser.",
       "keywords": "clean text for chatgpt, ai prompt formatter online, remove markdown for claude, save tokens chatgpt text cleaner, strip formatting for llm, sanitize text for ai prompt, remove zero width spaces online",
       "whatIs": "The AI Prompt Sanitizer is a tool built specifically for heavy ChatGPT and Claude users. When you copy text from PDFs, websites, or code editors, you often copy invisible \"garbage\" like zero-width spaces, excessive markdown, smart quotes, and HTML tags. These hidden characters waste your valuable AI token limits and can confuse the model. This tool strips all formatting, normalizes text, and compresses whitespace to make your prompt as token-efficient as possible.",
       "whyChoose": [],
@@ -3572,8 +3749,8 @@
     "secure-email-extractor": {
       "name": "Secure Email Extractor",
       "description": "Extract emails locally from any text without server tracking",
-      "metaTitle": "Secure Email Extractor — Extract Emails from Text Safely",
-      "metaDescription": "Extract email addresses from massive blocks of text safely in your browser. 100% private. We NEVER save, steal, or track your extracted leads.",
+      "metaTitle": "Extract Unique Emails — Deduplicated, Sorted Email List",
+      "metaDescription": "Pull every email address out of text, remove duplicates, lowercase and sort them into a clean list ready for a spreadsheet. Free, runs in your browser.",
       "keywords": "extract emails from text online, safe email extractor no tracking, find emails in text privacy, client side email extractor, extract email addresses free, pull emails from document online, secure data extractor free",
       "whatIs": "The Secure Email Extractor solves a major privacy problem on the internet. Most free email extraction websites secretly harvest and save the emails you extract, selling your leads to spammers. Our tool is 100% client-side. It uses JavaScript running locally on your device to scan your text and pull out every email address. Your data never leaves your computer, making it the safest way to extract leads online.",
       "whyChoose": [],
@@ -3837,12 +4014,29 @@
         {
           "question": "Can I use this on Instagram?",
           "answer": "Yes! Because it uses Unicode, you can paste it directly into your Instagram bio or captions."
+        },
+        {
+          "question": "How do I copy and paste cursive letters?",
+          "answer": "Type your text, then copy the cursive output and paste it anywhere."
+        },
+        {
+          "question": "Why does some cursive text show as boxes?",
+          "answer": "Older devices may lack the font needed to display these Unicode characters. Most modern phones and browsers show them correctly."
         }
       ],
       "relatedSearches": [
         "cursive font generator",
         "aesthetic text generator",
         "fancy text copy paste"
+      ],
+      "seoSections": [
+        {
+          "title": "Cursive text for bios and captions",
+          "paragraphs": [
+            "Script letters stand out in social bios, display names, quotes and invitations. Use them for a few words rather than whole paragraphs; long passages are harder to read.",
+            "Screen readers may read Unicode styled letters as symbols or skip them, so avoid using them for important information such as your name in a bio or links."
+          ]
+        }
       ]
     },
     "strikethrough-text": {
@@ -3871,6 +4065,14 @@
         {
           "question": "How does strikethrough work?",
           "answer": "It uses a special Unicode 'combining character' that overlays a line on top of the preceding letter."
+        },
+        {
+          "question": "How do I cross out text on Instagram or X?",
+          "answer": "Generate strikethrough text here, copy it and paste it into your post or bio."
+        },
+        {
+          "question": "Does strikethrough work in WhatsApp?",
+          "answer": "Yes. WhatsApp also has built-in formatting: wrap text in tildes, like ~text~."
         }
       ],
       "relatedSearches": [
@@ -3937,6 +4139,10 @@
         {
           "question": "Does it support numbers?",
           "answer": "Yes, it converts numbers 0-9 into bubble numbers (⓪-⑨) as well."
+        },
+        {
+          "question": "Can I use bubble letters in usernames?",
+          "answer": "Many apps accept them, but some games and platforms restrict usernames to plain letters."
         }
       ],
       "relatedSearches": [
@@ -4013,10 +4219,10 @@
     "invisible-text-generator": {
       "name": "Invisible Text Generator",
       "description": "Generate blank, invisible space characters that you can copy and paste.",
-      "metaTitle": "Invisible Text Generator — Blank Space Copy Paste",
-      "metaDescription": "Create invisible characters and empty spaces for gaming and social media. Copy and paste zero-width and blank text instantly.",
+      "metaTitle": "Invisible Character — Copy Blank Text & Empty Space",
+      "metaDescription": "Copy an invisible character or turn text into blank space. Useful for empty names, blank messages and spacing in bios. Free, one click, works on mobile.",
       "keywords": "invisible character blank space copy paste, empty text generator, zero width space maker",
-      "whatIs": "The Invisible Text Generator converts your input into completely invisible Braille Pattern Blank (U+2800) characters. Unlike regular spacebars which get trimmed or ignored by most apps, this invisible text behaves like real letters, allowing you to send 'empty' messages or create blank usernames on platforms like Discord, WhatsApp, and popular games.",
+      "whatIs": "This invisible text generator replaces every visible character in your text with the Braille Pattern Blank (U+2800), a Unicode character that displays as empty space but is not removed when you paste it. Spaces and line breaks are kept, so the blank text keeps the same shape as the original. People use it to create blank names and messages, empty-looking posts and extra spacing where normal spaces get trimmed.",
       "whyChoose": [
         {
           "title": "Bypasses Trimming",
@@ -4034,13 +4240,33 @@
       ],
       "faqs": [
         {
-          "question": "Is this a zero-width space?",
-          "answer": "It primarily uses the Braille blank character, which occupies physical width but remains completely invisible."
+          "question": "How do I copy an invisible character?",
+          "answer": "Type or paste any text, then press copy. Every visible letter is replaced with an invisible character you can paste anywhere."
+        },
+        {
+          "question": "Which invisible character does this use?",
+          "answer": "The Braille Pattern Blank, Unicode U+2800."
+        },
+        {
+          "question": "Can I send a blank WhatsApp message?",
+          "answer": "In many cases yes: paste one or more invisible characters into the message box and send."
         }
       ],
       "relatedSearches": [
-        "invisible letter copy",
-        "empty message whatsapp"
+        "invisible character",
+        "blank text copy paste",
+        "empty character",
+        "invisible name",
+        "blank space copy"
+      ],
+      "seoSections": [
+        {
+          "title": "Why normal spaces do not work",
+          "paragraphs": [
+            "Most apps trim ordinary spaces from the start and end of names and messages, and many reject a field that contains only spaces. The Braille Pattern Blank is treated as a real character, so it survives copy and paste while still looking empty.",
+            "Some apps and games deliberately block invisible characters in usernames. If one is rejected, the platform does not allow it and no character will work reliably."
+          ]
+        }
       ]
     },
     "demonic-cursed-text": {
@@ -4082,7 +4308,7 @@
       "metaTitle": "Small Text Generator — Tiny Superscript Letters",
       "metaDescription": "Create tiny letters effortlessly. Convert your normal text into small superscript or subscript characters to copy and paste.",
       "keywords": "tiny text generator superscript subscript letters, small text copy paste",
-      "whatIs": "The Small Text Generator maps your standard alphabet characters to their Unicode superscript equivalents. This shrinks your text, making it look tiny (ˡᶦᵏᵉ ᵗʰᶦˢ). It's incredibly popular for aesthetic usernames, whispering effects in chat, and adding disclaimers in posts.",
+      "whatIs": "The small text generator converts letters and numbers into tiny superscript-style Unicode characters (ᵗⁱⁿʸ ᵗᵉˣᵗ). These letters are Unicode characters, not a font, so they stay styled when you paste them into Instagram, TikTok, X, Discord or WhatsApp. Digits and the symbols + − = ( ) also have small versions. A few letters, such as q, have no small Unicode equivalent and are left as normal letters.",
       "whyChoose": [
         {
           "title": "Aesthetic Output",
@@ -4102,11 +4328,32 @@
         {
           "question": "Does it support capital letters?",
           "answer": "Yes, it supports mapping both uppercase and lowercase letters to tiny variants where Unicode allows."
+        },
+        {
+          "question": "How do I make small text on Instagram?",
+          "answer": "Type your text here, copy the small version and paste it into your bio or caption."
+        },
+        {
+          "question": "Why are some letters not small?",
+          "answer": "Unicode has no superscript version of a few letters, such as q, so they stay normal size."
+        },
+        {
+          "question": "Is it a font?",
+          "answer": "No. Each letter is a separate Unicode character, which is why it can be copied and pasted."
         }
       ],
       "relatedSearches": [
         "superscript generator",
         "tiny letters maker"
+      ],
+      "seoSections": [
+        {
+          "title": "Where small text works",
+          "paragraphs": [
+            "Small text is popular for Instagram and TikTok bios, gaming nicknames, Discord status messages and subtle captions. It works anywhere that accepts Unicode text, which today is almost every app and website.",
+            "Screen readers may read Unicode styled letters as symbols or skip them, so avoid using them for important information such as your name in a bio or links."
+          ]
+        }
       ]
     },
     "syllable-counter": {
@@ -4408,14 +4655,49 @@
         "title": "Free HTML to Markdown Converter Online | ilovetexts",
         "description": "Convert HTML code snippets into clean Markdown text. Perfect for migrating blogs and content."
       },
-      "content": "## Why Convert HTML to Markdown?\nMarkdown is the standard for modern documentation. Easily convert your old HTML pages into clean Markdown.\n## Features\n- **GitHub Flavored Markdown:** Supports tables, strikethrough, and fenced code blocks.\n- **Robust Parsing:** Powered by the industry-standard Turndown library."
+      "content": "## Why Convert HTML to Markdown?\nMarkdown is the standard for modern documentation. Easily convert your old HTML pages into clean Markdown.\n## Features\n- **GitHub Flavored Markdown:** Supports tables, strikethrough, and fenced code blocks.\n- **Robust Parsing:** Powered by the industry-standard Turndown library.",
+      "metaTitle": "HTML to Markdown Converter — Free Online",
+      "metaDescription": "Convert HTML to clean Markdown for README files, docs, wikis and AI prompts. Headings, links, lists, tables and code blocks are preserved. Free, runs in your browser.",
+      "whatIs": "Paste HTML and get Markdown back. Headings, paragraphs, bold and italic text, links, images, lists, code blocks and tables are converted to their Markdown equivalents, and scripts and styles are dropped. Use it to move web content into GitHub, Notion, Obsidian or a static site generator.",
+      "faqs": [
+        {
+          "question": "Does it keep links and images?",
+          "answer": "Yes. Links become [text](url) and images become ![alt](src)."
+        },
+        {
+          "question": "Can I convert a whole web page?",
+          "answer": "Yes. Paste the page HTML; navigation and boilerplate are converted too, so you may want to trim them afterwards."
+        }
+      ],
+      "relatedSearches": [
+        "html to markdown",
+        "convert html to md",
+        "html to markdown converter"
+      ]
     },
     "csv-to-html-table": {
       "seo": {
         "title": "Free CSV to HTML Table Converter Online | ilovetexts",
         "description": "Convert CSV data directly into responsive HTML table code. Live preview included."
       },
-      "content": "## CSV to HTML Table\nStop writing `<tr>` and `<td>` tags manually. Generate perfect HTML tables from your spreadsheet data.\n## Features\n- **Inline Styling:** Optionally inject clean CSS styles directly into the table elements.\n- **Header Rows:** Automatically convert the first row of your CSV into `<th>` tags."
+      "content": "## CSV to HTML Table\nStop writing `<tr>` and `<td>` tags manually. Generate perfect HTML tables from your spreadsheet data.\n## Features\n- **Inline Styling:** Optionally inject clean CSS styles directly into the table elements.\n- **Header Rows:** Automatically convert the first row of your CSV into `<th>` tags.",
+      "metaTitle": "CSV to HTML Table Converter — Free Online",
+      "metaDescription": "Turn CSV data into a clean HTML table you can paste into a website, email or CMS. Header row support and copy-ready code. Free, private, runs in your browser.",
+      "whatIs": "Paste CSV and get an HTML table with a header row and one row per record. Copy the code into a website, blog post, email template or documentation page.",
+      "faqs": [
+        {
+          "question": "Is the first row used as headers?",
+          "answer": "Yes, when the header option is on, the first row becomes the table header."
+        },
+        {
+          "question": "Does it handle commas inside quotes?",
+          "answer": "Yes. Quoted values that contain commas stay in one cell."
+        }
+      ],
+      "relatedSearches": [
+        "csv to html table",
+        "convert csv to html"
+      ]
     },
     "json-to-html-table": {
       "seo": {
@@ -4429,21 +4711,52 @@
         "title": "Free YAML to XML Converter Online | ilovetexts",
         "description": "Convert YAML configuration files into structured XML format instantly. Free, secure, and fully client-side."
       },
-      "content": "## YAML to XML Conversion\nNeed to feed YAML configurations into an older enterprise system? Convert your YAML into XML safely and securely.\n## Features\n- **Root Node Customization:** Specify exactly what the root XML node should be called.\n- **Deep Parsing:** Safely converts complex nested arrays and objects from YAML into valid XML tags."
+      "content": "## YAML to XML Conversion\nNeed to feed YAML configurations into an older enterprise system? Convert your YAML into XML safely and securely.\n## Features\n- **Root Node Customization:** Specify exactly what the root XML node should be called.\n- **Deep Parsing:** Safely converts complex nested arrays and objects from YAML into valid XML tags.",
+      "metaTitle": "YAML to XML Converter — Free Online",
+      "metaDescription": "Convert YAML to well-formed XML in one click. Nested maps and lists become nested elements. Free and private, runs in your browser.",
+      "whatIs": "Paste YAML and get the equivalent XML. Keys become element names, nested mappings become nested elements and list items are repeated elements, so configuration and data files can be used by XML-based systems.",
+      "faqs": [
+        {
+          "question": "What happens to keys that are not valid XML names?",
+          "answer": "XML element names cannot start with a number or contain spaces, so such keys are adjusted to valid names."
+        }
+      ]
     },
     "toml-to-json": {
       "seo": {
         "title": "Free TOML to JSON Converter Online | ilovetexts",
         "description": "Parse and convert TOML configuration files into JSON format. Fast, free, and accurate."
       },
-      "content": "## Parse TOML to JSON\nTOML (Tom's Obvious, Minimal Language) is great for humans, but machines prefer JSON. Use this tool to bridge the gap.\n## Features\n- **Flawless Parsing:** Powered by industry-standard TOML parsing libraries to ensure 100% accuracy, even with complex dates and arrays.\n- **Secure:** Operates entirely within your browser for ultimate privacy."
+      "content": "## Parse TOML to JSON\nTOML (Tom's Obvious, Minimal Language) is great for humans, but machines prefer JSON. Use this tool to bridge the gap.\n## Features\n- **Flawless Parsing:** Powered by industry-standard TOML parsing libraries to ensure 100% accuracy, even with complex dates and arrays.\n- **Secure:** Operates entirely within your browser for ultimate privacy.",
+      "metaTitle": "TOML to JSON Converter — Free Online",
+      "metaDescription": "Convert TOML config files (Cargo.toml, pyproject.toml) to JSON. Tables, arrays and dates are preserved. Free and private, runs in your browser.",
+      "whatIs": "Paste TOML such as Cargo.toml, pyproject.toml or a Hugo config and get the equivalent JSON. Tables become objects, arrays of tables become arrays and dates are kept as strings.",
+      "faqs": [
+        {
+          "question": "Does it validate TOML?",
+          "answer": "Yes. Invalid TOML shows an error with the problem instead of producing output."
+        }
+      ],
+      "relatedSearches": [
+        "toml to json",
+        "convert toml to json"
+      ]
     },
     "json-to-toml": {
       "seo": {
         "title": "Free JSON to TOML Converter Online | ilovetexts",
         "description": "Generate human-readable TOML files from JSON data payloads. 100% free client-side tool."
       },
-      "content": "## Convert JSON back to TOML\nGenerate clean, readable TOML configurations from your JSON data.\n## Features\n- **Instant Generation:** Converts your data on the fly.\n- **Developer Friendly:** Perfect for generating configuration files for Rust and other modern ecosystems."
+      "content": "## Convert JSON back to TOML\nGenerate clean, readable TOML configurations from your JSON data.\n## Features\n- **Instant Generation:** Converts your data on the fly.\n- **Developer Friendly:** Perfect for generating configuration files for Rust and other modern ecosystems.",
+      "metaTitle": "JSON to TOML Converter — Free Online",
+      "metaDescription": "Convert JSON to TOML for config files like pyproject.toml and Cargo.toml. Nested objects become tables. Free and private, runs in your browser.",
+      "whatIs": "Paste JSON and get TOML. Nested objects become [tables], arrays of objects become [[arrays of tables]], and simple values are written as key = value pairs.",
+      "faqs": [
+        {
+          "question": "Can every JSON file be converted to TOML?",
+          "answer": "Most can. TOML has no null value, so null fields are left out."
+        }
+      ]
     },
     "bcrypt-generator": {
       "name": "Bcrypt Generator & Checker",
@@ -5377,12 +5690,12 @@
       ]
     },
     "compress-pdf": {
-      "name": "Compress PDF Online Free",
+      "name": "Compress PDF",
       "description": "Reduce PDF file size by adjusting quality — free, browser-based, no upload required.",
-      "metaTitle": "Compress PDF Online Free — Reduce File Size, No Upload",
-      "metaDescription": "Compress and reduce PDF file size online for free. Adjust image quality 40–100% to control compression. No file upload, no server processing, no signup, no watermark.",
+      "metaTitle": "Compress PDF — Reduce PDF File Size Online Free",
+      "metaDescription": "Reduce PDF file size online with three quality levels and a before/after size comparison. Compress several PDFs at once in your browser, no upload or signup.",
       "keywords": "compress pdf online free, reduce pdf file size free, shrink pdf no upload, pdf compressor browser, make pdf smaller online free, pdf file size reducer free no watermark",
-      "whatIs": "Our PDF Compressor reduces file size by re-rendering page images at lower JPEG quality using the browser Canvas API and pdf-lib. Most effective on image-heavy or scanned PDFs. Text-only PDFs may see minimal reduction since text data is already compact.",
+      "whatIs": "Compress PDF reduces the file size of PDF documents so they fit email attachment limits, upload forms and messaging apps. Choose one of three quality levels, compress one or several files at once, and compare the original and compressed size before you download. The PDFs are processed in your browser, so they are not uploaded to a server. Free users can compress up to 3 files per day.",
       "whyChoose": [
         {
           "icon": "📦",
@@ -5406,31 +5719,50 @@
         }
       ],
       "useCases": [
-        "Reduce PDF size for email attachments under 10MB limits",
-        "Compress scanned documents for faster sharing",
-        "Make PDFs smaller before uploading to a website",
-        "Reduce file size before cloud storage upload"
+        "Shrink a scanned document to meet an online form size limit",
+        "Make a PDF small enough to send by email or WhatsApp",
+        "Reduce the size of a portfolio or presentation exported from PowerPoint",
+        "Compress several invoices or reports in one go"
       ],
       "faqs": [
         {
-          "question": "How much can I compress a PDF?",
-          "answer": "Image-heavy or scanned PDFs can reduce by 50–80%. Text-only PDFs have minimal reduction since text is already compact."
+          "question": "How do I reduce the size of a PDF for free?",
+          "answer": "Add your PDF, pick a quality level, press compress and download the smaller file. Free users can compress up to 3 files per day."
         },
         {
-          "question": "Does compression reduce quality?",
-          "answer": "Lower quality settings reduce image sharpness. Use the slider to find the right balance."
+          "question": "Will compressing a PDF reduce its quality?",
+          "answer": "Images inside the PDF may lose some sharpness at stronger levels. Text usually stays sharp. Use the highest quality level if the document will be printed."
         },
         {
-          "question": "Is my PDF uploaded to a server?",
-          "answer": "No. All compression runs locally in your browser using pdf-lib."
+          "question": "Are my PDFs uploaded?",
+          "answer": "No. Compression runs in your browser and the files stay on your device."
+        },
+        {
+          "question": "How do I compress a PDF to under 200 KB?",
+          "answer": "Choose the strongest level. If the file is still too large, split off pages you do not need or lower the resolution of the original scan, then compress again."
         }
       ],
       "relatedSearches": [
-        "compress pdf online free",
-        "reduce pdf file size free no upload",
-        "shrink pdf browser",
-        "pdf compressor no signup",
-        "make pdf smaller online free no watermark"
+        "compress pdf",
+        "reduce pdf size",
+        "pdf compressor",
+        "compress pdf to 200kb",
+        "shrink pdf for email"
+      ],
+      "seoSections": [
+        {
+          "title": "Which compression level should I choose?",
+          "paragraphs": [
+            "Use the highest quality level for documents you will print or that contain small text and detailed charts. Use the balanced level for most email and upload limits. Use the strongest compression when you only need to read the document on screen and the size limit is strict, such as government or job portals that accept 200 KB to 2 MB.",
+            "PDFs made mostly of photos or scans shrink the most. PDFs that contain only text are often already small, so compression may save little space."
+          ]
+        },
+        {
+          "title": "Common PDF size limits",
+          "paragraphs": [
+            "Gmail and Outlook attachments are limited to 20–25 MB. Many university, visa and job application portals accept PDFs between 1 MB and 5 MB, and some Indian government portals require files under 200 KB or 500 KB. Check the limit first, then pick the lightest compression level that gets under it."
+          ]
+        }
       ]
     },
     "protect-pdf": {
@@ -5601,6 +5933,14 @@
         {
           "question": "What is aspect ratio lock?",
           "answer": "When locked, changing the width automatically updates the height (and vice versa) to maintain the original proportions."
+        },
+        {
+          "question": "How do I resize an image without losing quality?",
+          "answer": "Make it smaller rather than larger, and keep the aspect ratio locked. Enlarging an image cannot add detail."
+        },
+        {
+          "question": "Are my images uploaded?",
+          "answer": "No. Resizing happens in your browser."
         }
       ],
       "relatedSearches": [
@@ -5677,7 +6017,7 @@
       "metaTitle": "JPG to PDF Converter Free Online — No Upload, No Watermark",
       "metaDescription": "Convert JPG, PNG or any image to PDF online for free. Combine multiple images into one PDF. Choose page size, orientation and image fit. No file upload, no watermark, no signup.",
       "keywords": "jpg to pdf converter free online, image to pdf converter free, convert jpg to pdf no upload, multiple images to pdf free, photo to pdf online free no signup, png to pdf free",
-      "whatIs": "Our JPG to PDF converter combines one or more images (JPG, PNG, WebP, GIF) into a single PDF document using the jsPDF library — entirely in your browser. Choose page size (A4, A3, Letter, Legal), orientation (portrait or landscape), image fit mode (fit to page proportionally, fill page, or original size) and margin. Each image becomes one PDF page. Drag and drop to reorder images before converting.",
+      "whatIs": "JPG to PDF combines one or more images into a single PDF document. Arrange the images in the order you want, choose A4 or Letter page size, portrait or landscape orientation, and the page margin, then download the PDF. It is useful for turning phone photos of documents, receipts and certificates into one file you can email or upload. Images are processed in your browser.",
       "whyChoose": [
         {
           "icon": "📄",
@@ -5709,16 +6049,16 @@
       ],
       "faqs": [
         {
-          "question": "How many images can I convert to PDF?",
-          "answer": "No hard limit. Each image becomes one PDF page. Very large numbers of images may be slow on older devices."
+          "question": "How do I combine multiple JPGs into one PDF?",
+          "answer": "Add all the images, put them in order, choose the page size and orientation, and download. Each image becomes one page."
         },
         {
-          "question": "Will there be a watermark on the PDF?",
-          "answer": "No. The output PDF is completely clean with no watermarks or branding."
+          "question": "Does it work with PNG and other images?",
+          "answer": "Yes. Common image formats such as JPG and PNG are supported."
         },
         {
-          "question": "What image formats are supported?",
-          "answer": "JPG, PNG, WebP, GIF and any image format supported by your browser."
+          "question": "Are my photos uploaded?",
+          "answer": "No. The PDF is created in your browser."
         }
       ],
       "relatedSearches": [
@@ -8070,8 +8410,8 @@
         "mrbeast subtitle generator",
         "break text into lines online"
       ],
-      "metaTitle": "Instagram Caption Formatter — Line Breaks & Spacing Fixer",
-      "metaDescription": "Add clean line breaks and spacing to Instagram, LinkedIn and TikTok captions so they do not collapse into one block. Free caption formatter, no signup."
+      "metaTitle": "Video Caption Chunker — Split Scripts for Reels & Shorts",
+      "metaDescription": "Split a script into short 3–6 word caption chunks for TikTok, Reels and Shorts, ready to paste into CapCut or Premiere. Free, runs in your browser."
     },
     "json-to-markdown": {
       "whatIs": "The JSON to Markdown Table converter takes raw JSON or API responses and instantly transforms them into clean, copy-pasteable Markdown tables perfect for Notion, GitHub, or Obsidian.",
@@ -8624,6 +8964,364 @@
         "edit pdf image word online free",
         "all file types text editor",
         "upload any file and edit text"
+      ]
+    },
+    "word-counter": {
+      "metaTitle": "Word Counter — Count Words & Characters Online Free",
+      "metaDescription": "Free word counter: count words, characters, sentences and paragraphs as you type, with reading time, readability score and keyword density.",
+      "whatIs": "This word counter counts words, characters (with and without spaces), sentences and paragraphs live as you type or paste. It also estimates reading and speaking time, scores readability, lists your most-used keywords and phrases, and checks your text against limits for X (Twitter), Instagram captions and bios. You can set a word or character goal for an essay, blog post or product description, upload a .txt, .md, .csv, .html or .pdf file, and download a full word-count report.",
+      "seoSections": [
+        {
+          "title": "How words and characters are counted",
+          "paragraphs": [
+            "A word is any run of letters or numbers separated by spaces or line breaks, so hyphenated terms such as \"well-known\" count as one word and numbers such as \"2026\" count as one word. This matches how Microsoft Word and Google Docs count in most cases, although results can differ slightly for URLs, emoji and text in languages that do not separate words with spaces.",
+            "Characters are shown two ways: with spaces (the number most social networks and form fields use) and without spaces (often used for translation pricing and some academic limits)."
+          ]
+        },
+        {
+          "title": "Reading time, speaking time and readability",
+          "paragraphs": [
+            "Reading time assumes about 238 words per minute, the average silent reading speed for adults; speaking time assumes about 150 words per minute for presentations, videos and speeches. Both speeds can be adjusted to match your audience.",
+            "The readability score is based on sentence length and syllables per word. Shorter sentences and simpler words raise the score. Use it as a guide for web and marketing copy rather than a rule: technical and academic writing is naturally harder to read."
+          ]
+        },
+        {
+          "title": "Common word count targets",
+          "paragraphs": [
+            "Typical targets are 280 characters for a post on X, 2,200 characters for an Instagram caption, 150 characters for an Instagram bio, 300–650 words for a college application essay, 1,500–2,500 words for an in-depth blog post and 150–160 characters for a search result meta description. Always check the exact limit set by your school, publisher or platform."
+          ]
+        }
+      ],
+      "useCases": [
+        "Check an essay or assignment against a minimum or maximum word limit",
+        "Keep a college application or scholarship essay under its word cap",
+        "Fit a post within X, Instagram or LinkedIn character limits",
+        "Estimate how long a speech, script or presentation will take to deliver",
+        "Find overused words and phrases before publishing a blog post",
+        "Count words in a PDF or text file without opening Word"
+      ],
+      "faqs": [
+        {
+          "question": "Is this word counter free?",
+          "answer": "Yes. It is free with no signup and no limit on text length for normal use."
+        },
+        {
+          "question": "Is my text saved or uploaded?",
+          "answer": "Counting happens in your browser. Your text is not sent to a server."
+        },
+        {
+          "question": "Why is my word count different from Microsoft Word or Google Docs?",
+          "answer": "Each tool treats some items differently, such as URLs, emoji, em dashes without spaces and text in languages without spaces between words. Differences are usually only a few words."
+        },
+        {
+          "question": "Does it count characters with and without spaces?",
+          "answer": "Yes. Both totals are shown, along with sentences, paragraphs and lines."
+        },
+        {
+          "question": "How many pages is 1,000 words?",
+          "answer": "About 2 pages single-spaced or 4 pages double-spaced in a 12 pt font with standard margins."
+        },
+        {
+          "question": "Can I count words in a PDF?",
+          "answer": "Yes. Upload a PDF that contains selectable text. Scanned PDFs need OCR first."
+        }
+      ],
+      "relatedSearches": [
+        "word counter",
+        "character counter",
+        "word count checker",
+        "essay word counter",
+        "count words in pdf",
+        "how many words is my essay"
+      ]
+    },
+    "batch-pdf-processor": {
+      "metaTitle": "Batch PDF Processor — Merge, Compress & Extract Many PDFs",
+      "metaDescription": "Process many PDFs at once: extract text, merge into one file, convert pages to JPG or compress. Download results as a ZIP. Free tier included, runs in your browser.",
+      "whatIs": "Add several PDFs and run one operation on all of them: extract text, merge everything into one PDF, convert pages to JPG images or compress the files. Results download together as a ZIP. Free users can process up to 3 files per batch; paid plans raise the limit.",
+      "faqs": [
+        {
+          "question": "How many PDFs can I process at once?",
+          "answer": "Up to 3 files per batch on the free plan, and more on paid plans."
+        },
+        {
+          "question": "Are files uploaded?",
+          "answer": "No. Processing happens in your browser."
+        }
+      ]
+    },
+    "job-application-pack": {
+      "metaTitle": "Job Application Kit — Tailored Resume, Cover Letter & Emails",
+      "metaDescription": "Paste your resume and a job description to draft a tailored resume, cover letter, HR email, LinkedIn message and follow-up email, with ATS keyword matching. Free.",
+      "whatIs": "Paste your resume and the job description. The tool compares them, highlights matching and missing keywords for applicant tracking systems (ATS), and drafts a tailored resume, cover letter, email to HR, LinkedIn message and follow-up email. Download all five as Word documents in one ZIP and edit them before sending.",
+      "faqs": [
+        {
+          "question": "Will this get my resume past an ATS?",
+          "answer": "It shows which keywords from the job description are missing from your resume. Add the ones that genuinely describe your experience; no tool can guarantee an interview."
+        },
+        {
+          "question": "Can I edit the documents?",
+          "answer": "Yes. They download as .docx files you can edit in Word or Google Docs."
+        }
+      ],
+      "relatedSearches": [
+        "cover letter generator",
+        "tailor resume to job description",
+        "ats resume checker"
+      ]
+    },
+    "bank-statement-financial-report": {
+      "metaTitle": "Bank Statement Analyzer — Spending Report & Excel Export",
+      "metaDescription": "Upload a bank statement PDF or CSV to categorise spending, spot subscriptions, compare income vs expenses by month and export an Excel report. Runs in your browser.",
+      "whatIs": "Upload a bank statement as PDF or CSV. Transactions are categorised, recurring subscriptions are flagged, and monthly income and spending are charted. Export a multi-sheet Excel report for budgeting, tax preparation or a loan application. The file is processed in your browser.",
+      "faqs": [
+        {
+          "question": "Which banks are supported?",
+          "answer": "It is designed for common statement layouts from Indian and international banks. Check totals against your statement, as unusual layouts may need correction."
+        },
+        {
+          "question": "Is my statement uploaded?",
+          "answer": "No. It is processed in your browser."
+        }
+      ],
+      "relatedSearches": [
+        "bank statement analyzer",
+        "analyze bank statement",
+        "spending report from bank statement"
+      ]
+    },
+    "video-to-mp3": {
+      "metaTitle": "Video to MP3 Converter — Extract Audio from Video Free",
+      "metaDescription": "Extract the audio from MP4, MOV, MKV, WEBM or AVI videos and save it as MP3. Free, no upload — conversion runs in your browser.",
+      "whatIs": "Extract the soundtrack of a video as an MP3 file. Supports MP4, MOV, MKV, WEBM, AVI, FLV and MPEG. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Is the video uploaded?",
+          "answer": "No. Conversion runs in your browser with FFmpeg."
+        },
+        {
+          "question": "Can I convert long videos?",
+          "answer": "Yes, within your device's memory. Very long or 4K videos may be slow on phones."
+        }
+      ],
+      "relatedSearches": [
+        "video to mp3",
+        "extract audio from video",
+        "convert video to audio"
+      ]
+    },
+    "mp4-to-mp3": {
+      "metaTitle": "MP4 to MP3 Converter — Free, No Upload",
+      "metaDescription": "Convert MP4 to MP3 online free. Extract audio from MP4 and M4V videos in your browser — no upload, no signup, no watermark.",
+      "whatIs": "Convert an MP4 or M4V video to an MP3 audio file. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Is MP4 to MP3 conversion free?",
+          "answer": "Yes, with no signup and no watermark."
+        },
+        {
+          "question": "Does it work on iPhone and Android?",
+          "answer": "Yes, in a modern mobile browser, although large files are faster on a computer."
+        }
+      ],
+      "relatedSearches": [
+        "mp4 to mp3",
+        "convert mp4 to mp3"
+      ]
+    },
+    "video-to-gif": {
+      "metaTitle": "Video to GIF Converter — Make GIFs from MP4 Free",
+      "metaDescription": "Turn a video clip into an animated GIF. Works with MP4, MOV, WEBM and more. Free, no upload — runs in your browser.",
+      "whatIs": "Convert a short video clip into an animated GIF for chats, docs and social posts. Shorter clips and smaller dimensions produce smaller GIFs. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Why is my GIF so large?",
+          "answer": "GIF is an old, inefficient format. Use a shorter clip and smaller size for a lighter file."
+        }
+      ],
+      "relatedSearches": [
+        "video to gif",
+        "mp4 to gif"
+      ]
+    },
+    "mp4-converter": {
+      "metaTitle": "Video Converter — Convert MOV, MKV, WEBM, AVI to MP4",
+      "metaDescription": "Convert MOV, MKV, WEBM, AVI and FLV videos to MP4 for phones, editors and social media. Free, no upload — conversion runs in your browser.",
+      "whatIs": "Convert videos to MP4 (H.264), the most widely supported video format. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "How do I convert MOV to MP4?",
+          "answer": "Add the MOV file, start the conversion and download the MP4."
+        }
+      ],
+      "relatedSearches": [
+        "mov to mp4",
+        "mkv to mp4",
+        "webm to mp4",
+        "video converter"
+      ]
+    },
+    "video-compressor": {
+      "metaTitle": "Video Compressor — Reduce Video File Size Free",
+      "metaDescription": "Compress MP4 and other videos to a smaller file size for WhatsApp, email and uploads. Free, no upload, no watermark — runs in your browser.",
+      "whatIs": "Reduce a video's file size so it fits messaging, email and upload limits. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Will compression reduce quality?",
+          "answer": "Some quality is traded for size. Stronger compression gives smaller files with more visible softness."
+        }
+      ],
+      "relatedSearches": [
+        "compress video",
+        "reduce video size",
+        "video compressor for whatsapp"
+      ]
+    },
+    "video-to-frames": {
+      "metaTitle": "Video to Frames — Extract Images from Video Free",
+      "metaDescription": "Extract frames from a video as images and download them as a ZIP. Free, no upload — runs in your browser.",
+      "whatIs": "Save individual frames from a video as images, downloaded together in a ZIP. Useful for thumbnails, storyboards and datasets. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "What format are the frames?",
+          "answer": "They are saved as image files inside a ZIP."
+        }
+      ],
+      "relatedSearches": [
+        "video to frames",
+        "extract frames from video"
+      ]
+    },
+    "video-transcript": {
+      "metaTitle": "Video to Text — Transcribe Video Online Free",
+      "metaDescription": "Turn the speech in a video into text using your browser's speech recognition. Download a plain-text transcript. Free, works best in Chrome.",
+      "whatIs": "Create a plain-text transcript of the speech in a video. Transcription uses your browser's built-in speech recognition, which works best in Google Chrome. The video is played while the browser listens, so run it in a quiet room with sound on. In Chrome, speech recognition audio is processed by Google. Accuracy depends on audio quality, accents and background noise, so review the text before use.",
+      "faqs": [
+        {
+          "question": "Which browser should I use?",
+          "answer": "Google Chrome or Microsoft Edge, which have built-in speech recognition."
+        },
+        {
+          "question": "Is it private?",
+          "answer": "The video file is not uploaded, but in Chrome the speech audio is sent to Google's speech service for recognition."
+        }
+      ],
+      "relatedSearches": [
+        "video to text",
+        "transcribe video"
+      ]
+    },
+    "video-to-srt": {
+      "metaTitle": "Video to SRT — Generate Subtitles from Video Free",
+      "metaDescription": "Create a timed SRT subtitle file from the speech in a video using browser speech recognition. Free, works best in Chrome. Review before publishing.",
+      "whatIs": "Generate an SRT subtitle file with timestamps from a video's speech. Transcription uses your browser's built-in speech recognition, which works best in Google Chrome. The video is played while the browser listens, so run it in a quiet room with sound on. In Chrome, speech recognition audio is processed by Google. Accuracy depends on audio quality, accents and background noise, so review the text before use.",
+      "faqs": [
+        {
+          "question": "Will the timings be exact?",
+          "answer": "Timings follow the recognised phrases and are a good starting point. Check and adjust them in a subtitle editor before publishing."
+        }
+      ],
+      "relatedSearches": [
+        "video to srt",
+        "generate subtitles from video",
+        "srt generator"
+      ]
+    },
+    "video-to-vtt": {
+      "metaTitle": "Video to VTT — Create WebVTT Captions Free",
+      "metaDescription": "Create a WebVTT (.vtt) caption file for HTML5 video players from the speech in a video. Free, works best in Chrome.",
+      "whatIs": "Generate a WebVTT caption file with timestamps for HTML5 video players. Transcription uses your browser's built-in speech recognition, which works best in Google Chrome. The video is played while the browser listens, so run it in a quiet room with sound on. In Chrome, speech recognition audio is processed by Google. Accuracy depends on audio quality, accents and background noise, so review the text before use.",
+      "faqs": [
+        {
+          "question": "What is the difference between SRT and VTT?",
+          "answer": "Both are subtitle formats. VTT is the standard for HTML5 web video; SRT is more common in desktop players and editors."
+        }
+      ]
+    },
+    "video-resize": {
+      "metaTitle": "Video Resizer — Change Video Resolution Online Free",
+      "metaDescription": "Resize video to 1080p, 720p or a custom size. Free, no upload, no watermark — runs in your browser.",
+      "whatIs": "Change a video's resolution to 1080p, 720p, 480p or custom dimensions to save space or meet platform requirements. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Can I upscale a video?",
+          "answer": "You can set a larger size, but upscaling does not add detail."
+        }
+      ]
+    },
+    "video-to-vertical": {
+      "metaTitle": "Landscape to Vertical Video — Convert to 9:16 Free",
+      "metaDescription": "Convert horizontal 16:9 video to vertical 9:16 for TikTok, Instagram Reels and YouTube Shorts. Free, no upload, no watermark.",
+      "whatIs": "Turn a landscape video into a vertical 9:16 video for Reels, Shorts and TikTok. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Will parts of my video be cut off?",
+          "answer": "Converting 16:9 to 9:16 means either cropping the sides or adding bars above and below. Pick the option that keeps your subject in frame."
+        }
+      ],
+      "relatedSearches": [
+        "convert video to 9:16",
+        "landscape to portrait video"
+      ]
+    },
+    "video-crop": {
+      "metaTitle": "Video Cropper — Crop Video Online Free",
+      "metaDescription": "Crop video to 1:1, 4:5, 9:16 or 16:9 for Instagram, TikTok and YouTube. Free, no upload, no watermark — runs in your browser.",
+      "whatIs": "Crop a video to a new aspect ratio or remove unwanted edges. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Which aspect ratio is best for Instagram?",
+          "answer": "4:5 for feed posts and 9:16 for Reels and Stories."
+        }
+      ]
+    },
+    "video-trim": {
+      "metaTitle": "Video Trimmer — Cut & Trim Video Online Free",
+      "metaDescription": "Trim the start and end of MP4 and other videos. Free, no upload, no watermark, no signup — runs in your browser.",
+      "whatIs": "Cut unwanted footage from the beginning or end of a video and download the trimmed clip. It runs FFmpeg inside your browser, so the video is not uploaded. The engine (about 25 MB) downloads on first use and is cached. Large or long videos depend on your device's memory and speed.",
+      "faqs": [
+        {
+          "question": "Does trimming reduce quality?",
+          "answer": "Trimming keeps the original quality settings for the remaining clip."
+        }
+      ],
+      "relatedSearches": [
+        "trim video",
+        "cut video online"
+      ]
+    },
+    "pdf-redactor": {
+      "metaTitle": "Auto-Redact PDF — Find & Hide Aadhaar, PAN, Emails, Phones",
+      "metaDescription": "Automatically find and black out Aadhaar, PAN, emails, phone and card numbers in a PDF, or draw redaction boxes. Runs in your browser. Free tier included."
+    },
+    "png-to-jpg": {
+      "faqs": [
+        {
+          "question": "Are my images uploaded to a server?",
+          "answer": "No. All conversion happens directly in your browser. Your files never leave your device."
+        },
+        {
+          "question": "Can I convert multiple images at once?",
+          "answer": "Yes, you can select multiple PNG files and batch convert them instantly."
+        },
+        {
+          "question": "What happens to a transparent background?",
+          "answer": "It becomes white, because JPG cannot store transparency. Keep the PNG if you need transparency."
+        },
+        {
+          "question": "What quality should I choose?",
+          "answer": "Around 80–90% keeps photos looking sharp while saving a lot of space."
+        },
+        {
+          "question": "Can I convert several images at once?",
+          "answer": "Yes, add multiple PNG files and download the converted JPGs."
+        }
+      ],
+      "whatIs": "The PNG to JPG Converter is a free online tool that converts your PNG images into compressed JPG format. It runs completely in your web browser using HTML5 Canvas, meaning your images are never uploaded to any server. This ensures 100% privacy and blazing fast conversion speeds. You can batch convert multiple PNGs at once and download them individually or as a ZIP file.",
+      "useCases": [
+        "Reducing image file size for websites and blogs.",
+        "Converting screenshots to smaller JPGs for email attachments.",
+        "Meeting upload format requirements for online forms."
       ]
     }
   },
