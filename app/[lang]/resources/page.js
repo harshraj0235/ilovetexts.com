@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   const canIndex = lang === 'en';
   const alternates = generateAlternates(lang, path, { canonicalLocale: 'en', locales: ['en'] });
   return {
-    title: 'Free Cheat Sheets & Reference Guides — Download PDF | ilovetexts',
+    title: 'Free Cheat Sheets & Reference Guides (PDF)',
     description: 'Free printable cheat sheets for Regex, Markdown, JSON, Keyboard Shortcuts, Base64 encoding, and Text Cases. Press Ctrl+P to save as PDF — no login required.',
     alternates,
     robots: { index: canIndex, follow: true, googleBot: { index: canIndex, follow: true, 'max-snippet': -1 } },

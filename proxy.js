@@ -32,7 +32,7 @@ const TRACKING_PARAMS = new Set([
 ]);
 
 // Paths that should NEVER be rewritten
-const SKIP_PREFIXES = ['_next', 'api', 'sitemap', 'embed'];
+const SKIP_PREFIXES = ['_next', 'api', 'sitemap', 'embed', 'og/'];
 const SKIP_FILES = new Set([
   'favicon.ico', 'icon.svg', 'og-image.png', 'manifest.json',
   'sw.js', 'robots.txt', 'sitemap.xml',

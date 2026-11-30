@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   const canIndex = lang === 'en';
   const canonical = buildCanonical('en', '/about');
   return {
-    title: `About ilovetexts — Built by Harsh Raj | ${SITE.name}`,
+    title: "About ilovetexts — Built by Harsh Raj",
     description: `ilovetexts.com is a free, privacy-first online text processing platform with ${allToolsCount}+ tools built by Harsh Raj, Software Engineer and IT undergraduate. Learn about our mission, privacy commitment, and the person behind the tools.`,
     alternates: generateAlternates(lang, '/about', { canonicalLocale: 'en', locales: ['en'] }),
     robots: {

@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
-import { getAllTools } from '@/lib/tools-config';
 
 export default function RecentTools() {
   const [recentTools, setRecentTools] = useState([]);
@@ -12,22 +11,20 @@ export default function RecentTools() {
   const lang = params?.lang || 'en';
 
   useEffect(() => {
-    const stored = JSON.parse(localStorage.getItem('ilt-recent-tools') || '[]');
-    if (stored.length === 0) return;
-
-    const allTools = getAllTools(lang);
-    const toolsWithData = stored
-      .map((item) => {
-        const toolData = allTools.find(
-          (t) => t.categoryId === item.categoryId && t.slug === item.slug
-        );
-        if (!toolData) return null;
-        return { ...toolData, lastUsed: item.lastUsed };
-      })
-      .filter(Boolean)
-      .slice(0, 5);
-
-    setRecentTools(toolsWithData);
+    // Name and icon are saved with each entry by ToolLayout, so this widget
+    // does not need to load the whole tool catalogue into the browser.
+    let stored = [];
+    try {
+      stored = JSON.parse(localStorage.getItem('ilt-recent-tools') || '[]');
+    } catch { /* storage unavailable */ }
+    const titleFromSlug = (slug) => slug.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+    const items = stored
+      .filter((item) => item && item.categoryId && item.slug)
+      .slice(0, 5)
+      .map((item) => ({ ...item, name: item.name || titleFromSlug(item.slug), icon: item.icon || '🛠️' }));
+    // localStorage is only available after hydration, so this must run in an effect.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setRecentTools(items);
   }, []);
 
   if (recentTools.length === 0) return null;

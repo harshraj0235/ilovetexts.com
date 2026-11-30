@@ -534,7 +534,7 @@ export default function JobApplicationAutoPack({ t, lang }) {
               <span style={{ fontSize: '2rem' }}>🚀</span>
               <span style={{ background: 'rgba(255,255,255,0.15)', padding: '3px 12px', borderRadius: 20, fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.06em' }}>WORKFLOW AUTOMATION</span>
             </div>
-            <h1 style={{ margin: 0, fontSize: '1.6rem', fontWeight: 800, lineHeight: 1.25 }}>Job Application Auto-Pack</h1>
+            <h2 style={{ margin: 0, fontSize: '1.6rem', fontWeight: 800, lineHeight: 1.25 }}>Job Application Auto-Pack</h2>
             <p style={{ margin: '8px 0 0', opacity: 0.88, fontSize: '0.92rem', lineHeight: 1.55 }}>Paste your resume + job description → get a tailored resume, cover letter, HR email, LinkedIn message & follow-up — all as downloadable .docx files in one ZIP.</p>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 8, minWidth: 200 }}>

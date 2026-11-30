@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   const canIndex = lang === 'en';
   const alternates = generateAlternates(lang, path, { canonicalLocale: 'en', locales: ['en'] });
   return {
-    title: `All ${allTools.length}+ Free Online Text Tools — Complete Directory | ilovetexts`,
+    title: `All ${allTools.length} Free Online Tools — Text, PDF & Image`,
     description: `Browse all ${allTools.length}+ free online text tools on ilovetexts.com. Sorted A–Z: text case converters, word counters, PDF editors, JSON formatters, grammar checkers and more. No account required.`,
     alternates,
     robots: { index: canIndex, follow: true, googleBot: { index: canIndex, follow: true, 'max-snippet': -1 } },

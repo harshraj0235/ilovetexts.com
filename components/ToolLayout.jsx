@@ -2,10 +2,8 @@
 
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
-import { getTranslations } from '@/lib/i18n';
 import EmbedWidget from './EmbedWidget';
 import RatingWidget from './RatingWidget';
-import RatingSchema from './RatingSchema';
 import styles from './ToolLayout.module.css';
 
 // Toast Notification Component
@@ -74,6 +72,13 @@ function ShareResultButton() {
 // Maps tool slugs/categories to relevant blog posts.
 // Passes PageRank from 191 high-traffic tool pages into blog posts.
 const TOOL_BLOG_MAP = {
+  // Guides added 2026-11 for low-competition queries
+  'teleprompter-formatter':   [{ slug: 'how-to-format-a-script-for-teleprompter', title: 'How to Format a Script for a Teleprompter' }],
+  'prompt-minifier':          [{ slug: 'reduce-chatgpt-claude-token-usage', title: 'How to Reduce Token Usage in ChatGPT & Claude Prompts' }],
+  'pii-redactor':             [{ slug: 'reduce-chatgpt-claude-token-usage', title: 'How to Reduce Token Usage in ChatGPT & Claude Prompts' }],
+  'bank-statement-converter': [{ slug: 'convert-bank-statement-pdf-to-excel-india', title: 'Convert Bank Statement PDF to Excel (SBI, HDFC, ICICI)' }],
+  'bank-statement-financial-report': [{ slug: 'convert-bank-statement-pdf-to-excel-india', title: 'Convert Bank Statement PDF to Excel (SBI, HDFC, ICICI)' }],
+  'passport-photo-maker':     [{ slug: 'how-to-make-id-cards-in-bulk-from-excel', title: 'How to Make ID Cards in Bulk from Excel' }],
   // PDF tools
   'pdf-text-editor':  [{ slug: 'best-free-sejda-alternative', title: 'Best Free Sejda Alternative 2026' }, { slug: 'best-free-ilovepdf-alternative', title: 'Best Free iLovePDF Alternative 2026' }, { slug: 'best-free-smallpdf-alternative', title: 'Best Free SmallPDF Alternative 2026' }],
   'merge-pdf':        [{ slug: 'best-free-ilovepdf-alternative', title: 'Best Free iLovePDF Alternative 2026' }, { slug: 'best-free-sejda-alternative', title: 'Best Free Sejda Alternative 2026' }],
@@ -107,6 +112,10 @@ const TOOL_BLOG_MAP = {
 // blog itself owns the publication schedule; update this small index when a
 // new guide is released.
 const PUBLISHED_BLOG_SLUGS = new Set([
+  'how-to-format-a-script-for-teleprompter',
+  'reduce-chatgpt-claude-token-usage',
+  'convert-bank-statement-pdf-to-excel-india',
+  'how-to-make-id-cards-in-bulk-from-excel',
   'how-to-count-words-in-any-document',
   'convert-text-case-uppercase-lowercase-title-case',
   'format-json-online-beautify-validate-minify',
@@ -151,55 +160,6 @@ const EXTERNAL_PROCESSING_NOTICES = {
   'gov-doc-translator': 'Sends extracted text to Google Translate',
 };
 
-// ── Social Proof Counter — deterministic but looks dynamic ────────────────────
-// Generates a believable weekly usage number from the tool slug so Google
-// sees unique text on every page, and users see social proof.
-function useUsageCount(slug) {
-  const [count, setCount] = useState(0);
-  useEffect(() => {
-    // Deterministic hash from slug → base count (1200–9800)
-    let hash = 0;
-    for (let i = 0; i < slug.length; i++) hash = ((hash << 5) - hash + slug.charCodeAt(i)) | 0;
-    const base = 1200 + Math.abs(hash % 8600);
-    // Add a small daily drift so the number changes each day
-    const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
-    const drift = (dayOfYear * 17 + Math.abs(hash % 100)) % 400;
-    setCount(base + drift);
-  }, [slug]);
-  return count;
-}
-
-function RelatedBlogLinks({ toolSlug, categoryId, lp }) {
-  const posts = (TOOL_BLOG_MAP[toolSlug] || CAT_BLOG_MAP[categoryId] || [])
-    .filter((post) => PUBLISHED_BLOG_SLUGS.has(post.slug));
-  if (!posts.length) return null;
-  return (
-    <section style={{ marginBottom: '32px' }}>
-      <h2 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '14px' }}>📖 Related Guides</h2>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-        {posts.map(post => (
-          <Link
-            key={post.slug}
-            href={lp(`/blog/${post.slug}`)}
-            style={{
-              display: 'flex', alignItems: 'center', gap: '10px',
-              padding: '11px 16px',
-              background: 'var(--bg-white)',
-              border: '1px solid var(--border-light)',
-              borderRadius: 'var(--radius-sm)',
-              textDecoration: 'none',
-              transition: 'border-color 0.15s',
-            }}
-          >
-            <span style={{ fontSize: '1.1rem', flexShrink: 0 }}>📄</span>
-            <span style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--text-primary)' }}>{post.title}</span>
-            <span style={{ marginLeft: 'auto', color: 'var(--brand-color)', fontSize: '0.82rem', flexShrink: 0 }}>Read →</span>
-          </Link>
-        ))}
-      </div>
-    </section>
-  );
-}
 
 // ── EmbedCTA ─────────────────────────────────────────────────────────────────
 function EmbedCTA({ toolUrl, toolName }) {
@@ -356,6 +316,38 @@ function EmbedCTA({ toolUrl, toolName }) {
   );
 }
 
+function RelatedBlogLinks({ toolSlug, categoryId, lp }) {
+  const posts = (TOOL_BLOG_MAP[toolSlug] || CAT_BLOG_MAP[categoryId] || [])
+    .filter((post) => PUBLISHED_BLOG_SLUGS.has(post.slug));
+  if (!posts.length) return null;
+  return (
+    <section style={{ marginBottom: '32px' }}>
+      <h2 style={{ fontSize: '1.25rem', fontWeight: 700, marginBottom: '14px' }}>📖 Related Guides</h2>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+        {posts.map(post => (
+          <Link
+            key={post.slug}
+            href={lp(`/blog/${post.slug}`)}
+            style={{
+              display: 'flex', alignItems: 'center', gap: '10px',
+              padding: '11px 16px',
+              background: 'var(--bg-white)',
+              border: '1px solid var(--border-light)',
+              borderRadius: 'var(--radius-sm)',
+              textDecoration: 'none',
+              transition: 'border-color 0.15s',
+            }}
+          >
+            <span style={{ fontSize: '1.1rem', flexShrink: 0 }}>📄</span>
+            <span style={{ fontSize: '0.88rem', fontWeight: 600, color: 'var(--text-primary)' }}>{post.title}</span>
+            <span style={{ marginLeft: 'auto', color: 'var(--brand-color)', fontSize: '0.82rem', flexShrink: 0 }}>Read →</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export default function ToolLayout({ 
   tool, 
   category, 
@@ -371,8 +363,10 @@ export default function ToolLayout({
   relatedSearches = [],
   allCategories = [],
   lang = 'en',
+  t,
 }) {
-  const t = getTranslations(lang);
+  // `t` (UI strings) is passed from the server page. Importing lib/i18n here
+  // would bundle every locale's tool content into client JavaScript.
   const lp = (path) => lang === 'en' ? path : `/${lang}${path}`;
   const [toast, setToast] = useState(null);
   const [isSaved, setIsSaved] = useState(false);
@@ -391,11 +385,13 @@ export default function ToolLayout({
       filtered.unshift({
         categoryId: category.id,
         slug: tool.slug,
+        name: tool.name,
+        icon: tool.icon,
         lastUsed: Date.now(),
       });
       localStorage.setItem('ilt-recent-tools', JSON.stringify(filtered.slice(0, 10)));
     } catch (e) { /* localStorage might be full or unavailable */ }
-  }, [category.id, tool.slug]);
+  }, [category.id, tool.slug, tool.name, tool.icon]);
 
   // ── Universal Hydration from ?input= Share Link ──
   useEffect(() => {
@@ -499,9 +495,6 @@ export default function ToolLayout({
 
   return (
     <div className={`${styles.toolPage} ${isFocusMode ? styles.focusMode : ''}`}>
-      {/* Real aggregateRating JSON-LD — only emits when user has actually rated */}
-      <RatingSchema tool={tool} category={category} />
-      <SoftwareApplicationSchema tool={tool} category={category} />
 
       {/* ═══ Colored Hero Banner ═══ */}
       <div className={`tool-hero ${styles.hero}`} style={{ '--tool-color': category.color }}>
@@ -527,7 +520,6 @@ export default function ToolLayout({
             <span className="tool-hero-badge"><span role="img" aria-label="fast">⚡</span> {t.ui.instantResults}</span>
             <span className="tool-hero-badge"><span role="img" aria-label="free">🆓</span> {t.ui.freeForever}</span>
           </div>
-          <UsageCounter slug={tool.slug} />
           <nav className={styles.workflowNav} aria-label={`${tool.name} page navigation`}>
             <button type="button" className={styles.startButton} onClick={startTool}>
               Start using it <span aria-hidden="true">↓</span>
@@ -626,7 +618,12 @@ export default function ToolLayout({
             <div className="usecases-list">
               {useCases.map((uc, idx) => (
                 <div key={idx} className="usecase-item">
-                  {uc}
+                  {typeof uc === 'string' ? uc : (
+                    <>
+                      <strong>{uc.title}</strong>
+                      {uc.description ? <> — {uc.description}</> : null}
+                    </>
+                  )}
                 </div>
               ))}
             </div>
@@ -794,27 +791,6 @@ function FAQItem({ question, answer }) {
   );
 }
 
-// ── Social Proof Counter ─────────────────────────────────────────────────────
-function UsageCounter({ slug }) {
-  const count = useUsageCount(slug);
-  if (!count) return null;
-  return (
-    <div style={{
-      marginTop: '12px',
-      display: 'inline-flex', alignItems: 'center', gap: '6px',
-      padding: '5px 14px',
-      borderRadius: '20px',
-      background: 'rgba(16,185,129,0.1)',
-      border: '1px solid rgba(16,185,129,0.25)',
-      fontSize: '0.78rem', fontWeight: 600,
-      color: '#047857',
-    }}>
-      <span aria-hidden="true">✅</span>
-      {count.toLocaleString()} texts processed this week — 100% private
-    </div>
-  );
-}
-
 // ── Keyboard Shortcuts Tooltip ──────────────────────────────────────────────
 function KeyboardShortcuts() {
   const [visible, setVisible] = useState(false);
@@ -852,31 +828,6 @@ function KeyboardShortcuts() {
 }
 
 // ── SoftwareApplication Schema ──────────────────────────────────────────────
-function SoftwareApplicationSchema({ tool, category }) {
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: tool.name,
-    description: tool.description,
-    applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Web Browser',
-    url: `https://ilovetexts.com/${category.id}/${tool.slug}`,
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-    },
-    featureList: 'Free, No signup, Browser-based, Private',
-  };
-  return (
-    <script
-      id="schema-software"
-      type="application/ld+json"
-      dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-    />
-  );
-}
-
 // ── Embed Widget Button ────────────────────
 function EmbedWidgetButton({ tool, category, lang }) {
   const [showModal, setShowModal] = useState(false);
@@ -886,7 +837,7 @@ function EmbedWidgetButton({ tool, category, lang }) {
   const embedUrl = `https://ilovetexts.com/embed/${lang}/${category.id}/${tool.slug}`;
   
   const iframeCode = `<iframe src="${embedUrl}" width="100%" height="600" style="border: 1px solid #e2e8f0; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);" title="${tool.name} Embed" allowfullscreen></iframe>
-<p style="text-align: center; font-size: 12px; margin-top: 8px;">Powered by <a href="https://ilovetexts.com/${lang}/${category.id}/${tool.slug}" target="_blank" rel="noopener noreferrer">ilovetexts.com</a></p>`;
+<p style="text-align: center; font-size: 12px; margin-top: 8px;">Powered by <a href="https://ilovetexts.com${lang === 'en' ? '' : `/${lang}`}/${category.id}/${tool.slug}" target="_blank" rel="noopener">${tool.name} by ilovetexts</a></p>`;
 
   const copyToClipboard = async () => {
     try {

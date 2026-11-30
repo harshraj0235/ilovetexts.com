@@ -5056,6 +5056,432 @@
         "job offer contract analyzer",
         "NDA analyzer free online"
       ]
+    },
+    "pii-redactor": {
+      "whatIs": "The PII & Privacy Redactor is a secure, browser-based tool that automatically detects and masks personally identifiable information (PII) like emails, phone numbers, IP addresses, and credit cards from any text.",
+      "whyChoose": [
+        {
+          "icon": "🛡️",
+          "title": "100% Local Processing",
+          "description": "Your sensitive data never leaves your browser. It is processed entirely on your machine."
+        },
+        {
+          "icon": "👁️",
+          "title": "Instant Visual Masking",
+          "description": "See your data redacted in real-time as you paste it, with full control over what gets masked."
+        },
+        {
+          "icon": "⚡",
+          "title": "ChatGPT-Safe",
+          "description": "Perfect for scrubbing API keys and customer data before pasting text into AI tools like ChatGPT."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Scrubbing Code for ChatGPT",
+          "description": "Remove API keys, tokens, and internal IPs from code snippets before asking AI for help."
+        },
+        {
+          "title": "Redacting Customer Logs",
+          "description": "Clean support logs of emails and phone numbers before sharing them with developers."
+        },
+        {
+          "title": "Sanitizing Data Dumps",
+          "description": "Ensure privacy compliance by masking credit cards and addresses in database exports."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does this tool upload my sensitive data?",
+          "answer": "No! All redaction happens using JavaScript running locally in your browser. We have no servers to receive your data."
+        },
+        {
+          "question": "What types of PII can it detect?",
+          "answer": "It detects emails, phone numbers, IPv4 addresses, URLs, and standard credit card patterns."
+        },
+        {
+          "question": "Can I choose the replacement characters?",
+          "answer": "Yes, you can choose solid blocks (███), asterisks (***), or label tags like [REDACTED_EMAIL]."
+        }
+      ],
+      "relatedSearches": [
+        "remove pii from text online",
+        "redact emails from code",
+        "hide ip addresses in logs",
+        "chatgpt data scrubber",
+        "local privacy redactor tool"
+      ]
+    },
+    "prompt-minifier": {
+      "whatIs": "The LLM Prompt Token Minifier is a tool designed to aggressively shrink text, code, and prompts by removing unnecessary spaces, newlines, and comments, saving you money on API token costs.",
+      "whyChoose": [
+        {
+          "icon": "💰",
+          "title": "Save API Costs",
+          "description": "Reduce your token usage by up to 30% by stripping non-essential characters from massive prompts."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Customizable Stripping",
+          "description": "Choose to remove newlines, extra spaces, code comments, or even filler words."
+        },
+        {
+          "icon": "📊",
+          "title": "Live Token Savings",
+          "description": "See exactly how many tokens and characters you are saving in real-time."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "System Prompt Optimization",
+          "description": "Minify massive 10,000-word system instructions before sending them to GPT-4 or Claude APIs."
+        },
+        {
+          "title": "Code Context Reduction",
+          "description": "Strip all comments and whitespace from source code before feeding it into an LLM."
+        },
+        {
+          "title": "Vector Database Embeddings",
+          "description": "Clean up text chunks before embedding them in a vector database to save storage space."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will minifying affect the LLM's understanding?",
+          "answer": "Modern LLMs do not need line breaks or extra spaces to understand context. Stripping whitespace rarely impacts reasoning capability."
+        },
+        {
+          "question": "How does it calculate tokens?",
+          "answer": "It uses an approximation of 1 token per 4 English characters to estimate your savings instantly."
+        },
+        {
+          "question": "Is this free to use?",
+          "answer": "Yes, our Prompt Minifier is 100% free and runs locally in your browser."
+        }
+      ],
+      "relatedSearches": [
+        "llm prompt minifier",
+        "save chatgpt tokens",
+        "compress prompt text online",
+        "strip comments from code for AI",
+        "reduce api token costs tool"
+      ]
+    },
+    "caption-formatter": {
+      "whatIs": "The TikTok Caption Formatter takes long scripts and instantly chops them into short, 3-5 word chunks perfectly sized for fast-paced TikTok, YouTube Shorts, or Instagram Reels captions.",
+      "whyChoose": [
+        {
+          "icon": "🎬",
+          "title": "Creator Focused",
+          "description": "Designed specifically for the pacing of modern short-form vertical video."
+        },
+        {
+          "icon": "📱",
+          "title": "Mobile UI Preview",
+          "description": "Visualize exactly how your captions will look on a phone screen before you edit."
+        },
+        {
+          "icon": "⚡",
+          "title": "Instant Chunking",
+          "description": "Stop hitting 'Enter' manually in Premiere Pro. Let our tool chop the script for you."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "TikTok & Shorts Editing",
+          "description": "Prepare your script for easy copy-pasting into CapCut or Premiere Pro text layers."
+        },
+        {
+          "title": "MrBeast-Style Subtitles",
+          "description": "Use the ALL CAPS mode to create highly engaging, high-retention subtitles."
+        },
+        {
+          "title": "Teleprompter Formatting",
+          "description": "Format scripts into easy-to-read, double-spaced chunks for teleprompter apps."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many words per chunk is best?",
+          "answer": "For fast-paced TikToks and Shorts, 3 to 5 words per chunk is currently the optimal length for audience retention."
+        },
+        {
+          "question": "Can I export this as an SRT file?",
+          "answer": "Currently, it outputs raw text chunks. SRT export is coming in a future update!"
+        },
+        {
+          "question": "Is the data sent to a server?",
+          "answer": "No, all formatting is done locally in your browser, keeping your unreleased scripts private."
+        }
+      ],
+      "relatedSearches": [
+        "tiktok caption formatter",
+        "youtube shorts script chunker",
+        "format text for capcut subtitles",
+        "mrbeast subtitle generator",
+        "break text into lines online"
+      ]
+    },
+    "json-to-markdown": {
+      "whatIs": "The JSON to Markdown Table converter takes raw JSON or API responses and instantly transforms them into clean, copy-pasteable Markdown tables perfect for Notion, GitHub, or Obsidian.",
+      "whyChoose": [
+        {
+          "icon": "📝",
+          "title": "1-Click Copy to Notion",
+          "description": "Paste your JSON, and click one button to get a table ready for Notion or Markdown editors."
+        },
+        {
+          "icon": "📊",
+          "title": "Live Data Preview",
+          "description": "View your parsed JSON as a beautiful spreadsheet right in the browser."
+        },
+        {
+          "icon": "⚡",
+          "title": "Auto-Flattening",
+          "description": "Automatically extracts headers and flattens simple nested JSON structures."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "API Response Documentation",
+          "description": "Paste a JSON response from Postman directly into GitHub PRs as a clean table."
+        },
+        {
+          "title": "Notion Database Import",
+          "description": "Convert raw data into a Markdown table that can be pasted directly into a Notion page."
+        },
+        {
+          "title": "ChatGPT Data Formatting",
+          "description": "Take JSON arrays generated by ChatGPT and turn them into readable tables."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does it support nested JSON?",
+          "answer": "It supports flattening 1-level deep nested objects. For highly complex, deeply nested JSON, it will stringify the sub-objects into the table cell."
+        },
+        {
+          "question": "What if my JSON is just a single object?",
+          "answer": "The tool automatically detects single objects and converts them into a 1-row table for convenience."
+        },
+        {
+          "question": "Is my JSON data secure?",
+          "answer": "Yes! 100% of the conversion happens on your device. We do not track or save your data."
+        }
+      ],
+      "relatedSearches": [
+        "json to markdown table",
+        "convert json array to notion table",
+        "json to github table online",
+        "json to spreadsheet preview",
+        "parse api response to table"
+      ]
+    },
+    "pdf-text-editor": {
+      "name": "PDF Text Editor",
+      "description": "Bearbeite Text in beliebigen PDFs kostenlos online — kein Wasserzeichen, keine Anmeldung, mit OCR für gescannte PDFs",
+      "metaTitle": "PDF-Text online bearbeiten — kostenlos, kein Wasserzeichen, keine Anmeldung",
+      "metaDescription": "Bearbeite Text in beliebigen PDFs kostenlos online. Funktioniert auch mit gescannten PDFs dank OCR. Kein Wasserzeichen, keine Anmeldung — 100% privat im Browser.",
+      "keywords": "PDF Text bearbeiten kostenlos online kein Wasserzeichen, PDF Editor kostenlos ohne Anmeldung, gescanntes PDF bearbeiten online, Text in PDF ändern ohne Adobe, PDF im Browser bearbeiten",
+      "whatIs": "Unser kostenloser PDF-Text-Editor ermöglicht es, jede PDF-Datei direkt im Browser zu öffnen und alle Textelemente zu bearbeiten — ohne Adobe Acrobat, ohne Downloads, ohne Anmeldung. Für gescannte PDFs erkennt OCR automatisch den gesamten Text und macht ihn editierbar.",
+      "whyChoose": [
+        {
+          "icon": "🔒",
+          "title": "100% privat",
+          "description": "Deine PDF wird niemals auf Server hochgeladen. Alles läuft lokal im Browser."
+        },
+        {
+          "icon": "🆓",
+          "title": "Komplett kostenlos",
+          "description": "Kein Wasserzeichen, keine Limits, keine Anmeldung."
+        },
+        {
+          "icon": "🔍",
+          "title": "OCR für gescannte PDFs",
+          "description": "Erkennt Text automatisch in gescannten Dokumenten mit Tesseract OCR."
+        },
+        {
+          "icon": "⚡",
+          "title": "Sofortige Ergebnisse",
+          "description": "Keine Wartezeit, kein Upload — Bearbeitung startet sofort."
+        }
+      ],
+      "useCases": [
+        "PDF-Vertrag ohne Adobe Acrobat Pro bearbeiten",
+        "Tippfehler in einer gescannten Rechnung korrigieren",
+        "Lebenslauf im PDF-Format aktualisieren",
+        "Vertrauliche Texte in einem PDF schwärzen"
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich gescannte PDFs kostenlos bearbeiten?",
+          "answer": "Ja. Unser Tool nutzt OCR (Tesseract.js), um Text aus gescannten PDFs zu erkennen und editierbar zu machen."
+        },
+        {
+          "question": "Wird mein PDF auf Server hochgeladen?",
+          "answer": "Nein. Alles wird lokal im Browser verarbeitet. Dein Dokument verlässt nie dein Gerät."
+        },
+        {
+          "question": "Gibt es ein Wasserzeichen nach der Bearbeitung?",
+          "answer": "Nein. Kein Wasserzeichen, keine Grenzen, vollständig kostenlos."
+        }
+      ],
+      "relatedSearches": [
+        "PDF Text bearbeiten kostenlos",
+        "gescannte PDF bearbeiten online",
+        "PDF Editor kein Wasserzeichen",
+        "PDF ohne Adobe bearbeiten",
+        "PDF im Browser bearbeiten gratis"
+      ]
+    },
+    "image-text-editor": {
+      "name": "Bild-Text-Editor",
+      "description": "Text in JPG, PNG, WEBP-Bildern online kostenlos bearbeiten — OCR-gestützt, sofort, 100% privat",
+      "metaTitle": "Text im Bild online bearbeiten — JPG PNG kostenlos mit OCR",
+      "metaDescription": "Text in JPG, PNG oder WEBP-Bildern online kostenlos bearbeiten. OCR erkennt Text automatisch. Kein Wasserzeichen, keine Anmeldung, 100% privat.",
+      "keywords": "Text in Bild bearbeiten online kostenlos, JPG PNG Text ändern online, OCR Bild Text Editor kostenlos, Text aus Bild extrahieren und bearbeiten",
+      "whatIs": "Unser Bild-Text-Editor nutzt OCR-Technologie (Tesseract.js), um Text in Bildern zu erkennen und als editierbare Blöcke darzustellen. Klicke auf beliebigen Text im Bild, bearbeite ihn und exportiere das Ergebnis kostenlos.",
+      "whyChoose": [
+        {
+          "icon": "🔍",
+          "title": "OCR-Texterkennung",
+          "description": "Erkennt automatisch alle Textelemente im Bild."
+        },
+        {
+          "icon": "🔒",
+          "title": "Privat",
+          "description": "Bild verlässt nie deinen Browser."
+        },
+        {
+          "icon": "🆓",
+          "title": "Kostenlos",
+          "description": "Kein Wasserzeichen, keine Limits."
+        }
+      ],
+      "useCases": [
+        "Tippfehler in Screenshots korrigieren",
+        "Text in Memes oder Grafiken ändern",
+        "Text in gescannten Zertifikaten bearbeiten"
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich Text in JPG-Bildern bearbeiten?",
+          "answer": "Ja. Lade dein Bild hoch und OCR erkennt automatisch den gesamten Text."
+        },
+        {
+          "question": "Wird mein Bild hochgeladen?",
+          "answer": "Nein. Alles läuft lokal im Browser."
+        }
+      ],
+      "relatedSearches": [
+        "Text in Bild bearbeiten",
+        "JPG Text ändern online",
+        "OCR Bild Editor kostenlos"
+      ]
+    },
+    "word-document-editor": {
+      "name": "Word-Dokument-Editor",
+      "description": "DOCX-Dokumente online kostenlos bearbeiten — ohne Microsoft Word, sofort, privat",
+      "metaTitle": "Word-Dokument online bearbeiten — DOCX Editor ohne Microsoft Word",
+      "metaDescription": "Word-Dokumente (.docx) kostenlos online bearbeiten ohne Microsoft Word. Keine Anmeldung, kein Download, 100% privat im Browser.",
+      "keywords": "Word Dokument online bearbeiten kostenlos ohne Microsoft, DOCX Editor Browser kostenlos, DOCX Datei online öffnen bearbeiten",
+      "whatIs": "Unser Word-Dokument-Editor öffnet .docx-Dateien direkt im Browser ohne Microsoft Office. Alle Texte werden editierbar und können als DOCX exportiert werden.",
+      "whyChoose": [
+        {
+          "icon": "📝",
+          "title": "Kein Word nötig",
+          "description": "Beliebige .docx-Dateien kostenlos bearbeiten."
+        },
+        {
+          "icon": "🔒",
+          "title": "Privat",
+          "description": "Dokument bleibt auf deinem Gerät."
+        }
+      ],
+      "useCases": [
+        "Word-Dokument auf Computer ohne Office bearbeiten",
+        "Lebenslauf-Vorlage kostenlos anpassen"
+      ],
+      "faqs": [
+        {
+          "question": "Kann ich .docx ohne Microsoft Word bearbeiten?",
+          "answer": "Ja. Unser Online-Editor öffnet .docx-Dateien direkt im Browser ohne Installation."
+        }
+      ],
+      "relatedSearches": [
+        "Word online bearbeiten kostenlos",
+        "DOCX Editor Browser",
+        "Word ohne Office öffnen"
+      ]
+    },
+    "text-file-editor": {
+      "name": "Textdatei-Editor",
+      "description": "TXT, CSV, MD, HTML, XML, JSON und beliebige Textdateien online bearbeiten — kostenlos, Vollbild",
+      "metaTitle": "Textdatei online bearbeiten — TXT CSV HTML XML JSON Editor kostenlos",
+      "metaDescription": "Beliebige Textdateien online bearbeiten: TXT, CSV, Markdown, HTML, XML, JSON. Vollbild-Editor, Syntaxhervorhebung, sofortige Download. Keine Anmeldung.",
+      "keywords": "Textdatei online bearbeiten kostenlos, TXT CSV Editor Browser, Online Notizblock Datei öffnen",
+      "whatIs": "Unser Textdatei-Editor ist ein schneller Browser-Editor für alle Klartextformate: TXT, CSV, Markdown, HTML, XML, JSON und viele mehr.",
+      "whyChoose": [
+        {
+          "icon": "🎨",
+          "title": "Syntaxhervorhebung",
+          "description": "Für HTML, XML, JSON, CSS und Markdown."
+        },
+        {
+          "icon": "🔒",
+          "title": "Privat",
+          "description": "Dateien verlassen nie den Browser."
+        }
+      ],
+      "useCases": [
+        "Config-Datei bearbeiten ohne Code-Editor",
+        "CSV-Datei im Browser korrigieren"
+      ],
+      "faqs": [
+        {
+          "question": "Welche Dateitypen werden unterstützt?",
+          "answer": "TXT, CSV, MD, HTML, XML, JSON, YAML, TOML, JS, CSS und mehr."
+        }
+      ],
+      "relatedSearches": [
+        "Textdatei online bearbeiten",
+        "TXT Editor Browser",
+        "CSV online öffnen bearbeiten"
+      ]
+    },
+    "universal-file-editor": {
+      "name": "Universeller Datei-Editor",
+      "description": "Beliebige Datei hochladen und Text bearbeiten — PDF, Bild, Word, CSV, JSON — kostenlos, kein Wasserzeichen",
+      "metaTitle": "Universeller Datei-Editor — PDF, Bild, Word online kostenlos bearbeiten",
+      "metaDescription": "Beliebige Datei hochladen und Text bearbeiten: PDF, JPG, DOCX, TXT, CSV, JSON. Kein Wasserzeichen, keine Anmeldung, 100% privat im Browser.",
+      "keywords": "beliebige Datei Text bearbeiten online, universeller Dokument-Editor Browser, alle Dateitypen Text-Editor online",
+      "whatIs": "Der universelle Datei-Editor akzeptiert praktisch jedes Dateiformat und macht alle Inhalte im Browser editierbar.",
+      "whyChoose": [
+        {
+          "icon": "🗂️",
+          "title": "Alle Dateitypen",
+          "description": "PDF, JPG, PNG, DOCX, TXT, CSV, JSON — ein Editor für alles."
+        },
+        {
+          "icon": "🔒",
+          "title": "Privat",
+          "description": "Dateien verlassen nie dein Gerät."
+        }
+      ],
+      "useCases": [
+        "Dokumente unterschiedlicher Formate ohne Toolwechsel bearbeiten"
+      ],
+      "faqs": [
+        {
+          "question": "Welche Dateitypen werden unterstützt?",
+          "answer": "PDF, JPG, PNG, WEBP, DOCX, TXT, CSV, JSON, XML, HTML und mehr."
+        }
+      ],
+      "relatedSearches": [
+        "beliebige Datei online bearbeiten",
+        "universeller Dokument-Editor",
+        "PDF Bild Word online bearbeiten"
+      ]
     }
   },
   "ui": {
@@ -5069,431 +5495,5 @@
       "proTip": "Profi-Tipp:",
       "tipText": "Tippen Sie einfach ein Wort auf Englisch und drücken Sie die Leertaste oder Enter, um es sofort in die gewählte Sprache umzuwandeln."
     }
-  },
-  "pii-redactor": {
-    "whatIs": "The PII & Privacy Redactor is a secure, browser-based tool that automatically detects and masks personally identifiable information (PII) like emails, phone numbers, IP addresses, and credit cards from any text.",
-    "whyChoose": [
-      {
-        "icon": "🛡️",
-        "title": "100% Local Processing",
-        "description": "Your sensitive data never leaves your browser. It is processed entirely on your machine."
-      },
-      {
-        "icon": "👁️",
-        "title": "Instant Visual Masking",
-        "description": "See your data redacted in real-time as you paste it, with full control over what gets masked."
-      },
-      {
-        "icon": "⚡",
-        "title": "ChatGPT-Safe",
-        "description": "Perfect for scrubbing API keys and customer data before pasting text into AI tools like ChatGPT."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "Scrubbing Code for ChatGPT",
-        "description": "Remove API keys, tokens, and internal IPs from code snippets before asking AI for help."
-      },
-      {
-        "title": "Redacting Customer Logs",
-        "description": "Clean support logs of emails and phone numbers before sharing them with developers."
-      },
-      {
-        "title": "Sanitizing Data Dumps",
-        "description": "Ensure privacy compliance by masking credit cards and addresses in database exports."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Does this tool upload my sensitive data?",
-        "answer": "No! All redaction happens using JavaScript running locally in your browser. We have no servers to receive your data."
-      },
-      {
-        "question": "What types of PII can it detect?",
-        "answer": "It detects emails, phone numbers, IPv4 addresses, URLs, and standard credit card patterns."
-      },
-      {
-        "question": "Can I choose the replacement characters?",
-        "answer": "Yes, you can choose solid blocks (███), asterisks (***), or label tags like [REDACTED_EMAIL]."
-      }
-    ],
-    "relatedSearches": [
-      "remove pii from text online",
-      "redact emails from code",
-      "hide ip addresses in logs",
-      "chatgpt data scrubber",
-      "local privacy redactor tool"
-    ]
-  },
-  "prompt-minifier": {
-    "whatIs": "The LLM Prompt Token Minifier is a tool designed to aggressively shrink text, code, and prompts by removing unnecessary spaces, newlines, and comments, saving you money on API token costs.",
-    "whyChoose": [
-      {
-        "icon": "💰",
-        "title": "Save API Costs",
-        "description": "Reduce your token usage by up to 30% by stripping non-essential characters from massive prompts."
-      },
-      {
-        "icon": "⚙️",
-        "title": "Customizable Stripping",
-        "description": "Choose to remove newlines, extra spaces, code comments, or even filler words."
-      },
-      {
-        "icon": "📊",
-        "title": "Live Token Savings",
-        "description": "See exactly how many tokens and characters you are saving in real-time."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "System Prompt Optimization",
-        "description": "Minify massive 10,000-word system instructions before sending them to GPT-4 or Claude APIs."
-      },
-      {
-        "title": "Code Context Reduction",
-        "description": "Strip all comments and whitespace from source code before feeding it into an LLM."
-      },
-      {
-        "title": "Vector Database Embeddings",
-        "description": "Clean up text chunks before embedding them in a vector database to save storage space."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Will minifying affect the LLM's understanding?",
-        "answer": "Modern LLMs do not need line breaks or extra spaces to understand context. Stripping whitespace rarely impacts reasoning capability."
-      },
-      {
-        "question": "How does it calculate tokens?",
-        "answer": "It uses an approximation of 1 token per 4 English characters to estimate your savings instantly."
-      },
-      {
-        "question": "Is this free to use?",
-        "answer": "Yes, our Prompt Minifier is 100% free and runs locally in your browser."
-      }
-    ],
-    "relatedSearches": [
-      "llm prompt minifier",
-      "save chatgpt tokens",
-      "compress prompt text online",
-      "strip comments from code for AI",
-      "reduce api token costs tool"
-    ]
-  },
-  "caption-formatter": {
-    "whatIs": "The TikTok Caption Formatter takes long scripts and instantly chops them into short, 3-5 word chunks perfectly sized for fast-paced TikTok, YouTube Shorts, or Instagram Reels captions.",
-    "whyChoose": [
-      {
-        "icon": "🎬",
-        "title": "Creator Focused",
-        "description": "Designed specifically for the pacing of modern short-form vertical video."
-      },
-      {
-        "icon": "📱",
-        "title": "Mobile UI Preview",
-        "description": "Visualize exactly how your captions will look on a phone screen before you edit."
-      },
-      {
-        "icon": "⚡",
-        "title": "Instant Chunking",
-        "description": "Stop hitting 'Enter' manually in Premiere Pro. Let our tool chop the script for you."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "TikTok & Shorts Editing",
-        "description": "Prepare your script for easy copy-pasting into CapCut or Premiere Pro text layers."
-      },
-      {
-        "title": "MrBeast-Style Subtitles",
-        "description": "Use the ALL CAPS mode to create highly engaging, high-retention subtitles."
-      },
-      {
-        "title": "Teleprompter Formatting",
-        "description": "Format scripts into easy-to-read, double-spaced chunks for teleprompter apps."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "How many words per chunk is best?",
-        "answer": "For fast-paced TikToks and Shorts, 3 to 5 words per chunk is currently the optimal length for audience retention."
-      },
-      {
-        "question": "Can I export this as an SRT file?",
-        "answer": "Currently, it outputs raw text chunks. SRT export is coming in a future update!"
-      },
-      {
-        "question": "Is the data sent to a server?",
-        "answer": "No, all formatting is done locally in your browser, keeping your unreleased scripts private."
-      }
-    ],
-    "relatedSearches": [
-      "tiktok caption formatter",
-      "youtube shorts script chunker",
-      "format text for capcut subtitles",
-      "mrbeast subtitle generator",
-      "break text into lines online"
-    ]
-  },
-  "json-to-markdown": {
-    "whatIs": "The JSON to Markdown Table converter takes raw JSON or API responses and instantly transforms them into clean, copy-pasteable Markdown tables perfect for Notion, GitHub, or Obsidian.",
-    "whyChoose": [
-      {
-        "icon": "📝",
-        "title": "1-Click Copy to Notion",
-        "description": "Paste your JSON, and click one button to get a table ready for Notion or Markdown editors."
-      },
-      {
-        "icon": "📊",
-        "title": "Live Data Preview",
-        "description": "View your parsed JSON as a beautiful spreadsheet right in the browser."
-      },
-      {
-        "icon": "⚡",
-        "title": "Auto-Flattening",
-        "description": "Automatically extracts headers and flattens simple nested JSON structures."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "API Response Documentation",
-        "description": "Paste a JSON response from Postman directly into GitHub PRs as a clean table."
-      },
-      {
-        "title": "Notion Database Import",
-        "description": "Convert raw data into a Markdown table that can be pasted directly into a Notion page."
-      },
-      {
-        "title": "ChatGPT Data Formatting",
-        "description": "Take JSON arrays generated by ChatGPT and turn them into readable tables."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Does it support nested JSON?",
-        "answer": "It supports flattening 1-level deep nested objects. For highly complex, deeply nested JSON, it will stringify the sub-objects into the table cell."
-      },
-      {
-        "question": "What if my JSON is just a single object?",
-        "answer": "The tool automatically detects single objects and converts them into a 1-row table for convenience."
-      },
-      {
-        "question": "Is my JSON data secure?",
-        "answer": "Yes! 100% of the conversion happens on your device. We do not track or save your data."
-      }
-    ],
-    "relatedSearches": [
-      "json to markdown table",
-      "convert json array to notion table",
-      "json to github table online",
-      "json to spreadsheet preview",
-      "parse api response to table"
-    ]
-  },
-  "pdf-text-editor": {
-    "name": "PDF Text Editor",
-    "description": "Bearbeite Text in beliebigen PDFs kostenlos online — kein Wasserzeichen, keine Anmeldung, mit OCR für gescannte PDFs",
-    "metaTitle": "PDF-Text online bearbeiten — kostenlos, kein Wasserzeichen, keine Anmeldung",
-    "metaDescription": "Bearbeite Text in beliebigen PDFs kostenlos online. Funktioniert auch mit gescannten PDFs dank OCR. Kein Wasserzeichen, keine Anmeldung — 100% privat im Browser.",
-    "keywords": "PDF Text bearbeiten kostenlos online kein Wasserzeichen, PDF Editor kostenlos ohne Anmeldung, gescanntes PDF bearbeiten online, Text in PDF ändern ohne Adobe, PDF im Browser bearbeiten",
-    "whatIs": "Unser kostenloser PDF-Text-Editor ermöglicht es, jede PDF-Datei direkt im Browser zu öffnen und alle Textelemente zu bearbeiten — ohne Adobe Acrobat, ohne Downloads, ohne Anmeldung. Für gescannte PDFs erkennt OCR automatisch den gesamten Text und macht ihn editierbar.",
-    "whyChoose": [
-      {
-        "icon": "🔒",
-        "title": "100% privat",
-        "description": "Deine PDF wird niemals auf Server hochgeladen. Alles läuft lokal im Browser."
-      },
-      {
-        "icon": "🆓",
-        "title": "Komplett kostenlos",
-        "description": "Kein Wasserzeichen, keine Limits, keine Anmeldung."
-      },
-      {
-        "icon": "🔍",
-        "title": "OCR für gescannte PDFs",
-        "description": "Erkennt Text automatisch in gescannten Dokumenten mit Tesseract OCR."
-      },
-      {
-        "icon": "⚡",
-        "title": "Sofortige Ergebnisse",
-        "description": "Keine Wartezeit, kein Upload — Bearbeitung startet sofort."
-      }
-    ],
-    "useCases": [
-      "PDF-Vertrag ohne Adobe Acrobat Pro bearbeiten",
-      "Tippfehler in einer gescannten Rechnung korrigieren",
-      "Lebenslauf im PDF-Format aktualisieren",
-      "Vertrauliche Texte in einem PDF schwärzen"
-    ],
-    "faqs": [
-      {
-        "question": "Kann ich gescannte PDFs kostenlos bearbeiten?",
-        "answer": "Ja. Unser Tool nutzt OCR (Tesseract.js), um Text aus gescannten PDFs zu erkennen und editierbar zu machen."
-      },
-      {
-        "question": "Wird mein PDF auf Server hochgeladen?",
-        "answer": "Nein. Alles wird lokal im Browser verarbeitet. Dein Dokument verlässt nie dein Gerät."
-      },
-      {
-        "question": "Gibt es ein Wasserzeichen nach der Bearbeitung?",
-        "answer": "Nein. Kein Wasserzeichen, keine Grenzen, vollständig kostenlos."
-      }
-    ],
-    "relatedSearches": [
-      "PDF Text bearbeiten kostenlos",
-      "gescannte PDF bearbeiten online",
-      "PDF Editor kein Wasserzeichen",
-      "PDF ohne Adobe bearbeiten",
-      "PDF im Browser bearbeiten gratis"
-    ]
-  },
-  "image-text-editor": {
-    "name": "Bild-Text-Editor",
-    "description": "Text in JPG, PNG, WEBP-Bildern online kostenlos bearbeiten — OCR-gestützt, sofort, 100% privat",
-    "metaTitle": "Text im Bild online bearbeiten — JPG PNG kostenlos mit OCR",
-    "metaDescription": "Text in JPG, PNG oder WEBP-Bildern online kostenlos bearbeiten. OCR erkennt Text automatisch. Kein Wasserzeichen, keine Anmeldung, 100% privat.",
-    "keywords": "Text in Bild bearbeiten online kostenlos, JPG PNG Text ändern online, OCR Bild Text Editor kostenlos, Text aus Bild extrahieren und bearbeiten",
-    "whatIs": "Unser Bild-Text-Editor nutzt OCR-Technologie (Tesseract.js), um Text in Bildern zu erkennen und als editierbare Blöcke darzustellen. Klicke auf beliebigen Text im Bild, bearbeite ihn und exportiere das Ergebnis kostenlos.",
-    "whyChoose": [
-      {
-        "icon": "🔍",
-        "title": "OCR-Texterkennung",
-        "description": "Erkennt automatisch alle Textelemente im Bild."
-      },
-      {
-        "icon": "🔒",
-        "title": "Privat",
-        "description": "Bild verlässt nie deinen Browser."
-      },
-      {
-        "icon": "🆓",
-        "title": "Kostenlos",
-        "description": "Kein Wasserzeichen, keine Limits."
-      }
-    ],
-    "useCases": [
-      "Tippfehler in Screenshots korrigieren",
-      "Text in Memes oder Grafiken ändern",
-      "Text in gescannten Zertifikaten bearbeiten"
-    ],
-    "faqs": [
-      {
-        "question": "Kann ich Text in JPG-Bildern bearbeiten?",
-        "answer": "Ja. Lade dein Bild hoch und OCR erkennt automatisch den gesamten Text."
-      },
-      {
-        "question": "Wird mein Bild hochgeladen?",
-        "answer": "Nein. Alles läuft lokal im Browser."
-      }
-    ],
-    "relatedSearches": [
-      "Text in Bild bearbeiten",
-      "JPG Text ändern online",
-      "OCR Bild Editor kostenlos"
-    ]
-  },
-  "word-document-editor": {
-    "name": "Word-Dokument-Editor",
-    "description": "DOCX-Dokumente online kostenlos bearbeiten — ohne Microsoft Word, sofort, privat",
-    "metaTitle": "Word-Dokument online bearbeiten — DOCX Editor ohne Microsoft Word",
-    "metaDescription": "Word-Dokumente (.docx) kostenlos online bearbeiten ohne Microsoft Word. Keine Anmeldung, kein Download, 100% privat im Browser.",
-    "keywords": "Word Dokument online bearbeiten kostenlos ohne Microsoft, DOCX Editor Browser kostenlos, DOCX Datei online öffnen bearbeiten",
-    "whatIs": "Unser Word-Dokument-Editor öffnet .docx-Dateien direkt im Browser ohne Microsoft Office. Alle Texte werden editierbar und können als DOCX exportiert werden.",
-    "whyChoose": [
-      {
-        "icon": "📝",
-        "title": "Kein Word nötig",
-        "description": "Beliebige .docx-Dateien kostenlos bearbeiten."
-      },
-      {
-        "icon": "🔒",
-        "title": "Privat",
-        "description": "Dokument bleibt auf deinem Gerät."
-      }
-    ],
-    "useCases": [
-      "Word-Dokument auf Computer ohne Office bearbeiten",
-      "Lebenslauf-Vorlage kostenlos anpassen"
-    ],
-    "faqs": [
-      {
-        "question": "Kann ich .docx ohne Microsoft Word bearbeiten?",
-        "answer": "Ja. Unser Online-Editor öffnet .docx-Dateien direkt im Browser ohne Installation."
-      }
-    ],
-    "relatedSearches": [
-      "Word online bearbeiten kostenlos",
-      "DOCX Editor Browser",
-      "Word ohne Office öffnen"
-    ]
-  },
-  "text-file-editor": {
-    "name": "Textdatei-Editor",
-    "description": "TXT, CSV, MD, HTML, XML, JSON und beliebige Textdateien online bearbeiten — kostenlos, Vollbild",
-    "metaTitle": "Textdatei online bearbeiten — TXT CSV HTML XML JSON Editor kostenlos",
-    "metaDescription": "Beliebige Textdateien online bearbeiten: TXT, CSV, Markdown, HTML, XML, JSON. Vollbild-Editor, Syntaxhervorhebung, sofortige Download. Keine Anmeldung.",
-    "keywords": "Textdatei online bearbeiten kostenlos, TXT CSV Editor Browser, Online Notizblock Datei öffnen",
-    "whatIs": "Unser Textdatei-Editor ist ein schneller Browser-Editor für alle Klartextformate: TXT, CSV, Markdown, HTML, XML, JSON und viele mehr.",
-    "whyChoose": [
-      {
-        "icon": "🎨",
-        "title": "Syntaxhervorhebung",
-        "description": "Für HTML, XML, JSON, CSS und Markdown."
-      },
-      {
-        "icon": "🔒",
-        "title": "Privat",
-        "description": "Dateien verlassen nie den Browser."
-      }
-    ],
-    "useCases": [
-      "Config-Datei bearbeiten ohne Code-Editor",
-      "CSV-Datei im Browser korrigieren"
-    ],
-    "faqs": [
-      {
-        "question": "Welche Dateitypen werden unterstützt?",
-        "answer": "TXT, CSV, MD, HTML, XML, JSON, YAML, TOML, JS, CSS und mehr."
-      }
-    ],
-    "relatedSearches": [
-      "Textdatei online bearbeiten",
-      "TXT Editor Browser",
-      "CSV online öffnen bearbeiten"
-    ]
-  },
-  "universal-file-editor": {
-    "name": "Universeller Datei-Editor",
-    "description": "Beliebige Datei hochladen und Text bearbeiten — PDF, Bild, Word, CSV, JSON — kostenlos, kein Wasserzeichen",
-    "metaTitle": "Universeller Datei-Editor — PDF, Bild, Word online kostenlos bearbeiten",
-    "metaDescription": "Beliebige Datei hochladen und Text bearbeiten: PDF, JPG, DOCX, TXT, CSV, JSON. Kein Wasserzeichen, keine Anmeldung, 100% privat im Browser.",
-    "keywords": "beliebige Datei Text bearbeiten online, universeller Dokument-Editor Browser, alle Dateitypen Text-Editor online",
-    "whatIs": "Der universelle Datei-Editor akzeptiert praktisch jedes Dateiformat und macht alle Inhalte im Browser editierbar.",
-    "whyChoose": [
-      {
-        "icon": "🗂️",
-        "title": "Alle Dateitypen",
-        "description": "PDF, JPG, PNG, DOCX, TXT, CSV, JSON — ein Editor für alles."
-      },
-      {
-        "icon": "🔒",
-        "title": "Privat",
-        "description": "Dateien verlassen nie dein Gerät."
-      }
-    ],
-    "useCases": [
-      "Dokumente unterschiedlicher Formate ohne Toolwechsel bearbeiten"
-    ],
-    "faqs": [
-      {
-        "question": "Welche Dateitypen werden unterstützt?",
-        "answer": "PDF, JPG, PNG, WEBP, DOCX, TXT, CSV, JSON, XML, HTML und mehr."
-      }
-    ],
-    "relatedSearches": [
-      "beliebige Datei online bearbeiten",
-      "universeller Dokument-Editor",
-      "PDF Bild Word online bearbeiten"
-    ]
   }
 }

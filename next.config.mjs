@@ -177,6 +177,12 @@ const nextConfig = {
         permanent: true,
       },
 
+      // ── Retired duplicate blog posts → original guides ────────────────────
+      { source: '/blog/regex-tester-online-guide-2', destination: '/blog/regex-tester-online-guide', permanent: true },
+      { source: '/blog/jwt-decoder-online-guide-2', destination: '/blog/jwt-decoder-online-guide', permanent: true },
+      { source: '/blog/csv-to-json-converter-guide-2', destination: '/blog/csv-to-json-converter-guide', permanent: true },
+      { source: '/blog/word-counter-online-complete-guide-2', destination: '/blog/word-counter-online-complete-guide', permanent: true },
+
       // ── favicon.ico mis-crawled paths ──────────────────────────────────────
       // Malformed crawler URLs like /favicon.ico/category/tool — strip the
       // leading /favicon.ico segment and redirect to the real page.

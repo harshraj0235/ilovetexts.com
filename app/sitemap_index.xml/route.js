@@ -4,7 +4,7 @@ import { LANG_CODES } from '@/lib/i18n';
 export async function GET() {
   // Fixed deploy date — only update when content actually changes
   // Using new Date() causes daily lastmod changes which Google penalizes
-  const lastmod = '2026-09-15';
+  const lastmod = '2026-11-30';
   // Only include sitemaps for languages with indexable content (currently EN has tools, others have some blogs)
   // Even if they have blogs, they need to be in LANG_CODES
   const sitemaps = LANG_CODES.map(lang => `${SITE.url}/sitemap/${lang}.xml`);

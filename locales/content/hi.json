@@ -5050,6 +5050,407 @@
         "job offer contract analyzer",
         "NDA analyzer free online"
       ]
+    },
+    "pii-redactor": {
+      "whatIs": "The PII & Privacy Redactor is a secure, browser-based tool that automatically detects and masks personally identifiable information (PII) like emails, phone numbers, IP addresses, and credit cards from any text.",
+      "whyChoose": [
+        {
+          "icon": "🛡️",
+          "title": "100% Local Processing",
+          "description": "Your sensitive data never leaves your browser. It is processed entirely on your machine."
+        },
+        {
+          "icon": "👁️",
+          "title": "Instant Visual Masking",
+          "description": "See your data redacted in real-time as you paste it, with full control over what gets masked."
+        },
+        {
+          "icon": "⚡",
+          "title": "ChatGPT-Safe",
+          "description": "Perfect for scrubbing API keys and customer data before pasting text into AI tools like ChatGPT."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "Scrubbing Code for ChatGPT",
+          "description": "Remove API keys, tokens, and internal IPs from code snippets before asking AI for help."
+        },
+        {
+          "title": "Redacting Customer Logs",
+          "description": "Clean support logs of emails and phone numbers before sharing them with developers."
+        },
+        {
+          "title": "Sanitizing Data Dumps",
+          "description": "Ensure privacy compliance by masking credit cards and addresses in database exports."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does this tool upload my sensitive data?",
+          "answer": "No! All redaction happens using JavaScript running locally in your browser. We have no servers to receive your data."
+        },
+        {
+          "question": "What types of PII can it detect?",
+          "answer": "It detects emails, phone numbers, IPv4 addresses, URLs, and standard credit card patterns."
+        },
+        {
+          "question": "Can I choose the replacement characters?",
+          "answer": "Yes, you can choose solid blocks (███), asterisks (***), or label tags like [REDACTED_EMAIL]."
+        }
+      ],
+      "relatedSearches": [
+        "remove pii from text online",
+        "redact emails from code",
+        "hide ip addresses in logs",
+        "chatgpt data scrubber",
+        "local privacy redactor tool"
+      ]
+    },
+    "prompt-minifier": {
+      "whatIs": "The LLM Prompt Token Minifier is a tool designed to aggressively shrink text, code, and prompts by removing unnecessary spaces, newlines, and comments, saving you money on API token costs.",
+      "whyChoose": [
+        {
+          "icon": "💰",
+          "title": "Save API Costs",
+          "description": "Reduce your token usage by up to 30% by stripping non-essential characters from massive prompts."
+        },
+        {
+          "icon": "⚙️",
+          "title": "Customizable Stripping",
+          "description": "Choose to remove newlines, extra spaces, code comments, or even filler words."
+        },
+        {
+          "icon": "📊",
+          "title": "Live Token Savings",
+          "description": "See exactly how many tokens and characters you are saving in real-time."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "System Prompt Optimization",
+          "description": "Minify massive 10,000-word system instructions before sending them to GPT-4 or Claude APIs."
+        },
+        {
+          "title": "Code Context Reduction",
+          "description": "Strip all comments and whitespace from source code before feeding it into an LLM."
+        },
+        {
+          "title": "Vector Database Embeddings",
+          "description": "Clean up text chunks before embedding them in a vector database to save storage space."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Will minifying affect the LLM's understanding?",
+          "answer": "Modern LLMs do not need line breaks or extra spaces to understand context. Stripping whitespace rarely impacts reasoning capability."
+        },
+        {
+          "question": "How does it calculate tokens?",
+          "answer": "It uses an approximation of 1 token per 4 English characters to estimate your savings instantly."
+        },
+        {
+          "question": "Is this free to use?",
+          "answer": "Yes, our Prompt Minifier is 100% free and runs locally in your browser."
+        }
+      ],
+      "relatedSearches": [
+        "llm prompt minifier",
+        "save chatgpt tokens",
+        "compress prompt text online",
+        "strip comments from code for AI",
+        "reduce api token costs tool"
+      ]
+    },
+    "caption-formatter": {
+      "whatIs": "The TikTok Caption Formatter takes long scripts and instantly chops them into short, 3-5 word chunks perfectly sized for fast-paced TikTok, YouTube Shorts, or Instagram Reels captions.",
+      "whyChoose": [
+        {
+          "icon": "🎬",
+          "title": "Creator Focused",
+          "description": "Designed specifically for the pacing of modern short-form vertical video."
+        },
+        {
+          "icon": "📱",
+          "title": "Mobile UI Preview",
+          "description": "Visualize exactly how your captions will look on a phone screen before you edit."
+        },
+        {
+          "icon": "⚡",
+          "title": "Instant Chunking",
+          "description": "Stop hitting 'Enter' manually in Premiere Pro. Let our tool chop the script for you."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "TikTok & Shorts Editing",
+          "description": "Prepare your script for easy copy-pasting into CapCut or Premiere Pro text layers."
+        },
+        {
+          "title": "MrBeast-Style Subtitles",
+          "description": "Use the ALL CAPS mode to create highly engaging, high-retention subtitles."
+        },
+        {
+          "title": "Teleprompter Formatting",
+          "description": "Format scripts into easy-to-read, double-spaced chunks for teleprompter apps."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How many words per chunk is best?",
+          "answer": "For fast-paced TikToks and Shorts, 3 to 5 words per chunk is currently the optimal length for audience retention."
+        },
+        {
+          "question": "Can I export this as an SRT file?",
+          "answer": "Currently, it outputs raw text chunks. SRT export is coming in a future update!"
+        },
+        {
+          "question": "Is the data sent to a server?",
+          "answer": "No, all formatting is done locally in your browser, keeping your unreleased scripts private."
+        }
+      ],
+      "relatedSearches": [
+        "tiktok caption formatter",
+        "youtube shorts script chunker",
+        "format text for capcut subtitles",
+        "mrbeast subtitle generator",
+        "break text into lines online"
+      ]
+    },
+    "json-to-markdown": {
+      "whatIs": "The JSON to Markdown Table converter takes raw JSON or API responses and instantly transforms them into clean, copy-pasteable Markdown tables perfect for Notion, GitHub, or Obsidian.",
+      "whyChoose": [
+        {
+          "icon": "📝",
+          "title": "1-Click Copy to Notion",
+          "description": "Paste your JSON, and click one button to get a table ready for Notion or Markdown editors."
+        },
+        {
+          "icon": "📊",
+          "title": "Live Data Preview",
+          "description": "View your parsed JSON as a beautiful spreadsheet right in the browser."
+        },
+        {
+          "icon": "⚡",
+          "title": "Auto-Flattening",
+          "description": "Automatically extracts headers and flattens simple nested JSON structures."
+        }
+      ],
+      "useCases": [
+        {
+          "title": "API Response Documentation",
+          "description": "Paste a JSON response from Postman directly into GitHub PRs as a clean table."
+        },
+        {
+          "title": "Notion Database Import",
+          "description": "Convert raw data into a Markdown table that can be pasted directly into a Notion page."
+        },
+        {
+          "title": "ChatGPT Data Formatting",
+          "description": "Take JSON arrays generated by ChatGPT and turn them into readable tables."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Does it support nested JSON?",
+          "answer": "It supports flattening 1-level deep nested objects. For highly complex, deeply nested JSON, it will stringify the sub-objects into the table cell."
+        },
+        {
+          "question": "What if my JSON is just a single object?",
+          "answer": "The tool automatically detects single objects and converts them into a 1-row table for convenience."
+        },
+        {
+          "question": "Is my JSON data secure?",
+          "answer": "Yes! 100% of the conversion happens on your device. We do not track or save your data."
+        }
+      ],
+      "relatedSearches": [
+        "json to markdown table",
+        "convert json array to notion table",
+        "json to github table online",
+        "json to spreadsheet preview",
+        "parse api response to table"
+      ]
+    },
+    "pdf-text-editor": {
+      "name": "पीडीएफ टेक्स्ट एडिटर",
+      "description": "किसी भी पीडीएफ में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें — कोई वॉटरमार्क नहीं, कोई साइनअप नहीं, स्कैन किए गए पीडीएफ पर OCR के साथ काम करता है",
+      "metaTitle": "पीडीएफ में टेक्स्ट ऑनलाइन संपादित करें मुफ्त — बिना वॉटरमार्क, बिना साइनअप",
+      "metaDescription": "किसी भी पीडीएफ में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें। OCR के साथ स्कैन किए गए पीडीएफ पर भी काम करता है। कोई वॉटरमार्क नहीं, 100% निजी।",
+      "keywords": "पीडीएफ में टेक्स्ट ऑनलाइन संपादित करें मुफ्त, पीडीएफ एडिटर हिंदी, स्कैन पीडीएफ संपादित करें, OCR पीडीएफ एडिटर",
+      "whatIs": "हमारा मुफ्त पीडीएफ टेक्स्ट एडिटर आपको किसी भी पीडीएफ फाइल को सीधे ब्राउज़र में खोलने और सभी टेक्स्ट तत्वों को संपादित करने देता है — बिना Adobe Acrobat, बिना डाउनलोड, बिना साइनअप।",
+      "whyChoose": [
+        {
+          "icon": "🔒",
+          "title": "100% निजी",
+          "description": "आपकी पीडीएफ कभी किसी सर्वर पर अपलोड नहीं होती।"
+        },
+        {
+          "icon": "🆓",
+          "title": "पूरी तरह मुफ्त",
+          "description": "कोई वॉटरमार्क नहीं, कोई सीमा नहीं।"
+        },
+        {
+          "icon": "🔍",
+          "title": "स्कैन पीडीएफ के लिए OCR",
+          "description": "स्कैन किए गए दस्तावेज़ों में टेक्स्ट स्वचालित रूप से पहचानता है।"
+        }
+      ],
+      "useCases": [
+        "Adobe के बिना PDF अनुबंध संपादित करें",
+        "स्कैन की गई रसीद में टाइपिंग गलती सुधारें"
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं स्कैन किए गए पीडीएफ को मुफ्त में संपादित कर सकता हूं?",
+          "answer": "हां। हमारा टूल Tesseract OCR का उपयोग करके स्कैन किए गए पीडीएफ से टेक्स्ट निकालता है।"
+        },
+        {
+          "question": "क्या मेरी पीडीएफ सर्वर पर अपलोड होती है?",
+          "answer": "नहीं। सब कुछ आपके ब्राउज़र में स्थानीय रूप से होता है।"
+        }
+      ],
+      "relatedSearches": [
+        "पीडीएफ ऑनलाइन संपादित करें मुफ्त",
+        "OCR पीडीएफ एडिटर हिंदी",
+        "बिना Adobe PDF संपादित करें"
+      ]
+    },
+    "image-text-editor": {
+      "name": "इमेज टेक्स्ट एडिटर",
+      "description": "JPG, PNG, WEBP में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें — OCR, 100% निजी",
+      "metaTitle": "इमेज में टेक्स्ट ऑनलाइन संपादित करें — JPG PNG OCR के साथ मुफ्त",
+      "metaDescription": "JPG, PNG या WEBP इमेज में टेक्स्ट ऑनलाइन मुफ्त संपादित करें। OCR टेक्स्ट स्वचालित रूप से निकालता है। कोई साइनअप नहीं।",
+      "keywords": "इमेज में टेक्स्ट संपादित करें ऑनलाइन मुफ्त, JPG PNG टेक्स्ट बदलें, OCR इमेज एडिटर",
+      "whatIs": "हमारा इमेज टेक्स्ट एडिटर OCR का उपयोग करके इमेज में सभी टेक्स्ट का पता लगाता है और उन्हें संपादन योग्य ब्लॉक के रूप में दिखाता है।",
+      "whyChoose": [
+        {
+          "icon": "🔍",
+          "title": "OCR टेक्स्ट पहचान",
+          "description": "इमेज में सभी टेक्स्ट स्वचालित रूप से पहचानता है।"
+        },
+        {
+          "icon": "🔒",
+          "title": "निजी",
+          "description": "इमेज कभी ब्राउज़र नहीं छोड़ती।"
+        }
+      ],
+      "useCases": [
+        "स्क्रीनशॉट में त्रुटि सुधारें",
+        "मीम या ग्राफिक में टेक्स्ट बदलें"
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं JPG इमेज में टेक्स्ट मुफ्त में संपादित कर सकता हूं?",
+          "answer": "हां। अपनी इमेज अपलोड करें और OCR स्वचालित रूप से सभी टेक्स्ट का पता लगाएगा।"
+        }
+      ],
+      "relatedSearches": [
+        "इमेज में टेक्स्ट संपादित करें",
+        "JPG टेक्स्ट बदलें ऑनलाइन",
+        "OCR इमेज एडिटर मुफ्त"
+      ]
+    },
+    "word-document-editor": {
+      "name": "वर्ड डॉक्यूमेंट एडिटर",
+      "description": "Microsoft Word के बिना DOCX ऑनलाइन मुफ्त में संपादित करें",
+      "metaTitle": "वर्ड डॉक्यूमेंट ऑनलाइन संपादित करें — Microsoft Word के बिना मुफ्त",
+      "metaDescription": "Word दस्तावेज़ (.docx) ऑनलाइन मुफ्त में संपादित करें बिना Microsoft Word के। कोई साइनअप नहीं, 100% निजी।",
+      "keywords": "वर्ड डॉक्यूमेंट ऑनलाइन संपादित करें मुफ्त, DOCX एडिटर ब्राउज़र",
+      "whatIs": "हमारा वर्ड डॉक्यूमेंट एडिटर .docx फाइलें सीधे ब्राउज़र में खोलता है बिना Office के।",
+      "whyChoose": [
+        {
+          "icon": "📝",
+          "title": "Word की ज़रूरत नहीं",
+          "description": "Microsoft Office के बिना .docx संपादित करें।"
+        },
+        {
+          "icon": "🔒",
+          "title": "निजी",
+          "description": "दस्तावेज़ आपके डिवाइस पर रहता है।"
+        }
+      ],
+      "useCases": [
+        "Office के बिना कंप्यूटर पर Word संपादित करें"
+      ],
+      "faqs": [
+        {
+          "question": "क्या मैं Microsoft Word के बिना .docx संपादित कर सकता हूं?",
+          "answer": "हां। हमारा ऑनलाइन एडिटर बिना किसी इंस्टॉलेशन के .docx खोलता है।"
+        }
+      ],
+      "relatedSearches": [
+        "वर्ड ऑनलाइन मुफ्त संपादित करें",
+        "DOCX एडिटर ब्राउज़र",
+        "Word बिना Office"
+      ]
+    },
+    "text-file-editor": {
+      "name": "टेक्स्ट फाइल एडिटर",
+      "description": "TXT, CSV, MD, HTML, XML, JSON और कोई भी टेक्स्ट फाइल ऑनलाइन संपादित करें — मुफ्त",
+      "metaTitle": "टेक्स्ट फाइल ऑनलाइन संपादित करें — TXT CSV HTML XML JSON एडिटर",
+      "metaDescription": "कोई भी टेक्स्ट फाइल ऑनलाइन मुफ्त संपादित करें: TXT, CSV, Markdown, HTML, XML, JSON।",
+      "keywords": "टेक्स्ट फाइल ऑनलाइन संपादित करें मुफ्त, TXT CSV एडिटर ब्राउज़र",
+      "whatIs": "TXT, CSV, Markdown, HTML, XML, JSON सहित सभी टेक्स्ट प्रारूपों के लिए तेज़ ब्राउज़र एडिटर।",
+      "whyChoose": [
+        {
+          "icon": "🎨",
+          "title": "सिंटैक्स हाइलाइटिंग",
+          "description": "HTML, XML, JSON, CSS और Markdown के लिए।"
+        },
+        {
+          "icon": "🔒",
+          "title": "निजी",
+          "description": "फाइलें कभी ब्राउज़र नहीं छोड़तीं।"
+        }
+      ],
+      "useCases": [
+        "कोड एडिटर के बिना config फाइल संपादित करें"
+      ],
+      "faqs": [
+        {
+          "question": "कौन से फाइल प्रकार समर्थित हैं?",
+          "answer": "TXT, CSV, MD, HTML, XML, JSON, YAML, JS, CSS और अधिक।"
+        }
+      ],
+      "relatedSearches": [
+        "टेक्स्ट फाइल ऑनलाइन संपादित करें",
+        "TXT एडिटर ब्राउज़र",
+        "CSV ऑनलाइन संपादित करें"
+      ]
+    },
+    "universal-file-editor": {
+      "name": "यूनिवर्सल फाइल एडिटर",
+      "description": "कोई भी फाइल अपलोड करें और टेक्स्ट संपादित करें — PDF, इमेज, Word, CSV, JSON — मुफ्त",
+      "metaTitle": "यूनिवर्सल फाइल एडिटर ऑनलाइन — PDF, इमेज, Word मुफ्त में संपादित करें",
+      "metaDescription": "कोई भी फाइल अपलोड करें और सभी टेक्स्ट ऑनलाइन मुफ्त संपादित करें। PDF, JPG, DOCX, TXT, CSV, JSON समर्थित।",
+      "keywords": "कोई भी फाइल टेक्स्ट ऑनलाइन संपादित करें मुफ्त, यूनिवर्सल डॉक्यूमेंट एडिटर",
+      "whatIs": "यूनिवर्सल फाइल एडिटर लगभग किसी भी फाइल प्रारूप को स्वीकार करता है और सभी सामग्री को ब्राउज़र में संपादन योग्य बनाता है।",
+      "whyChoose": [
+        {
+          "icon": "🗂️",
+          "title": "सभी प्रारूप",
+          "description": "PDF, JPG, PNG, DOCX, TXT, CSV, JSON — एक एडिटर सब के लिए।"
+        },
+        {
+          "icon": "🔒",
+          "title": "निजी",
+          "description": "फाइलें कभी आपके डिवाइस नहीं छोड़तीं।"
+        }
+      ],
+      "useCases": [
+        "टूल बदले बिना विभिन्न प्रारूपों के दस्तावेज़ संपादित करें"
+      ],
+      "faqs": [
+        {
+          "question": "कौन से प्रारूप समर्थित हैं?",
+          "answer": "PDF, JPG, PNG, WEBP, DOCX, TXT, CSV, JSON, XML, HTML और अधिक।"
+        }
+      ],
+      "relatedSearches": [
+        "कोई भी फाइल ऑनलाइन संपादित करें",
+        "यूनिवर्सल डॉक्यूमेंट एडिटर",
+        "PDF इमेज Word ऑनलाइन"
+      ]
     }
   },
   "ui": {
@@ -5063,406 +5464,5 @@
       "proTip": "प्रो टिप:",
       "tipText": "बस अंग्रेजी में एक शब्द टाइप करें और इसे तुरंत चयनित भाषा स्क्रिप्ट में बदलने के लिए Space या Enter दबाएं।"
     }
-  },
-  "pii-redactor": {
-    "whatIs": "The PII & Privacy Redactor is a secure, browser-based tool that automatically detects and masks personally identifiable information (PII) like emails, phone numbers, IP addresses, and credit cards from any text.",
-    "whyChoose": [
-      {
-        "icon": "🛡️",
-        "title": "100% Local Processing",
-        "description": "Your sensitive data never leaves your browser. It is processed entirely on your machine."
-      },
-      {
-        "icon": "👁️",
-        "title": "Instant Visual Masking",
-        "description": "See your data redacted in real-time as you paste it, with full control over what gets masked."
-      },
-      {
-        "icon": "⚡",
-        "title": "ChatGPT-Safe",
-        "description": "Perfect for scrubbing API keys and customer data before pasting text into AI tools like ChatGPT."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "Scrubbing Code for ChatGPT",
-        "description": "Remove API keys, tokens, and internal IPs from code snippets before asking AI for help."
-      },
-      {
-        "title": "Redacting Customer Logs",
-        "description": "Clean support logs of emails and phone numbers before sharing them with developers."
-      },
-      {
-        "title": "Sanitizing Data Dumps",
-        "description": "Ensure privacy compliance by masking credit cards and addresses in database exports."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Does this tool upload my sensitive data?",
-        "answer": "No! All redaction happens using JavaScript running locally in your browser. We have no servers to receive your data."
-      },
-      {
-        "question": "What types of PII can it detect?",
-        "answer": "It detects emails, phone numbers, IPv4 addresses, URLs, and standard credit card patterns."
-      },
-      {
-        "question": "Can I choose the replacement characters?",
-        "answer": "Yes, you can choose solid blocks (███), asterisks (***), or label tags like [REDACTED_EMAIL]."
-      }
-    ],
-    "relatedSearches": [
-      "remove pii from text online",
-      "redact emails from code",
-      "hide ip addresses in logs",
-      "chatgpt data scrubber",
-      "local privacy redactor tool"
-    ]
-  },
-  "prompt-minifier": {
-    "whatIs": "The LLM Prompt Token Minifier is a tool designed to aggressively shrink text, code, and prompts by removing unnecessary spaces, newlines, and comments, saving you money on API token costs.",
-    "whyChoose": [
-      {
-        "icon": "💰",
-        "title": "Save API Costs",
-        "description": "Reduce your token usage by up to 30% by stripping non-essential characters from massive prompts."
-      },
-      {
-        "icon": "⚙️",
-        "title": "Customizable Stripping",
-        "description": "Choose to remove newlines, extra spaces, code comments, or even filler words."
-      },
-      {
-        "icon": "📊",
-        "title": "Live Token Savings",
-        "description": "See exactly how many tokens and characters you are saving in real-time."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "System Prompt Optimization",
-        "description": "Minify massive 10,000-word system instructions before sending them to GPT-4 or Claude APIs."
-      },
-      {
-        "title": "Code Context Reduction",
-        "description": "Strip all comments and whitespace from source code before feeding it into an LLM."
-      },
-      {
-        "title": "Vector Database Embeddings",
-        "description": "Clean up text chunks before embedding them in a vector database to save storage space."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Will minifying affect the LLM's understanding?",
-        "answer": "Modern LLMs do not need line breaks or extra spaces to understand context. Stripping whitespace rarely impacts reasoning capability."
-      },
-      {
-        "question": "How does it calculate tokens?",
-        "answer": "It uses an approximation of 1 token per 4 English characters to estimate your savings instantly."
-      },
-      {
-        "question": "Is this free to use?",
-        "answer": "Yes, our Prompt Minifier is 100% free and runs locally in your browser."
-      }
-    ],
-    "relatedSearches": [
-      "llm prompt minifier",
-      "save chatgpt tokens",
-      "compress prompt text online",
-      "strip comments from code for AI",
-      "reduce api token costs tool"
-    ]
-  },
-  "caption-formatter": {
-    "whatIs": "The TikTok Caption Formatter takes long scripts and instantly chops them into short, 3-5 word chunks perfectly sized for fast-paced TikTok, YouTube Shorts, or Instagram Reels captions.",
-    "whyChoose": [
-      {
-        "icon": "🎬",
-        "title": "Creator Focused",
-        "description": "Designed specifically for the pacing of modern short-form vertical video."
-      },
-      {
-        "icon": "📱",
-        "title": "Mobile UI Preview",
-        "description": "Visualize exactly how your captions will look on a phone screen before you edit."
-      },
-      {
-        "icon": "⚡",
-        "title": "Instant Chunking",
-        "description": "Stop hitting 'Enter' manually in Premiere Pro. Let our tool chop the script for you."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "TikTok & Shorts Editing",
-        "description": "Prepare your script for easy copy-pasting into CapCut or Premiere Pro text layers."
-      },
-      {
-        "title": "MrBeast-Style Subtitles",
-        "description": "Use the ALL CAPS mode to create highly engaging, high-retention subtitles."
-      },
-      {
-        "title": "Teleprompter Formatting",
-        "description": "Format scripts into easy-to-read, double-spaced chunks for teleprompter apps."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "How many words per chunk is best?",
-        "answer": "For fast-paced TikToks and Shorts, 3 to 5 words per chunk is currently the optimal length for audience retention."
-      },
-      {
-        "question": "Can I export this as an SRT file?",
-        "answer": "Currently, it outputs raw text chunks. SRT export is coming in a future update!"
-      },
-      {
-        "question": "Is the data sent to a server?",
-        "answer": "No, all formatting is done locally in your browser, keeping your unreleased scripts private."
-      }
-    ],
-    "relatedSearches": [
-      "tiktok caption formatter",
-      "youtube shorts script chunker",
-      "format text for capcut subtitles",
-      "mrbeast subtitle generator",
-      "break text into lines online"
-    ]
-  },
-  "json-to-markdown": {
-    "whatIs": "The JSON to Markdown Table converter takes raw JSON or API responses and instantly transforms them into clean, copy-pasteable Markdown tables perfect for Notion, GitHub, or Obsidian.",
-    "whyChoose": [
-      {
-        "icon": "📝",
-        "title": "1-Click Copy to Notion",
-        "description": "Paste your JSON, and click one button to get a table ready for Notion or Markdown editors."
-      },
-      {
-        "icon": "📊",
-        "title": "Live Data Preview",
-        "description": "View your parsed JSON as a beautiful spreadsheet right in the browser."
-      },
-      {
-        "icon": "⚡",
-        "title": "Auto-Flattening",
-        "description": "Automatically extracts headers and flattens simple nested JSON structures."
-      }
-    ],
-    "useCases": [
-      {
-        "title": "API Response Documentation",
-        "description": "Paste a JSON response from Postman directly into GitHub PRs as a clean table."
-      },
-      {
-        "title": "Notion Database Import",
-        "description": "Convert raw data into a Markdown table that can be pasted directly into a Notion page."
-      },
-      {
-        "title": "ChatGPT Data Formatting",
-        "description": "Take JSON arrays generated by ChatGPT and turn them into readable tables."
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Does it support nested JSON?",
-        "answer": "It supports flattening 1-level deep nested objects. For highly complex, deeply nested JSON, it will stringify the sub-objects into the table cell."
-      },
-      {
-        "question": "What if my JSON is just a single object?",
-        "answer": "The tool automatically detects single objects and converts them into a 1-row table for convenience."
-      },
-      {
-        "question": "Is my JSON data secure?",
-        "answer": "Yes! 100% of the conversion happens on your device. We do not track or save your data."
-      }
-    ],
-    "relatedSearches": [
-      "json to markdown table",
-      "convert json array to notion table",
-      "json to github table online",
-      "json to spreadsheet preview",
-      "parse api response to table"
-    ]
-  },
-  "pdf-text-editor": {
-    "name": "पीडीएफ टेक्स्ट एडिटर",
-    "description": "किसी भी पीडीएफ में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें — कोई वॉटरमार्क नहीं, कोई साइनअप नहीं, स्कैन किए गए पीडीएफ पर OCR के साथ काम करता है",
-    "metaTitle": "पीडीएफ में टेक्स्ट ऑनलाइन संपादित करें मुफ्त — बिना वॉटरमार्क, बिना साइनअप",
-    "metaDescription": "किसी भी पीडीएफ में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें। OCR के साथ स्कैन किए गए पीडीएफ पर भी काम करता है। कोई वॉटरमार्क नहीं, 100% निजी।",
-    "keywords": "पीडीएफ में टेक्स्ट ऑनलाइन संपादित करें मुफ्त, पीडीएफ एडिटर हिंदी, स्कैन पीडीएफ संपादित करें, OCR पीडीएफ एडिटर",
-    "whatIs": "हमारा मुफ्त पीडीएफ टेक्स्ट एडिटर आपको किसी भी पीडीएफ फाइल को सीधे ब्राउज़र में खोलने और सभी टेक्स्ट तत्वों को संपादित करने देता है — बिना Adobe Acrobat, बिना डाउनलोड, बिना साइनअप।",
-    "whyChoose": [
-      {
-        "icon": "🔒",
-        "title": "100% निजी",
-        "description": "आपकी पीडीएफ कभी किसी सर्वर पर अपलोड नहीं होती।"
-      },
-      {
-        "icon": "🆓",
-        "title": "पूरी तरह मुफ्त",
-        "description": "कोई वॉटरमार्क नहीं, कोई सीमा नहीं।"
-      },
-      {
-        "icon": "🔍",
-        "title": "स्कैन पीडीएफ के लिए OCR",
-        "description": "स्कैन किए गए दस्तावेज़ों में टेक्स्ट स्वचालित रूप से पहचानता है।"
-      }
-    ],
-    "useCases": [
-      "Adobe के बिना PDF अनुबंध संपादित करें",
-      "स्कैन की गई रसीद में टाइपिंग गलती सुधारें"
-    ],
-    "faqs": [
-      {
-        "question": "क्या मैं स्कैन किए गए पीडीएफ को मुफ्त में संपादित कर सकता हूं?",
-        "answer": "हां। हमारा टूल Tesseract OCR का उपयोग करके स्कैन किए गए पीडीएफ से टेक्स्ट निकालता है।"
-      },
-      {
-        "question": "क्या मेरी पीडीएफ सर्वर पर अपलोड होती है?",
-        "answer": "नहीं। सब कुछ आपके ब्राउज़र में स्थानीय रूप से होता है।"
-      }
-    ],
-    "relatedSearches": [
-      "पीडीएफ ऑनलाइन संपादित करें मुफ्त",
-      "OCR पीडीएफ एडिटर हिंदी",
-      "बिना Adobe PDF संपादित करें"
-    ]
-  },
-  "image-text-editor": {
-    "name": "इमेज टेक्स्ट एडिटर",
-    "description": "JPG, PNG, WEBP में टेक्स्ट ऑनलाइन मुफ्त में संपादित करें — OCR, 100% निजी",
-    "metaTitle": "इमेज में टेक्स्ट ऑनलाइन संपादित करें — JPG PNG OCR के साथ मुफ्त",
-    "metaDescription": "JPG, PNG या WEBP इमेज में टेक्स्ट ऑनलाइन मुफ्त संपादित करें। OCR टेक्स्ट स्वचालित रूप से निकालता है। कोई साइनअप नहीं।",
-    "keywords": "इमेज में टेक्स्ट संपादित करें ऑनलाइन मुफ्त, JPG PNG टेक्स्ट बदलें, OCR इमेज एडिटर",
-    "whatIs": "हमारा इमेज टेक्स्ट एडिटर OCR का उपयोग करके इमेज में सभी टेक्स्ट का पता लगाता है और उन्हें संपादन योग्य ब्लॉक के रूप में दिखाता है।",
-    "whyChoose": [
-      {
-        "icon": "🔍",
-        "title": "OCR टेक्स्ट पहचान",
-        "description": "इमेज में सभी टेक्स्ट स्वचालित रूप से पहचानता है।"
-      },
-      {
-        "icon": "🔒",
-        "title": "निजी",
-        "description": "इमेज कभी ब्राउज़र नहीं छोड़ती।"
-      }
-    ],
-    "useCases": [
-      "स्क्रीनशॉट में त्रुटि सुधारें",
-      "मीम या ग्राफिक में टेक्स्ट बदलें"
-    ],
-    "faqs": [
-      {
-        "question": "क्या मैं JPG इमेज में टेक्स्ट मुफ्त में संपादित कर सकता हूं?",
-        "answer": "हां। अपनी इमेज अपलोड करें और OCR स्वचालित रूप से सभी टेक्स्ट का पता लगाएगा।"
-      }
-    ],
-    "relatedSearches": [
-      "इमेज में टेक्स्ट संपादित करें",
-      "JPG टेक्स्ट बदलें ऑनलाइन",
-      "OCR इमेज एडिटर मुफ्त"
-    ]
-  },
-  "word-document-editor": {
-    "name": "वर्ड डॉक्यूमेंट एडिटर",
-    "description": "Microsoft Word के बिना DOCX ऑनलाइन मुफ्त में संपादित करें",
-    "metaTitle": "वर्ड डॉक्यूमेंट ऑनलाइन संपादित करें — Microsoft Word के बिना मुफ्त",
-    "metaDescription": "Word दस्तावेज़ (.docx) ऑनलाइन मुफ्त में संपादित करें बिना Microsoft Word के। कोई साइनअप नहीं, 100% निजी।",
-    "keywords": "वर्ड डॉक्यूमेंट ऑनलाइन संपादित करें मुफ्त, DOCX एडिटर ब्राउज़र",
-    "whatIs": "हमारा वर्ड डॉक्यूमेंट एडिटर .docx फाइलें सीधे ब्राउज़र में खोलता है बिना Office के।",
-    "whyChoose": [
-      {
-        "icon": "📝",
-        "title": "Word की ज़रूरत नहीं",
-        "description": "Microsoft Office के बिना .docx संपादित करें।"
-      },
-      {
-        "icon": "🔒",
-        "title": "निजी",
-        "description": "दस्तावेज़ आपके डिवाइस पर रहता है।"
-      }
-    ],
-    "useCases": [
-      "Office के बिना कंप्यूटर पर Word संपादित करें"
-    ],
-    "faqs": [
-      {
-        "question": "क्या मैं Microsoft Word के बिना .docx संपादित कर सकता हूं?",
-        "answer": "हां। हमारा ऑनलाइन एडिटर बिना किसी इंस्टॉलेशन के .docx खोलता है।"
-      }
-    ],
-    "relatedSearches": [
-      "वर्ड ऑनलाइन मुफ्त संपादित करें",
-      "DOCX एडिटर ब्राउज़र",
-      "Word बिना Office"
-    ]
-  },
-  "text-file-editor": {
-    "name": "टेक्स्ट फाइल एडिटर",
-    "description": "TXT, CSV, MD, HTML, XML, JSON और कोई भी टेक्स्ट फाइल ऑनलाइन संपादित करें — मुफ्त",
-    "metaTitle": "टेक्स्ट फाइल ऑनलाइन संपादित करें — TXT CSV HTML XML JSON एडिटर",
-    "metaDescription": "कोई भी टेक्स्ट फाइल ऑनलाइन मुफ्त संपादित करें: TXT, CSV, Markdown, HTML, XML, JSON।",
-    "keywords": "टेक्स्ट फाइल ऑनलाइन संपादित करें मुफ्त, TXT CSV एडिटर ब्राउज़र",
-    "whatIs": "TXT, CSV, Markdown, HTML, XML, JSON सहित सभी टेक्स्ट प्रारूपों के लिए तेज़ ब्राउज़र एडिटर।",
-    "whyChoose": [
-      {
-        "icon": "🎨",
-        "title": "सिंटैक्स हाइलाइटिंग",
-        "description": "HTML, XML, JSON, CSS और Markdown के लिए।"
-      },
-      {
-        "icon": "🔒",
-        "title": "निजी",
-        "description": "फाइलें कभी ब्राउज़र नहीं छोड़तीं।"
-      }
-    ],
-    "useCases": [
-      "कोड एडिटर के बिना config फाइल संपादित करें"
-    ],
-    "faqs": [
-      {
-        "question": "कौन से फाइल प्रकार समर्थित हैं?",
-        "answer": "TXT, CSV, MD, HTML, XML, JSON, YAML, JS, CSS और अधिक।"
-      }
-    ],
-    "relatedSearches": [
-      "टेक्स्ट फाइल ऑनलाइन संपादित करें",
-      "TXT एडिटर ब्राउज़र",
-      "CSV ऑनलाइन संपादित करें"
-    ]
-  },
-  "universal-file-editor": {
-    "name": "यूनिवर्सल फाइल एडिटर",
-    "description": "कोई भी फाइल अपलोड करें और टेक्स्ट संपादित करें — PDF, इमेज, Word, CSV, JSON — मुफ्त",
-    "metaTitle": "यूनिवर्सल फाइल एडिटर ऑनलाइन — PDF, इमेज, Word मुफ्त में संपादित करें",
-    "metaDescription": "कोई भी फाइल अपलोड करें और सभी टेक्स्ट ऑनलाइन मुफ्त संपादित करें। PDF, JPG, DOCX, TXT, CSV, JSON समर्थित।",
-    "keywords": "कोई भी फाइल टेक्स्ट ऑनलाइन संपादित करें मुफ्त, यूनिवर्सल डॉक्यूमेंट एडिटर",
-    "whatIs": "यूनिवर्सल फाइल एडिटर लगभग किसी भी फाइल प्रारूप को स्वीकार करता है और सभी सामग्री को ब्राउज़र में संपादन योग्य बनाता है।",
-    "whyChoose": [
-      {
-        "icon": "🗂️",
-        "title": "सभी प्रारूप",
-        "description": "PDF, JPG, PNG, DOCX, TXT, CSV, JSON — एक एडिटर सब के लिए।"
-      },
-      {
-        "icon": "🔒",
-        "title": "निजी",
-        "description": "फाइलें कभी आपके डिवाइस नहीं छोड़तीं।"
-      }
-    ],
-    "useCases": [
-      "टूल बदले बिना विभिन्न प्रारूपों के दस्तावेज़ संपादित करें"
-    ],
-    "faqs": [
-      {
-        "question": "कौन से प्रारूप समर्थित हैं?",
-        "answer": "PDF, JPG, PNG, WEBP, DOCX, TXT, CSV, JSON, XML, HTML और अधिक।"
-      }
-    ],
-    "relatedSearches": [
-      "कोई भी फाइल ऑनलाइन संपादित करें",
-      "यूनिवर्सल डॉक्यूमेंट एडिटर",
-      "PDF इमेज Word ऑनलाइन"
-    ]
   }
 }

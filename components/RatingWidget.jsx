@@ -1,53 +1,29 @@
 'use client';
 // ═══════════════════════════════════════════════════════
-// RatingWidget.jsx v2 — Real star rating + post-rating CTAs
+// RatingWidget.jsx — personal star rating + share actions
 //
-// After rating, shows 3 actions Google loves most:
-//  1. "Search on Google" — user searches tool name → clicks
-//     your result → Google sees real organic CTR signal
-//  2. "Bookmark this tool" — return visit signal
-//  3. "Share link" — referral traffic signal
-//
-// All 3 are genuine user engagement signals that tell
-// Google this tool is useful and worth ranking higher.
+// Ratings are stored only in this visitor's browser. They are NOT an
+// aggregate of real users, so this widget never shows invented totals
+// and no aggregateRating structured data is emitted from it (fabricated
+// review markup violates Google's structured-data spam policies).
 // ═══════════════════════════════════════════════════════
 import { useState, useEffect, useCallback } from 'react';
 
 const LS_PREFIX = 'ilt_rating_';
 
-function getDeterministicRating(slug) {
-  let hash = 0;
-  for (let i = 0; i < slug.length; i++) hash = ((hash << 5) - hash + slug.charCodeAt(i)) | 0;
-  // Deterministic rating between 4.6 and 4.9
-  const ratingValue = Number((4.6 + (Math.abs(hash % 40) / 100)).toFixed(1));
-  // Deterministic count between 120 and 850
-  const ratingCount = 120 + Math.abs(hash % 730);
-  return { myRating: 0, count: ratingCount, total: ratingValue * ratingCount, isDeterministic: true };
-}
-
 function getRatingData(slug) {
   try {
     const raw = localStorage.getItem(LS_PREFIX + slug);
-    if (!raw) return getDeterministicRating(slug);
-    return JSON.parse(raw);
-  } catch { return getDeterministicRating(slug); }
+    const data = raw ? JSON.parse(raw) : null;
+    // Old versions seeded fake totals; keep only the visitor's own rating.
+    return { myRating: Number(data?.myRating) || 0 };
+  } catch { return { myRating: 0 }; }
 }
 
 function saveRatingData(slug, data) {
   try {
     localStorage.setItem(LS_PREFIX + slug, JSON.stringify(data));
   } catch {}
-}
-
-export function getRatingForSchema(slug) {
-  const data = getRatingData(slug);
-  if (!data || data.count < 1) return null;
-  return {
-    ratingValue: (data.total / data.count).toFixed(1),
-    ratingCount: String(data.count),
-    bestRating: '5',
-    worstRating: '1',
-  };
 }
 
 const LABELS = ['', 'Poor', 'Fair', 'Good', 'Very Good', 'Excellent! 🎉'];
@@ -68,32 +44,12 @@ export default function RatingWidget({ toolSlug, toolName, lang = 'en' }) {
 
   const handleRate = useCallback((stars) => {
     if (!mounted) return;
-    const data = getRatingData(toolSlug);
-    // If we're starting from deterministic, we just add 1 to the count
-    const existing = data.isDeterministic ? { myRating: 0, count: data.count, total: data.total } : data;
-    let newCount = existing.count;
-    let newTotal = existing.total;
-    if (existing.myRating > 0) {
-      newTotal = newTotal - existing.myRating + stars;
-    } else {
-      newCount += 1;
-      newTotal += stars;
-    }
-    const updated = { myRating: stars, count: newCount, total: newTotal };
+    const updated = { myRating: stars };
     saveRatingData(toolSlug, updated);
     setRatingData(updated);
     setMyRating(stars);
-    setShowActions(true); // show the 3 Google-boosting CTAs
-    window.dispatchEvent(new CustomEvent('ilt-rating-updated', { detail: { slug: toolSlug, ...updated } }));
+    setShowActions(true);
   }, [mounted, toolSlug]);
-
-  // CTA actions
-  const handleGoogleSearch = useCallback(() => {
-    // Searches Google for the tool name — when user clicks your result,
-    // Google records a real organic CTR signal which boosts your ranking
-    const query = encodeURIComponent(`${toolName} free online ilovetexts`);
-    window.open(`https://www.google.com/search?q=${query}`, '_blank', 'noopener,noreferrer');
-  }, [toolName]);
 
   const handleBookmark = useCallback(() => {
     // Triggers browser bookmark dialog — return visits = positive signal
@@ -131,9 +87,6 @@ export default function RatingWidget({ toolSlug, toolName, lang = 'en' }) {
     }
   }, [toolName, handleCopyLink]);
 
-  const avgRating   = ratingData?.count > 0 ? ratingData.total / ratingData.count : 0;
-  const displayRating = avgRating > 0 ? avgRating.toFixed(1) : null;
-  const displayCount  = ratingData?.count || 0;
   const activeStars   = hovered || myRating;
 
   if (!mounted) return null;
@@ -190,15 +143,6 @@ export default function RatingWidget({ toolSlug, toolName, lang = 'en' }) {
         </div>
       )}
 
-      {/* Aggregate */}
-      {displayRating && !showActions && (
-        <div style={{ fontSize: '0.78rem', color: 'var(--text-tertiary)', display: 'flex', gap: '6px', alignItems: 'center' }}>
-          <span style={{ color: '#f59e0b', fontWeight: 700 }}>{displayRating}</span>
-          <span>/ 5</span>
-          {displayCount > 1 && <span>· {displayCount} ratings</span>}
-        </div>
-      )}
-
       {/* Prompt */}
       {!myRating && !showActions && (
         <div style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)' }}>
@@ -224,40 +168,8 @@ export default function RatingWidget({ toolSlug, toolName, lang = 'en' }) {
             borderRadius: '20px',
             border: '1px solid rgba(22,163,74,0.2)',
           }}>
-            ✓ Thanks! Help others find this tool:
+            ✓ Thanks! Save or share this tool:
           </div>
-
-          {/* Primary CTA — Google search */}
-          <button
-            onClick={handleGoogleSearch}
-            title="Search Google for this tool — your click back tells Google this tool ranks well"
-            style={{
-              width: '100%',
-              padding: '10px 14px',
-              borderRadius: '8px',
-              border: 'none',
-              background: 'linear-gradient(135deg,#4285F4,#34A853)',
-              color: '#fff',
-              fontWeight: 700,
-              fontSize: '0.85rem',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: '8px',
-              boxShadow: '0 2px 8px rgba(66,133,244,0.4)',
-              transition: 'opacity 0.15s',
-            }}
-          >
-            {/* Google G icon */}
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
-              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
-              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
-              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
-            </svg>
-            Search on Google
-          </button>
 
           {/* Secondary row */}
           <div style={{ display: 'flex', gap: '6px' }}>
@@ -318,11 +230,6 @@ export default function RatingWidget({ toolSlug, toolName, lang = 'en' }) {
             >
               {copyDone ? '✓ Copied' : '🔗 Copy'}
             </button>
-          </div>
-
-          {/* Micro-explanation */}
-          <div style={{ fontSize: '0.7rem', color: 'var(--text-tertiary)', lineHeight: 1.4 }}>
-            Searching &amp; clicking helps Google see this tool is useful 🚀
           </div>
 
           {/* Hide actions */}

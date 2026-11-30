@@ -11,7 +11,7 @@ export async function generateMetadata({ params }) {
     alternates.canonical = buildCanonical('en', '/privacy');
   }
   return {
-    title: `Privacy Policy | ${SITE.name}`,
+    title: "Privacy Policy",
     description: `Privacy Policy for ${SITE.name}. Learn how browser-based tools, external processing features, and site analytics handle data.`,
     alternates,
     robots: {

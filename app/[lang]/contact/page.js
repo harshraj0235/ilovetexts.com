@@ -6,7 +6,7 @@ export async function generateMetadata({ params }) {
   const { lang } = await params;
   const canIndex = lang === 'en';
   return {
-    title: `Contact Us | ${SITE.name}`,
+    title: "Contact Us",
     description: `Get in touch with the ${SITE.name} team for support, feedback, or inquiries.`,
     alternates: generateAlternates(lang, '/contact', { canonicalLocale: 'en', locales: ['en'] }),
     robots: {

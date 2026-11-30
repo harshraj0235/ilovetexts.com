@@ -7,7 +7,7 @@ export async function generateMetadata({ params }) {
   const { lang } = await params;
   const alternates = generateAlternates(lang, '/terms', { canonicalLocale: 'en', locales: ['en'] });
   return {
-    title: `Terms of Service | ${SITE.name}`,
+    title: "Terms of Service",
     description: `Terms of Service and usage guidelines for ${SITE.name}.`,
     alternates,
     robots: {

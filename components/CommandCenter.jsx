@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
-import { getAllTools } from '@/lib/tools-config';
 import styles from './CommandCenter.module.css';
 
 const FEATURED_TOOL_SLUGS = [
@@ -11,7 +10,7 @@ const FEATURED_TOOL_SLUGS = [
   'grammar-checker',
   'pdf-to-word',
   'resume-builder',
-  'image-compressor',
+  'compress-image',
   'json-formatter',
 ];
 
@@ -86,8 +85,10 @@ function ToolCard({ tool, href, compact = false }) {
   );
 }
 
-export default function CommandCenter({ categories, lang, t }) {
-  const allTools = useMemo(() => getAllTools(lang), [lang]);
+// `tools` is a lean list built on the server (see app/[lang]/page.js) so the
+// full multilingual catalogue never ships to the browser.
+export default function CommandCenter({ categories, tools = [], lang, t, heading, headingHighlight }) {
+  const allTools = tools;
   const searchInputRef = useRef(null);
   const [query, setQuery] = useState('');
   const [hasSearched, setHasSearched] = useState(false);
@@ -177,11 +178,11 @@ export default function CommandCenter({ categories, lang, t }) {
             <span aria-hidden="true">✦</span> {toolCount}+ free tools, made for real work
           </p>
           <h1 id="tool-finder-title" className={styles.title}>
-            {t.home.heroTitle || 'Every text tool you need,'}{' '}
-            <span>{t.home.heroTitleHighlight || 'in one free website.'}</span>
+            {heading || t.home.heroTitle || 'Every text tool you need,'}{' '}
+            <span>{headingHighlight || t.home.heroTitleHighlight || 'in one free website.'}</span>
           </h1>
           <p className={styles.subtitle}>
-            {lang === 'en' ? 'Find a free tool for the small jobs in your day. Need a guided, multi-step task? Switch to Workflows whenever you’re ready.' : t.home.heroDesc}
+            {lang === 'en' ? 'Count words, merge and compress PDFs, convert images, fix text and more. Free, no signup, no watermark, and most tools run right in your browser.' : t.home.heroDesc}
           </p>
 
           <form className={styles.searchForm} onSubmit={submitSearch} role="search">

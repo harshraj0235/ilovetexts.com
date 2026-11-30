@@ -1,19 +1,24 @@
 'use client';
 
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
-import { CATEGORIES, getCategory } from '@/lib/tools-config';
+// Category data arrives as a tiny prop from the server layout. Importing
+// tools-config here would ship every locale's tool content to the browser.
+const PRIMARY_LINKS = [
+  { href: '/premium-pdf-tools', label: 'PDF' },
+  { href: '/image-tools', label: 'Images' },
+  { href: '/writing-grammar-tools', label: 'Writing' },
+  { href: '/tools', label: 'All tools', englishOnly: true },
+  { href: '/blog', label: 'Guides', englishOnly: true },
+];
 
-export default function NavBar({ lang }) {
+export default function NavBar({ lang, categories = [], toolCount = 0 }) {
   const [theme, setTheme] = useState('light');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const pathname = usePathname();
   
-  const allCategories = useMemo(() => {
-    return CATEGORIES.map(c => getCategory(c.id, lang));
-  }, [lang]);
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -64,6 +69,14 @@ export default function NavBar({ lang }) {
             <span className="nav-brand-icon">❤️</span> ilovetexts
           </Link>
           
+          <nav className="nav-primary" aria-label="Main">
+            {PRIMARY_LINKS.map((item) => (
+              <Link key={item.href} href={item.englishOnly ? item.href : lp(item.href)} prefetch={false} className="nav-primary-link">
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+
           <div className="nav-actions">
             <div style={{ position: 'relative', display: 'flex', alignItems: 'center' }}>
               <span style={{ position: 'absolute', left: '10px', fontSize: '0.9rem', pointerEvents: 'none' }}>🌐</span>
@@ -110,26 +123,29 @@ export default function NavBar({ lang }) {
             <div style={{ display: 'grid', gap: 12, marginBottom: 24 }}>
               <Link href={lp('/')} onClick={() => setMobileMenuOpen(false)}>Free Tools</Link>
               <Link href="/workflows" onClick={() => setMobileMenuOpen(false)}>Workflows →</Link>
+              <Link href="/blog" onClick={() => setMobileMenuOpen(false)}>Guides</Link>
             </div>
-            {allCategories.map(cat => (
-              <div key={cat.id} style={{ marginBottom: '16px' }}>
-                <div style={{ fontWeight: 600, fontSize: '0.85rem', color: 'var(--text-secondary)', textTransform: 'uppercase', marginBottom: '8px' }}>
-                  {cat.name}
-                </div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-                  {cat.tools.map(tool => (
-                    <Link 
-                      key={tool.slug}
-                      href={lp(`/${cat.id}/${tool.slug}`)}
-                      style={{ padding: '6px 0', fontSize: '0.9rem', color: 'var(--text-primary)' }}
-                      onClick={() => setMobileMenuOpen(false)}
-                    >
-                      {tool.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-            ))}
+            <div style={{ fontWeight: 600, fontSize: '0.8rem', color: 'var(--text-secondary)', textTransform: 'uppercase', marginBottom: '8px' }}>
+              Categories
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', marginBottom: 16 }}>
+              {categories.map(cat => (
+                <Link
+                  key={cat.id}
+                  href={lp(`/${cat.id}`)}
+                  prefetch={false}
+                  style={{ display: 'flex', gap: 10, alignItems: 'center', padding: '8px 0', fontSize: '0.95rem', color: 'var(--text-primary)' }}
+                  onClick={() => setMobileMenuOpen(false)}
+                >
+                  <span aria-hidden="true">{cat.icon}</span>
+                  <span style={{ flex: 1 }}>{cat.name}</span>
+                  <span style={{ fontSize: '0.75rem', color: 'var(--text-tertiary)' }}>{cat.count}</span>
+                </Link>
+              ))}
+            </div>
+            <Link href="/tools" prefetch={false} style={{ fontWeight: 600 }} onClick={() => setMobileMenuOpen(false)}>
+              Browse all {toolCount} tools →
+            </Link>
           </div>
         </div>
 
@@ -152,6 +168,29 @@ export default function NavBar({ lang }) {
           border-color: var(--border-strong);
           background: var(--bg-white);
           box-shadow: var(--shadow-sm);
+        }
+        .nav-primary {
+          display: none;
+          gap: 4px;
+          align-items: center;
+          margin-left: 24px;
+          margin-right: auto;
+        }
+        .nav-primary :global(.nav-primary-link) {
+          padding: 6px 12px;
+          border-radius: var(--radius-full);
+          font-size: 0.9rem;
+          font-weight: 500;
+          color: var(--text-secondary);
+          text-decoration: none;
+          transition: background 0.15s ease, color 0.15s ease;
+        }
+        .nav-primary :global(.nav-primary-link:hover) {
+          background: var(--bg-secondary);
+          color: var(--text-primary);
+        }
+        @media (min-width: 900px) {
+          .nav-primary { display: flex; }
         }
         @media (max-width: 899px) {
           .mobile-menu-btn {

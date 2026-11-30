@@ -139,7 +139,11 @@ export default async function LangLayout({ children, params }) {
         <Script strategy="lazyOnload" src="https://www.googletagmanager.com/gtag/js?id=G-V7J7BMEGCR" />
         <Script id="google-analytics" strategy="lazyOnload" dangerouslySetInnerHTML={{ __html: `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-V7J7BMEGCR',{send_page_view:true});` }} />
 
-        <NavBar lang={lang} />
+        <NavBar
+          lang={lang}
+          toolCount={allTools.length}
+          categories={allLocalizedCategories.map(c => ({ id: c.id, name: c.name, icon: c.icon, count: c.tools.length }))}
+        />
         <div className="app-layout">
           {/* Sidebar — hidden on mobile via CSS, only rendered on desktop */}
           <aside className="app-sidebar" aria-label="Tool categories">
@@ -149,24 +153,27 @@ export default async function LangLayout({ children, params }) {
                 <Link href={lang === 'en' ? '/' : `/${lang}`} className="app-sidebar-link">Free Tools</Link>
                 <Link href="/workflows" className="app-sidebar-link">Workflows <span aria-hidden="true">↗</span></Link>
               </div>
-              {allLocalizedCategories.map(cat => (
-                <div key={cat.id} style={{ marginBottom: '24px' }}>
-                  <h4>{cat.name}</h4>
-                  <div>
-                    {cat.tools.map(tool => (
-                      <Link
-                        key={tool.slug}
-                        href={lang === 'en' ? `/${cat.id}/${tool.slug}` : `/${lang}/${cat.id}/${tool.slug}`}
-                        prefetch={false}
-                        className="app-sidebar-link"
-                      >
-                        <span role="img" aria-hidden="true" style={{ fontSize: '1.1rem', opacity: 0.8 }}>{tool.icon}</span>
-                        {tool.name}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              ))}
+              {/* Category-level links only. Listing every tool here put ~280
+                  links on every page, diluting internal links and bloating HTML.
+                  Full tool lists live on category pages and /tools. */}
+              <div>
+                <h4>Categories</h4>
+                {allLocalizedCategories.map(cat => (
+                  <Link
+                    key={cat.id}
+                    href={lang === 'en' ? `/${cat.id}` : `/${lang}/${cat.id}`}
+                    prefetch={false}
+                    className="app-sidebar-link"
+                  >
+                    <span role="img" aria-hidden="true" style={{ fontSize: '1.1rem', opacity: 0.8 }}>{cat.icon}</span>
+                    <span style={{ flex: 1 }}>{cat.name}</span>
+                    <span className="app-sidebar-count">{cat.tools.length}</span>
+                  </Link>
+                ))}
+                <Link href="/tools" prefetch={false} className="app-sidebar-link" style={{ fontWeight: 600 }}>
+                  All {allTools.length} tools <span aria-hidden="true">→</span>
+                </Link>
+              </div>
             </nav>
           </aside>
           <main className="app-main">

@@ -1,10 +1,9 @@
 import Link from 'next/link';
-import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import { BLOG_POSTS } from '../page';
 import { SITE } from '@/lib/tools-config';
 import { LANG_CODES, buildCanonical } from '@/lib/i18n';
-import { generateAlternates } from '@/lib/seo';
+import { generateAlternates, ogImageUrl, fitDescription, fitTitle } from '@/lib/seo';
 
 export async function generateStaticParams() {
   const params = [];
@@ -36,14 +35,15 @@ export async function generateMetadata({ params }) {
     locales: [contentLocale],
   });
 
+  const image = ogImageUrl('blog', post.slug);
   return {
-    title: `${post.title} | ${SITE.name}`,
-    description: post.description,
+    title: fitTitle(post.title),
+    description: fitDescription(post.description),
     alternates,
     robots: {
       index: canIndex,
       follow: true,
-      googleBot: { index: canIndex, follow: true, 'max-snippet': -1, 'max-image-preview': 'large' },
+      googleBot: { index: canIndex, follow: true, 'max-snippet': -1, 'max-image-preview': 'large', 'max-video-preview': -1 },
     },
     openGraph: {
       title: post.title,
@@ -51,7 +51,17 @@ export async function generateMetadata({ params }) {
       url: buildCanonical(contentLocale, `/blog/${post.slug}`),
       type: 'article',
       publishedTime: post.date,
+      modifiedTime: post.updated || post.date,
+      authors: ['Harsh Raj'],
+      section: post.category,
       siteName: SITE.name,
+      images: [{ url: image, width: 1200, height: 630, alt: post.title }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: post.title,
+      description: post.description,
+      images: [image],
     },
   };
 }
@@ -165,8 +175,8 @@ function renderContent(content, lp) {
         </ul>
       );
     }
-    // Arrow links (ΓåÆ)
-    else if (trimmed.startsWith('ΓåÆ')) {
+    // Arrow links (→)
+    else if (trimmed.startsWith('→')) {
       elements.push(
         <div key={`cta-${i}`} style={{ margin: '16px 0', padding: '16px 20px', background: 'var(--brand-light)', borderRadius: 'var(--radius-sm)', borderLeft: '4px solid var(--brand-color)' }}>
           <p style={{ margin: 0, fontWeight: 600, color: 'var(--brand-color)' }}>{renderInlineMarkdown(trimmed, lp)}</p>
@@ -252,12 +262,15 @@ export default async function BlogPostPage({ params }) {
   if (!post) notFound();
 
   // A modification date must reflect an actual update, not a deploy date.
-  const modifiedDate = post.date;
+  const modifiedDate = post.updated || post.date;
+  const contentLocale = post.lang || 'en';
+  const postUrl = buildCanonical(contentLocale, `/blog/${post.slug}`);
   const wordCount = post.content.trim().split(/\s+/).length;
 
   const articleSchema = {
     '@context': 'https://schema.org',
-    '@type': 'Article',
+    '@type': 'BlogPosting',
+    '@id': `${postUrl}#article`,
     headline: post.title,
     description: post.description,
     datePublished: post.date,
@@ -274,26 +287,26 @@ export default async function BlogPostPage({ params }) {
       '@type': 'Organization',
       name: SITE.name,
       url: SITE.url,
-      logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.ico` },
+      logo: { '@type': 'ImageObject', url: `${SITE.url}/og-image.png`, width: 1200, height: 630 },
     },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `${SITE.url}/blog/${post.slug}`,
+      '@id': postUrl,
     },
-    image: {
+    image: [{
       '@type': 'ImageObject',
-      url: `${SITE.url}/og-image.png`,
+      url: ogImageUrl('blog', post.slug),
       width: 1200,
       height: 630,
-    },
+    }],
     keywords: post.toolLinks?.map(t => t.name).join(', '),
     articleSection: post.category,
-    url: `${SITE.url}/blog/${post.slug}`,
+    url: postUrl,
   };
 
   return (
     <>
-      <Script id="schema-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
+      <script id="schema-article" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }} />
 
       <article className="container" style={{ padding: '80px 24px', maxWidth: '800px' }}>
         {/* Breadcrumbs */}
@@ -359,7 +372,7 @@ export default async function BlogPostPage({ params }) {
 
         {/* Related Tools CTA */}
         <div style={{ marginTop: '48px', padding: '24px', background: 'var(--bg-section)', borderRadius: 'var(--radius-lg)', border: '1px solid var(--border-light)' }}>
-          <h3 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>≡ƒöº Tools Mentioned in This Article</h3>
+          <h3 style={{ fontSize: '1.1rem', marginBottom: '16px' }}>🔧 Tools Mentioned in This Article</h3>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             {post.toolLinks.map((tool) => (
               <Link
@@ -368,7 +381,7 @@ export default async function BlogPostPage({ params }) {
                 className="btn btn-secondary"
                 style={{ fontSize: '0.85rem', padding: '8px 16px' }}
               >
-                {tool.name} ΓåÆ
+                {tool.name} →
               </Link>
             ))}
           </div>

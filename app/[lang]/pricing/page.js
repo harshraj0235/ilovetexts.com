@@ -23,7 +23,7 @@ export async function generateMetadata({ params }) {
 export default async function PricingPage({ params }) {
   const { lang } = await params;
   return (
-    <main style={{ minHeight: '100vh', background: 'var(--bg-main)', paddingTop: 40, paddingBottom: 80 }}>
+    <div style={{ minHeight: '100vh', background: 'var(--bg-main)', paddingTop: 40, paddingBottom: 80 }}>
       {/* Hero */}
       <div style={{ textAlign: 'center', maxWidth: 700, margin: '0 auto 48px', padding: '0 16px' }}>
         <div style={{
@@ -138,6 +138,6 @@ export default async function PricingPage({ params }) {
           </details>
         ))}
       </div>
-    </main>
+    </div>
   );
 }

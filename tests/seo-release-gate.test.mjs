@@ -63,8 +63,10 @@ test('tool workspace does not create a nested main landmark', () => {
 test('restored Spanish word counter article is published and date-aligned', () => {
   const blog = read('app/[lang]/blog/page.js');
   const sitemap = read('app/sitemap-api/[lang]/route.js');
-  const expected = "slug: 'contador-palabras-online-gratis', date: '2026-09-14', lang: 'es'";
-  assert.ok(sitemap.includes(expected));
+  // The sitemap is generated from the published BLOG_POSTS list, so a
+  // published article can no longer be left out of it by accident.
+  assert.match(sitemap, /BLOG_POSTS\.map\(/);
+  assert.match(sitemap, /post\.lang === lang && isPublishedDate\(post\.date\)/);
   const articleBlock = blog.slice(blog.indexOf("slug: 'contador-palabras-online-gratis'"));
   assert.match(articleBlock.slice(0, 500), /date: '2026-09-14'/);
 });
@@ -296,7 +298,7 @@ test('word counter measures selections and uses adjustable timing without fake S
 test('uppercase converter protects tokens and explains locale-aware casing', () => {
   const component = read('components/tools/UppercaseConverter.jsx');
   const engine = read('lib/case-conversion.js');
-  const route = read('app/[lang]/[category]/[tool]/page.js');
+  const route = read('app/[lang]/[category]/[tool]/page.js') + read('components/ToolRenderer.jsx');
   const content = JSON.parse(read('locales/content/en.json')).tools.uppercase;
 
   assert.match(route, /<UppercaseConverter lang=\{lang\}/);
@@ -314,7 +316,7 @@ test('uppercase converter protects tokens and explains locale-aware casing', () 
 test('lowercase converter uses the shared locale-aware studio with dedicated guidance', () => {
   const component = read('components/tools/UppercaseConverter.jsx');
   const engine = read('lib/case-conversion.js');
-  const route = read('app/[lang]/[category]/[tool]/page.js');
+  const route = read('app/[lang]/[category]/[tool]/page.js') + read('components/ToolRenderer.jsx');
   const content = JSON.parse(read('locales/content/en.json')).tools.lowercase;
 
   assert.match(route, /mode="lowercase"/);
@@ -331,7 +333,7 @@ test('lowercase converter uses the shared locale-aware studio with dedicated gui
 test('title case converter compares styles and protects intentional capitalization', () => {
   const component = read('components/tools/TitleCaseConverter.jsx');
   const engine = read('lib/case-conversion.js');
-  const route = read('app/[lang]/[category]/[tool]/page.js');
+  const route = read('app/[lang]/[category]/[tool]/page.js') + read('components/ToolRenderer.jsx');
   const content = JSON.parse(read('locales/content/en.json')).tools['title-case'];
 
   assert.match(route, /<TitleCaseConverter lang=\{lang\}/);

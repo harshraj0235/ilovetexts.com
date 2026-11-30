@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
   const alternates = generateAlternates(lang, '/blog', { canonicalLocale: 'en', locales: ['en'] });
 
   return {
-    title: `Blog & Guides | ${SITE.name}`,
+    title: "Free Guides: PDF, Text, Image & Writing How-Tos",
     description: `Read the latest guides and tutorials on how to effectively use ${SITE.name} text tools for your daily tasks.`,
     alternates,
     robots: {
@@ -28,6 +28,325 @@ export async function generateMetadata({ params }) {
   };
 }
 const ALL_BLOG_POSTS = [
+  {
+    slug: 'how-to-format-a-script-for-teleprompter',
+    title: 'How to Format a Script for a Teleprompter (Free Formatter + Tips)',
+    description: 'Learn how to format a video script for a teleprompter: line length, font size, pause marks and reading speed. Includes a free teleprompter script formatter.',
+    category: 'Guides',
+    date: '2026-11-30',
+    readTime: '6 min',
+    toolLinks: [
+      { slug: 'social-media-tools/teleprompter-formatter', name: 'Teleprompter Script Formatter' },
+      { slug: 'word-counting-tools/reading-time', name: 'Reading Time Calculator' },
+      { slug: 'text-converter/caption-formatter', name: 'Caption Formatter' },
+    ],
+    content: `
+## Why teleprompter scripts need different formatting
+
+A script written for reading on paper is hard to read off a teleprompter. Long sentences force your eyes to scan side to side, which viewers notice immediately. Markdown symbols, bullet points and headings show up as clutter on the prompter. And without visual pauses, most people read too fast.
+
+A well-formatted teleprompter script fixes all three problems: **short lines, clean text, and visible breathing points.**
+
+## The 6 rules of teleprompter formatting
+
+| Rule | What to do | Why it works |
+|------|-----------|--------------|
+| Short lines | 4–8 words per line | Your eyes stay near the lens |
+| Large text | 40–60 px on a phone, bigger on a rig | Readable from arm's length |
+| Plain text | Remove bold, links, bullets, headings | Nothing distracting on screen |
+| Break at punctuation | New line after commas and full stops | Natural pauses happen on their own |
+| Mark pauses | Use "..." or a blank line | Reminds you to breathe and slow down |
+| Spell out numbers | "twenty-five percent", not "25%" | Prevents stumbling mid-sentence |
+
+## Step 1: Clean your script
+
+Paste your draft from Google Docs, Notion or ChatGPT into a plain-text editor. Remove anything you will not say out loud: headings, stage directions, bullet symbols and links. If your draft has extra blank lines or double spaces, the [Remove Extra Spaces tool](/text-cleaner/remove-extra-spaces) cleans them up.
+
+## Step 2: Split it into short phrases
+
+This is the most important step and the one most people skip. Each line should hold one short idea. Break after punctuation where possible, otherwise every six or so words.
+
+→ **Do it automatically:** [Free Teleprompter Script Formatter](/social-media-tools/teleprompter-formatter) strips Markdown formatting and splits your script into short lines at natural pauses. Paste, copy, done.
+
+## Step 3: Check your timing
+
+Most people speak at 130–160 words per minute on camera. A 60-second Reel or YouTube Short is roughly 140 words; a 10-minute YouTube video is about 1,400–1,500 words. Use the [Reading Time Calculator](/word-counting-tools/reading-time) to check that your script fits the length you are aiming for before you record.
+
+## Step 4: Set up the prompter
+
+- **Scroll speed:** start slower than you think. You can speed up after the first take.
+- **Eye line:** place the text as close to the lens as possible so you appear to look at the viewer.
+- **Mirror mode:** only needed with a beam-splitter glass rig, not for phone apps.
+- **Rehearse once:** read the script out loud one time before recording and fix any line that trips you up.
+
+## Example: before and after
+
+**Before (written for reading):**
+"In this video I'm going to show you the three biggest mistakes people make when they start a YouTube channel, and more importantly, how you can avoid every single one of them."
+
+**After (formatted for teleprompter):**
+
+- In this video I'm going to show you
+- the three biggest mistakes people make
+- when they start a YouTube channel,
+- and more importantly,
+- how you can avoid every single one of them.
+
+The words are identical, but the second version is far easier to deliver naturally.
+
+## Frequently asked questions
+
+### How many words per line should a teleprompter script have?
+Four to eight words per line works for most screens. Use fewer on a phone held vertically and more on a wide monitor.
+
+### What font is best for a teleprompter?
+A clean sans-serif font such as Arial, Helvetica or Inter at a large size. Avoid italics and all-caps paragraphs; they slow reading down.
+
+### Can I format a ChatGPT-written script for a teleprompter?
+Yes. AI scripts often contain headings, bold text and bullet points. The [Teleprompter Script Formatter](/social-media-tools/teleprompter-formatter) removes that formatting and breaks the text into readable lines.
+    `,
+  },
+  {
+    slug: 'how-to-make-id-cards-in-bulk-from-excel',
+    title: 'How to Make ID Cards in Bulk from Excel (Free, No Software)',
+    description: 'Create hundreds of student or employee ID cards from an Excel or CSV sheet in minutes. Step-by-step guide with a free bulk ID card generator that runs in your browser.',
+    category: 'Guides',
+    date: '2026-11-30',
+    readTime: '7 min',
+    toolLinks: [
+      { slug: 'image-tools/passport-photo-maker', name: 'Passport Photo Maker' },
+      { slug: 'image-tools/compress-image', name: 'Image Compressor' },
+    ],
+    content: `
+## The problem with making ID cards one by one
+
+Schools, coaching centres, offices and event organisers often need 100 to 1,000 ID cards at once. Designing each card in Canva or Word and typing every name by hand takes days and invites typos. The faster way is a **mail-merge style workflow**: keep the data in a spreadsheet, design the card once, and generate every card automatically.
+
+## What you need
+
+- An Excel (.xlsx) or CSV file with one row per person
+- Your organisation name and, optionally, a back-side message such as a return address
+- A printer, or a print shop for PVC cards
+
+→ **Free tool:** [Bulk ID Card Generator](/workflows/bulk-id-card-generator) creates front-and-back ID cards for every row in your sheet and downloads them as print-ready PDFs in a single ZIP file. The data is processed in your browser.
+
+## Step 1: Prepare your spreadsheet
+
+Use one column per field. The generator supports these columns:
+
+| Column | Required | Example |
+|--------|----------|---------|
+| Full Name | Yes | Aarav Sharma |
+| ID Number | Yes | STU-2026-001 |
+| Designation / Class | Optional | Class 10-A |
+| Department / Section | Optional | Science |
+| Date of Birth | Optional | 2010-05-15 |
+| Blood Group | Optional | B+ |
+| Phone / Emergency | Optional | +91 98765 43210 |
+| Address | Optional | 12 MG Road, Delhi |
+| Photo URL | Optional | Public link to the photo |
+| Valid Till | Optional | 2027-03-31 |
+
+**Tips for clean data:**
+- Keep the first row as headers only.
+- Remove empty rows at the bottom of the sheet.
+- Use one date format throughout the sheet (for example YYYY-MM-DD).
+- Check names for extra spaces — they show up on the printed card.
+
+## Step 2: Upload and map the columns
+
+Upload the file and match each spreadsheet column to a card field. If your headers already match the names above, mapping is automatic. Preview a few cards to confirm that long names and addresses fit.
+
+## Step 3: Customise the design
+
+Set the organisation name, subtitle, colours and whether to include a back side. The back side is useful for a "if found, please return to" address and an emergency phone number.
+
+## Step 4: Download and print
+
+Download the ZIP. Each card is a separate PDF, which makes reprinting a single lost card easy.
+
+**Printing options:**
+- **PVC card printer:** print directly at standard CR80 size (85.6 × 54 mm), the same size as a bank card.
+- **Office printer:** print on thick 250–300 gsm card stock, cut along the edges and laminate.
+- **Print shop:** send the ZIP; most shops can print and laminate in bulk.
+
+## Adding photos
+
+If you include photos, they must be reachable by a public link. For best results, crop every photo to the same shape first. The [Passport Photo Maker](/image-tools/passport-photo-maker) crops faces to a consistent size with a white background, and the [Image Compressor](/image-tools/compress-image) keeps file sizes small so generation stays fast. Alternatively, leave the photo field empty and paste printed photos on the cards.
+
+## Frequently asked questions
+
+### Is the bulk ID card generator free?
+Yes. There is no signup, no watermark and no per-card charge.
+
+### How many ID cards can I generate at once?
+Up to 500 rows per file for smooth browser performance. Split larger lists into several files.
+
+### Can I use Google Sheets instead of Excel?
+Yes. In Google Sheets choose File → Download → CSV or Microsoft Excel (.xlsx), then upload that file.
+
+### Can I make employee ID cards and event badges too?
+Yes. Use the "Designation" and "Department" fields for staff. For conferences, the [Bulk Event Badge Generator](/workflows/bulk-event-badge-generator) is designed specifically for name badges.
+    `,
+  },
+  {
+    slug: 'reduce-chatgpt-claude-token-usage',
+    title: 'How to Reduce Token Usage in ChatGPT, Claude & Gemini Prompts',
+    description: 'Practical ways to cut AI prompt tokens without losing meaning: remove filler, compress whitespace, strip boilerplate and redact private data. Free prompt compressor included.',
+    category: 'AI',
+    date: '2026-11-30',
+    readTime: '6 min',
+    toolLinks: [
+      { slug: 'text-converter/prompt-minifier', name: 'AI Prompt Compressor' },
+      { slug: 'text-extractor/pii-redactor', name: 'PII Redactor' },
+      { slug: 'word-counting-tools/character-counter', name: 'Character Counter' },
+    ],
+    content: `
+## Why tokens matter
+
+AI models read text as **tokens** — chunks of roughly three to four characters of English text. Tokens decide three things:
+
+- **Cost:** API pricing is per token, for both input and output.
+- **Context limits:** long prompts push older conversation or documents out of the window.
+- **Speed:** more input tokens means slower first responses.
+
+Trimming a prompt by 20–40% is common, and for prompts you send thousands of times through an API, that saving compounds quickly.
+
+## 7 ways to cut tokens without hurting answers
+
+### 1. Remove polite filler
+"Could you please kindly help me to..." becomes "Help me...". Models do not need courtesy phrases to follow instructions.
+
+### 2. Collapse whitespace
+Text copied from PDFs, websites and code editors often contains runs of spaces, tabs and blank lines. Every one of them costs tokens.
+
+### 3. Strip repeated boilerplate
+If a document repeats the same header, footer or disclaimer on every page, keep it once.
+
+### 4. Use lists instead of paragraphs for instructions
+"Return JSON. Max 5 items. No explanations." is clearer and shorter than a paragraph saying the same thing.
+
+### 5. Send only the relevant excerpt
+Instead of an entire 40-page contract, paste the clause you are asking about.
+
+### 6. Avoid redundant examples
+One or two good examples usually work as well as five.
+
+### 7. Remove personal data you do not need
+Names, emails and phone numbers add tokens and privacy risk. The [PII Redactor](/text-extractor/pii-redactor) masks them before you paste text into an AI tool.
+
+→ **Compress a prompt now:** [Free AI Prompt Compressor](/text-converter/prompt-minifier) removes filler words, extra whitespace and repetition in your browser and shows how much shorter the result is.
+
+## What not to compress
+
+Compression is not always a win. Keep:
+
+- **Exact quotes and code** — changing whitespace in Python or YAML can break it.
+- **Key constraints** — word limits, output formats and "do not" rules.
+- **Domain terms** — abbreviations can confuse the model.
+
+Always read the compressed prompt once before sending it.
+
+## A quick before-and-after
+
+**Before (54 words):**
+"Hello! I hope you are doing well. I would really appreciate it if you could please take a look at the following customer review and then tell me whether the overall sentiment is positive, negative or neutral. Please also give me a short one-sentence reason. Thank you so much in advance!"
+
+**After (20 words):**
+"Classify this customer review's sentiment as positive, negative or neutral. Give a one-sentence reason. Review:"
+
+The answer quality is the same; the prompt is about 60% shorter.
+
+## Frequently asked questions
+
+### How many tokens is 1,000 words?
+For typical English text, roughly 1,300–1,500 tokens. Other languages and code often use more tokens per word.
+
+### Does prompt compression work for Claude and Gemini as well as ChatGPT?
+Yes. Removing filler and whitespace reduces tokens for every major model because all of them charge for input text.
+
+### Is it safe to paste confidential text into a prompt compressor?
+The ilovetexts Prompt Compressor runs in your browser, so the text is not sent to a server. Still, redact personal data before you paste anything into an AI chat.
+    `,
+  },
+  {
+    slug: 'convert-bank-statement-pdf-to-excel-india',
+    title: 'Convert Bank Statement PDF to Excel — SBI, HDFC, ICICI, Axis (Free)',
+    description: 'Step-by-step guide to converting an Indian bank statement PDF to Excel or CSV for free, including password-protected statements, ITR prep and expense tracking.',
+    category: 'Finance',
+    date: '2026-11-30',
+    readTime: '7 min',
+    toolLinks: [
+      { slug: 'finance-tools/bank-statement-converter', name: 'Bank Statement to Excel Converter' },
+      { slug: 'finance-tools/bank-statement-financial-report', name: 'Bank Statement Financial Report' },
+      { slug: 'premium-pdf-tools/pdf-to-excel', name: 'PDF to Excel' },
+    ],
+    content: `
+## Why convert a bank statement to Excel?
+
+A PDF statement is fine for reading, but you cannot sort, filter or total it. In Excel you can:
+
+- **Prepare your ITR** — find interest income, rent received and large credits quickly.
+- **Track expenses** — group UPI, card and EMI payments by category.
+- **Apply for a loan or visa** — show average monthly balance and salary credits.
+- **Reconcile business accounts** — match payments against invoices for GST.
+
+## Step 1: Download the statement from your bank
+
+| Bank | Where to find it |
+|------|------------------|
+| SBI | YONO or OnlineSBI → My Accounts → Account Statement |
+| HDFC Bank | NetBanking → Accounts → Download Statement |
+| ICICI Bank | iMobile or NetBanking → Accounts → Statement |
+| Axis Bank | Mobile app → Accounts → Statement |
+| Kotak | Kotak app → Account → Statement |
+
+Many banks also email monthly e-statements. These are usually password-protected.
+
+## Step 2: Unlock a password-protected PDF
+
+Indian banks commonly protect e-statements with a password built from parts of your name, date of birth, customer ID or account number. The exact pattern is printed in the email from your bank. You will need this password to open the file — no tool should help you open a statement that is not yours.
+
+## Step 3: Convert to Excel or CSV
+
+→ **Free tool:** [Bank Statement to Excel Converter](/finance-tools/bank-statement-converter) reads the transactions in your PDF and exports them as a clean Excel (.xlsx) or CSV file, with columns for date, description, debit, credit and balance. The file is processed in your browser.
+
+**After converting, always check:**
+1. The **opening and closing balance** match the PDF.
+2. The **number of transactions** looks right for the period.
+3. **Multi-line descriptions** (common in UPI entries) are joined into one row.
+
+If your statement is a scanned image rather than a digital PDF, run it through OCR first, or try the general [PDF to Excel](/premium-pdf-tools/pdf-to-excel) converter.
+
+## Step 4: Analyse your spending
+
+Once the data is in Excel, a pivot table by month and category shows where money goes. For a ready-made summary — income vs. spending, top merchants, recurring subscriptions and monthly trends — use the [Bank Statement Financial Report](/finance-tools/bank-statement-financial-report).
+
+## Useful Excel formulas for statements
+
+| Task | Formula |
+|------|---------|
+| Total debits | =SUM(D:D) |
+| Total credits | =SUM(E:E) |
+| UPI payments total | =SUMIF(C:C,"*UPI*",D:D) |
+| Count of salary credits | =COUNTIF(C:C,"*SALARY*") |
+
+## Privacy: be careful where you upload statements
+
+Bank statements contain your account number, balances and every payment you made. Before using any online converter, check whether it uploads the file to a server and how long the file is kept. Prefer tools that process the file locally in your browser, and delete downloaded copies you no longer need.
+
+## Frequently asked questions
+
+### Is it free to convert a bank statement PDF to Excel?
+Yes. The ilovetexts converter is free with no signup and no watermark.
+
+### Does it work with SBI, HDFC and ICICI statements?
+It is designed for common Indian and international statement layouts, including SBI, HDFC, ICICI, Axis and Kotak. Unusual layouts may need a quick manual check.
+
+### Can I convert a statement on my phone?
+Yes. The converter works in mobile browsers on Android and iPhone.
+    `,
+  },
   {
     slug: 'how-to-count-words-in-any-document',
     title: 'How to Count Words in Any Document — 5 Free Methods (2026)',
@@ -2328,8 +2647,24 @@ Our [Online Notepad](/writing-grammar-tools/online-notepad) provides a lightning
   }
 ];
 
+// Thin "-2" rewrites that competed with the original guide for the same
+// query (keyword cannibalization). They 301 to the originals in next.config.mjs.
+const RETIRED_DUPLICATE_SLUGS = new Set([
+  'regex-tester-online-guide-2',
+  'jwt-decoder-online-guide-2',
+  'csv-to-json-converter-guide-2',
+  'word-counter-online-complete-guide-2',
+]);
+
 // Do not show, syndicate, or link articles before their stated publication date.
-export const BLOG_POSTS = ALL_BLOG_POSTS.filter((post) => isPublishedDate(post.date));
+// Each slug is listed once: the first (fullest) definition wins.
+const PUBLISHED_POSTS = ALL_BLOG_POSTS.filter((post) => isPublishedDate(post.date));
+const seenSlugs = new Set();
+export const BLOG_POSTS = PUBLISHED_POSTS.filter((post) => {
+  if (RETIRED_DUPLICATE_SLUGS.has(post.slug) || seenSlugs.has(post.slug)) return false;
+  seenSlugs.add(post.slug);
+  return true;
+});
 
 export default async function BlogPage({ params }) {
   const { lang } = await params;
