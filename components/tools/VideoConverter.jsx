@@ -107,7 +107,12 @@ export default function VideoConverter({ toolSlug, lang = 'en', t = {} }) {
     if (ffmpegRef.current) return ffmpegRef.current;
     setStatus('loading');
     setLog('Loading FFmpeg engine (~25 MB, cached after first use)...');
-    const { FFmpeg } = await import('@ffmpeg/ffmpeg');
+    // Served from /public/ffmpeg (copied at install time); not bundled because
+    // Turbopack cannot resolve the package's variable worker URL. The URL is
+    // built at runtime so no bundler (Next or the Cloudflare adapter) tries to
+    // resolve it as a module path; this only ever runs in the browser.
+    const ffmpegModuleUrl = new URL('/ffmpeg/index.js', window.location.origin).href;
+    const { FFmpeg } = await import(/* webpackIgnore: true */ /* turbopackIgnore: true */ ffmpegModuleUrl);
     const { fetchFile, toBlobURL } = await import('@ffmpeg/util');
     const ffmpeg = new FFmpeg();
     ffmpeg.on('log',      ({ message }) => setLog(prev => prev + '\n' + message));
